@@ -8,18 +8,56 @@
   <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0d14;color:#eef0f7;font-family:system-ui,sans-serif}a{color:#f5c26b}</style>
 </head>
 <body>
-  <p>ページが見つかりません。トップへ移動します… / Page not found, redirecting… <a href="/" id="home">Rillvela Studio</a></p>
-    <script>
-  // Works both at a domain root (custom domain / user site) and under a
-  // GitHub Pages project subpath such as /rillvela-shop/.
+  <p>移動中… / Redirecting… <a href="/" id="home">Rillvela Studio</a></p>
+  <script>
+  // Works both at a domain root (shop.ernestbuilds.top) and under a
+  // GitHub Pages project subpath (/rillvela-shop/).
   (function () {
     var base = "/";
-    if (/\.github\.io$/i.test(location.hostname)) {
-      var seg = location.pathname.split("/")[1];
-      if (seg) base = "/" + seg + "/";
+    var parts = location.pathname.split("/").filter(Boolean);
+    var slug = "";
+    if (/\.github\.io$/i.test(location.hostname) && parts.length > 0) {
+      base = "/" + parts[0] + "/";
+      slug = (parts[1] || "").toLowerCase();
+    } else {
+      slug = (parts[0] || "").toLowerCase();
     }
-    var a = document.getElementById("home"); if (a) a.setAttribute("href", base);
-    location.replace(base);
+    var routes = {
+      "jp": "https://ernestli.booth.pm/",
+      "booth": "https://ernestli.booth.pm/",
+      "en": "https://ko-fi.com/ernestli/shop",
+      "global": "https://ko-fi.com/ernestli/shop",
+      "kofi": "https://ko-fi.com/ernestli/shop",
+      "payhip": "https://payhip.com/ernestLi",
+      "gumroad": "https://licorice620.gumroad.com/",
+      "itch": "https://lcclicheng.itch.io/",
+      "k1": base + "#k1",
+      "k1-jp": "https://ernestli.booth.pm/items/9498883",
+      "k1-booth": "https://ernestli.booth.pm/items/9498883",
+      "k1-en": "https://ko-fi.com/s/9af14fcb69",
+      "k1-kofi": "https://ko-fi.com/s/9af14fcb69",
+      "k1-payhip": "https://payhip.com/b/OqZVU",
+      "k1-gumroad": "https://licorice620.gumroad.com/l/nrqikk",
+      "k1-itch": "https://lcclicheng.itch.io/ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20",
+      "k2": base + "#k2",
+      "k2-jp": "https://ernestli.booth.pm/items/9498891",
+      "k2-booth": "https://ernestli.booth.pm/items/9498891",
+      "k2-en": "https://ko-fi.com/s/5091d6ff53",
+      "k2-kofi": "https://ko-fi.com/s/5091d6ff53",
+      "k2-payhip": "https://payhip.com/b/3UWqO",
+      "k2-gumroad": "https://licorice620.gumroad.com/l/txffg",
+      "k2-itch": "https://lcclicheng.itch.io/k2-novel-to-storyboard-cinematic-prompt-engineering-kit-v20",
+      "free": base + "#free",
+      "checklist": "https://rillvela.booth.pm/items/9489107",
+      "quicksheet": "https://rillvela.booth.pm/items/9490896",
+      "frames": "https://rillvela.booth.pm/items/9490905",
+      "github": "https://github.com/lcclicheng/ai-video-frame-extractor",
+      "portfolio": "https://portfolio.ernestbuilds.top/",
+      "x": "https://x.com/rillvela"
+    };
+    var target = routes[slug] || base;
+    var a = document.getElementById("home"); if (a) a.setAttribute("href", target);
+    location.replace(target);
   })();
   </script>
 </body>

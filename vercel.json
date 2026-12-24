@@ -2,25 +2,174 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "redirects": [
-    { "source": "/jp", "destination": "https://rillvela.booth.pm/", "permanent": false },
-    { "source": "/booth", "destination": "https://rillvela.booth.pm/", "permanent": false },
-    { "source": "/en", "destination": "https://ko-fi.com/rillvela/shop", "permanent": false },
-    { "source": "/global", "destination": "https://ko-fi.com/rillvela/shop", "permanent": false },
-    { "source": "/free", "destination": "/#free", "permanent": false },
-    { "source": "/checklist", "destination": "https://rillvela.booth.pm/items/9489107", "permanent": false },
-    { "source": "/quicksheet", "destination": "https://rillvela.booth.pm/items/9490896", "permanent": false },
-    { "source": "/frames", "destination": "https://github.com/lcclicheng/ai-video-frame-extractor", "permanent": false },
-    { "source": "/github", "destination": "https://github.com/lcclicheng/ai-video-frame-extractor", "permanent": false },
-    { "source": "/k1", "destination": "/#k1", "permanent": false },
-    { "source": "/portfolio", "destination": "https://portfolio.ernestbuilds.top/", "permanent": false },
-    { "source": "/x", "destination": "https://x.com/rillvela", "permanent": false }
+    {
+      "source": "/jp",
+      "destination": "https://ernestli.booth.pm/",
+      "permanent": false
+    },
+    {
+      "source": "/booth",
+      "destination": "https://ernestli.booth.pm/",
+      "permanent": false
+    },
+    {
+      "source": "/en",
+      "destination": "https://ko-fi.com/ernestli/shop",
+      "permanent": false
+    },
+    {
+      "source": "/global",
+      "destination": "https://ko-fi.com/ernestli/shop",
+      "permanent": false
+    },
+    {
+      "source": "/kofi",
+      "destination": "https://ko-fi.com/ernestli/shop",
+      "permanent": false
+    },
+    {
+      "source": "/payhip",
+      "destination": "https://payhip.com/ernestLi",
+      "permanent": false
+    },
+    {
+      "source": "/gumroad",
+      "destination": "https://licorice620.gumroad.com/",
+      "permanent": false
+    },
+    {
+      "source": "/itch",
+      "destination": "https://lcclicheng.itch.io/",
+      "permanent": false
+    },
+    {
+      "source": "/k1",
+      "destination": "/#k1",
+      "permanent": false
+    },
+    {
+      "source": "/k1-jp",
+      "destination": "https://ernestli.booth.pm/items/9498883",
+      "permanent": false
+    },
+    {
+      "source": "/k1-booth",
+      "destination": "https://ernestli.booth.pm/items/9498883",
+      "permanent": false
+    },
+    {
+      "source": "/k1-en",
+      "destination": "https://ko-fi.com/s/9af14fcb69",
+      "permanent": false
+    },
+    {
+      "source": "/k1-kofi",
+      "destination": "https://ko-fi.com/s/9af14fcb69",
+      "permanent": false
+    },
+    {
+      "source": "/k1-payhip",
+      "destination": "https://payhip.com/b/OqZVU",
+      "permanent": false
+    },
+    {
+      "source": "/k1-gumroad",
+      "destination": "https://licorice620.gumroad.com/l/nrqikk",
+      "permanent": false
+    },
+    {
+      "source": "/k1-itch",
+      "destination": "https://lcclicheng.itch.io/ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20",
+      "permanent": false
+    },
+    {
+      "source": "/k2",
+      "destination": "/#k2",
+      "permanent": false
+    },
+    {
+      "source": "/k2-jp",
+      "destination": "https://ernestli.booth.pm/items/9498891",
+      "permanent": false
+    },
+    {
+      "source": "/k2-booth",
+      "destination": "https://ernestli.booth.pm/items/9498891",
+      "permanent": false
+    },
+    {
+      "source": "/k2-en",
+      "destination": "https://ko-fi.com/s/5091d6ff53",
+      "permanent": false
+    },
+    {
+      "source": "/k2-kofi",
+      "destination": "https://ko-fi.com/s/5091d6ff53",
+      "permanent": false
+    },
+    {
+      "source": "/k2-payhip",
+      "destination": "https://payhip.com/b/3UWqO",
+      "permanent": false
+    },
+    {
+      "source": "/k2-gumroad",
+      "destination": "https://licorice620.gumroad.com/l/txffg",
+      "permanent": false
+    },
+    {
+      "source": "/k2-itch",
+      "destination": "https://lcclicheng.itch.io/k2-novel-to-storyboard-cinematic-prompt-engineering-kit-v20",
+      "permanent": false
+    },
+    {
+      "source": "/free",
+      "destination": "/#free",
+      "permanent": false
+    },
+    {
+      "source": "/checklist",
+      "destination": "https://rillvela.booth.pm/items/9489107",
+      "permanent": false
+    },
+    {
+      "source": "/quicksheet",
+      "destination": "https://rillvela.booth.pm/items/9490896",
+      "permanent": false
+    },
+    {
+      "source": "/frames",
+      "destination": "https://github.com/lcclicheng/ai-video-frame-extractor",
+      "permanent": false
+    },
+    {
+      "source": "/github",
+      "destination": "https://github.com/lcclicheng/ai-video-frame-extractor",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio",
+      "destination": "https://portfolio.ernestbuilds.top/",
+      "permanent": false
+    },
+    {
+      "source": "/x",
+      "destination": "https://x.com/rillvela",
+      "permanent": false
+    }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
     }
   ]

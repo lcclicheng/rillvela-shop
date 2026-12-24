@@ -7,7 +7,7 @@
   <meta name="description" content="Rillvela Studio (Ernest Li / @rillvela) — AI漫画動画の量産パイプライン設計と4次元品質管理。日本語ストア(BOOTH)、海外ストア、無料ツール＆チェックリスト、ポートフォリオへのリンク集。">
   <meta name="theme-color" content="#0b0d14">
   <meta property="og:title" content="Rillvela Studio | AI Manga-Drama Production & QC Kits">
-  <meta property="og:description" content="JP store (BOOTH), global store, free QC checklists & tools, portfolio and X — all in one place.">
+  <meta property="og:description" content="JP store (BOOTH), global stores (Ko-fi, Payhip, Gumroad, itch.io), K1 &amp; K2 kits, free QC checklists & tools, portfolio and X — all in one place.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://shop.ernestbuilds.top/">
   <link rel="canonical" href="https://shop.ernestbuilds.top/">
@@ -61,16 +61,27 @@
 -->
 <script id="link-config" type="application/json">
 {
-  "jpStore":        { "url": "https://rillvela.booth.pm/",               "enabled": true },
-  "enStore":        { "url": "https://ko-fi.com/rillvela/shop",           "enabled": true },
-  "enStoreAlt":     { "url": "https://PLACEHOLDER-payhip-store-url/",     "enabled": false },
-  "freeChecklist":  { "url": "https://rillvela.booth.pm/items/9489107",   "enabled": true },
-  "freeQuickSheet": { "url": "https://rillvela.booth.pm/items/9490896",   "enabled": true },
-  "freeFrameTool":  { "url": "https://rillvela.booth.pm/items/9490905",   "enabled": true },
-  "github":         { "url": "https://github.com/lcclicheng/ai-video-frame-extractor", "enabled": true },
-  "k1":             { "url": "https://rillvela.booth.pm/",               "enabled": false },
-  "portfolio":      { "url": "https://portfolio.ernestbuilds.top/",      "enabled": true },
-  "x":              { "url": "https://x.com/rillvela",                    "enabled": true }
+  "jpStore":        { "url": "https://ernestli.booth.pm/",                                            "enabled": true },
+  "enStore":        { "url": "https://ko-fi.com/ernestli/shop",                                       "enabled": true },
+  "payhipStore":    { "url": "https://payhip.com/ernestLi",                                           "enabled": true },
+  "gumroadStore":   { "url": "https://licorice620.gumroad.com/",                                      "enabled": true },
+  "itchStore":      { "url": "https://lcclicheng.itch.io/",                                           "enabled": true },
+  "k1Booth":        { "url": "https://ernestli.booth.pm/items/9498883",                               "enabled": true },
+  "k1Kofi":         { "url": "https://ko-fi.com/s/9af14fcb69",                                        "enabled": true },
+  "k1Payhip":       { "url": "https://payhip.com/b/OqZVU",                                            "enabled": true },
+  "k1Gumroad":      { "url": "https://licorice620.gumroad.com/l/nrqikk",                              "enabled": true },
+  "k1Itch":         { "url": "https://lcclicheng.itch.io/ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20", "enabled": true },
+  "k2Booth":        { "url": "https://ernestli.booth.pm/items/9498891",                               "enabled": true },
+  "k2Kofi":         { "url": "https://ko-fi.com/s/5091d6ff53",                                        "enabled": true },
+  "k2Payhip":       { "url": "https://payhip.com/b/3UWqO",                                            "enabled": true },
+  "k2Gumroad":      { "url": "https://licorice620.gumroad.com/l/txffg",                               "enabled": true },
+  "k2Itch":         { "url": "https://lcclicheng.itch.io/k2-novel-to-storyboard-cinematic-prompt-engineering-kit-v20", "enabled": true },
+  "freeChecklist":  { "url": "https://rillvela.booth.pm/items/9489107",                               "enabled": true },
+  "freeQuickSheet": { "url": "https://rillvela.booth.pm/items/9490896",                               "enabled": true },
+  "freeFrameTool":  { "url": "https://rillvela.booth.pm/items/9490905",                               "enabled": true },
+  "github":         { "url": "https://github.com/lcclicheng/ai-video-frame-extractor",                "enabled": true },
+  "portfolio":      { "url": "https://portfolio.ernestbuilds.top/",                                   "enabled": true },
+  "x":              { "url": "https://x.com/rillvela",                                                "enabled": true }
 }
 </script>
 
@@ -95,21 +106,69 @@
 
   <h2 data-t="hStores">ストア / Stores</h2>
   <nav class="links">
-    <a class="btn primary" data-link="jpStore" href="https://rillvela.booth.pm/" rel="noopener">
+    <a class="btn primary" data-link="jpStore" href="https://ernestli.booth.pm/" rel="noopener">
       <span class="ico" aria-hidden="true">🇯🇵</span>
       <span class="txt"><b data-t="jp">日本語ストア（BOOTH）</b><span data-t="jpSub">テンプレート・検品キット・バンドル（円）</span></span>
       <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn primary" data-link="enStore" href="https://ko-fi.com/rillvela/shop" rel="noopener">
+    <a class="btn primary" data-link="enStore" href="https://ko-fi.com/ernestli/shop" rel="noopener">
       <span class="ico" aria-hidden="true">🌐</span>
-      <span class="txt"><b data-t="en">Global / English Store</b><span data-t="enSub">English production kits &amp; bundles (USD)</span></span>
+      <span class="txt"><b data-t="en">Global / English Store（Ko-fi）</b><span data-t="enSub">English production kits &amp; bundles (USD)</span></span>
       <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="enStoreAlt" role="link" aria-disabled="true" rel="noopener">
+    <a class="btn" data-link="payhipStore" href="https://payhip.com/ernestLi" rel="noopener">
       <span class="ico" aria-hidden="true">🛍️</span>
-      <span class="txt"><b>Payhip Store</b><span data-t="altSub">準備中 / coming soon</span></span>
+      <span class="txt"><b data-t="payhip">Payhip Store</b><span data-t="payhipSub">Global kits (USD)</span></span>
       <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" id="k1" data-link="k1" role="link" aria-disabled="true" rel="noopener">
+    <a class="btn" data-link="gumroadStore" href="https://licorice620.gumroad.com/" rel="noopener">
+      <span class="ico" aria-hidden="true">💗</span>
+      <span class="txt"><b data-t="gumroad">Gumroad Store</b><span data-t="gumroadSub">Global kits (USD)</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" data-link="itchStore" href="https://lcclicheng.itch.io/" rel="noopener">
+      <span class="ico" aria-hidden="true">🎮</span>
+      <span class="txt"><b data-t="itch">itch.io Store</b><span data-t="itchSub">Global kits (USD)</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+  </nav>
+
+  <h2 data-t="hKits">キット / Kits</h2>
+  <nav class="links">
+    <a class="btn primary" id="k1" data-link="k1Booth" href="https://ernestli.booth.pm/items/9498883" rel="noopener">
       <span class="ico" aria-hidden="true">🎬</span>
-      <span class="txt"><b data-t="k1">K1 複数クリップ連結・継ぎ目修復 検収パック</b><span data-t="k1Sub">準備中 / coming soon</span></span>
+      <span class="txt"><b data-t="k1">K1 複数クリップ連結・継ぎ目修復 検収パック</b><span data-t="k1BoothSub">BOOTH · ¥2,480（日本語）</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" data-link="k1Kofi" href="https://ko-fi.com/s/9af14fcb69" rel="noopener">
+      <span class="ico" aria-hidden="true">🎬</span>
+      <span class="txt"><b data-t="k1en">K1 Multi-Clip Stitching &amp; Seam-Repair Acceptance Kit</b><span>Ko-fi · $24 (English)</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" data-link="k1Payhip" href="https://payhip.com/b/OqZVU" rel="noopener">
+      <span class="ico" aria-hidden="true">🎬</span>
+      <span class="txt"><b data-t="k1en">K1 Multi-Clip Stitching &amp; Seam-Repair Acceptance Kit</b><span>Payhip · $24 (English)</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" data-link="k1Gumroad" href="https://licorice620.gumroad.com/l/nrqikk" rel="noopener">
+      <span class="ico" aria-hidden="true">🎬</span>
+      <span class="txt"><b data-t="k1en">K1 Multi-Clip Stitching &amp; Seam-Repair Acceptance Kit</b><span>Gumroad · $24 (English)</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" data-link="k1Itch" href="https://lcclicheng.itch.io/ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20" rel="noopener">
+      <span class="ico" aria-hidden="true">🎬</span>
+      <span class="txt"><b data-t="k1en">K1 Multi-Clip Stitching &amp; Seam-Repair Acceptance Kit</b><span>itch.io · $24 (English)</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn primary" id="k2" data-link="k2Booth" href="https://ernestli.booth.pm/items/9498891" rel="noopener">
+      <span class="ico" aria-hidden="true">🎞️</span>
+      <span class="txt"><b data-t="k2">K2 小説→絵コンテ 映像プロンプト設計キット</b><span data-t="k2BoothSub">BOOTH · ¥1,980（日本語）</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" data-link="k2Kofi" href="https://ko-fi.com/s/5091d6ff53" rel="noopener">
+      <span class="ico" aria-hidden="true">🎞️</span>
+      <span class="txt"><b data-t="k2en">K2 Novel-to-Storyboard Cinematic Prompt Engineering Kit</b><span>Ko-fi · $19 (English)</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" data-link="k2Payhip" href="https://payhip.com/b/3UWqO" rel="noopener">
+      <span class="ico" aria-hidden="true">🎞️</span>
+      <span class="txt"><b data-t="k2en">K2 Novel-to-Storyboard Cinematic Prompt Engineering Kit</b><span>Payhip · $19 (English)</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" data-link="k2Gumroad" href="https://licorice620.gumroad.com/l/txffg" rel="noopener">
+      <span class="ico" aria-hidden="true">🎞️</span>
+      <span class="txt"><b data-t="k2en">K2 Novel-to-Storyboard Cinematic Prompt Engineering Kit</b><span>Gumroad · $19 (English)</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" data-link="k2Itch" href="https://lcclicheng.itch.io/k2-novel-to-storyboard-cinematic-prompt-engineering-kit-v20" rel="noopener">
+      <span class="ico" aria-hidden="true">🎞️</span>
+      <span class="txt"><b data-t="k2en">K2 Novel-to-Storyboard Cinematic Prompt Engineering Kit</b><span>itch.io · $19 (English)</span></span>
       <span class="arrow" aria-hidden="true">›</span></a>
   </nav>
 
@@ -169,8 +228,12 @@
       tagline: "AI漫画動画の量産パイプライン設計 ＋ 4次元品質管理", taglineSub: "AI manga-drama production pipelines & 4D quality control",
       s1: "本の商用AI漫画動画", s2: "人の制作チーム", s3: "本/日のAI動画検品",
       hStores: "ストア", jp: "日本語ストア（BOOTH）", jpSub: "テンプレート・検品キット・バンドル（円）",
-      en: "海外 / 英語ストア", enSub: "英語版制作キット＆バンドル（USD）", altSub: "準備中",
-      k1: "K1 複数クリップ連結・継ぎ目修復 検収パック", k1Sub: "準備中（近日公開）",
+      en: "海外 / 英語ストア（Ko-fi）", enSub: "英語版制作キット＆バンドル（USD）",
+      payhip: "Payhip ストア", payhipSub: "海外向けキット（USD）", gumroad: "Gumroad ストア", gumroadSub: "海外向けキット（USD）", itch: "itch.io ストア", itchSub: "海外向けキット（USD）",
+      hKits: "キット", k1: "K1 複数クリップ連結・継ぎ目修復 検収パック", k1BoothSub: "BOOTH · ¥2,480（日本語）",
+      k1en: "K1 複数クリップ連結・継ぎ目修復 検収パック（英語版）",
+      k2: "K2 小説→絵コンテ 映像プロンプト設計キット", k2BoothSub: "BOOTH · ¥1,980（日本語）",
+      k2en: "K2 小説→絵コンテ 映像プロンプト設計キット（英語版）",
       hFree: "無料ツール＆チェックリスト", f1: "納品前 15項目チェックリスト（無料）", f1Sub: "AI漫画動画の納品前チェック",
       f2: "4次元検品クイックシート（無料）", f2Sub: "構図・色彩・光影・動き",
       f3: "先頭・最終フレーム一括抽出ツール（GitHub・無料）", f3Sub: "pip インストール不要・Windows ドラッグ＆ドロップ対応",
@@ -181,8 +244,12 @@
       tagline: "AI manga-drama production pipeline design + 4D quality control", taglineSub: "AI漫画動画の量産パイプライン設計 ＋ 4次元品質管理",
       s1: "commercial AI manga-dramas", s2: "person production team", s3: "AI clips QC'd per day",
       hStores: "Stores", jp: "Japanese Store (BOOTH)", jpSub: "Templates, QC kits & bundles (JPY)",
-      en: "Global / English Store", enSub: "English production kits & bundles (USD)", altSub: "Coming soon",
-      k1: "K1 Multi-Clip Stitching & Seam-Repair Acceptance Kit", k1Sub: "Coming soon",
+      en: "Global / English Store (Ko-fi)", enSub: "English production kits & bundles (USD)",
+      payhip: "Payhip Store", payhipSub: "Global kits (USD)", gumroad: "Gumroad Store", gumroadSub: "Global kits (USD)", itch: "itch.io Store", itchSub: "Global kits (USD)",
+      hKits: "Kits", k1: "K1 Multi-Clip Stitching & Seam-Repair Acceptance Kit", k1BoothSub: "BOOTH · ¥2,480 (Japanese)",
+      k1en: "K1 Multi-Clip Stitching & Seam-Repair Acceptance Kit",
+      k2: "K2 Novel-to-Storyboard Cinematic Prompt Engineering Kit", k2BoothSub: "BOOTH · ¥1,980 (Japanese)",
+      k2en: "K2 Novel-to-Storyboard Cinematic Prompt Engineering Kit",
       hFree: "Free tools & checklists", f1: "15-Item Pre-Delivery QC Checklist (Free)", f1Sub: "納品前 15項目チェックリスト",
       f2: "4D QC Quick Sheet (Free)", f2Sub: "Composition · Color · Lighting · Motion",
       f3: "First/Last Frame Extractor (GitHub, Free)", f3Sub: "Zero pip installs · Windows drag-and-drop",
