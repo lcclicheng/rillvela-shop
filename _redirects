@@ -1,0 +1,31 @@
+# Cloudflare Pages / Netlify redirects for shop.ernestbuilds.top
+# Format:  <short path>  <destination>  <status>
+# 302 = temporary, so browsers/X don't cache the old store when you switch.
+# To move a short link to a new store, change ONLY the destination URL here
+# (and the matching entry in vercel.json and the LINK CONFIG in index.html).
+
+/jp          https://rillvela.booth.pm/                              302
+/jp/         https://rillvela.booth.pm/                              302
+/booth       https://rillvela.booth.pm/                              302
+
+/en          https://ko-fi.com/rillvela/shop                         302
+/en/         https://ko-fi.com/rillvela/shop                         302
+/global      https://ko-fi.com/rillvela/shop                         302
+
+# /free lands on the free-tools section of this hub, so free downloads can move stores later
+/free        /#free                                                  302
+/free/       /#free                                                  302
+/checklist   https://rillvela.booth.pm/items/9489107                 302
+/quicksheet  https://rillvela.booth.pm/items/9490896                 302
+/frames      https://github.com/lcclicheng/ai-video-frame-extractor  302
+/github      https://github.com/lcclicheng/ai-video-frame-extractor  302
+
+# K1 kit is not published yet -> shows the "coming soon" K1 button on the hub.
+# When K1 is live, point /k1 at its product page.
+/k1          /#k1                                                    302
+/k1/         /#k1                                                    302
+
+/portfolio   https://portfolio.ernestbuilds.top/                     302
+/portfolio/  https://portfolio.ernestbuilds.top/                     302
+/x           https://x.com/rillvela                                  302
+/x/          https://x.com/rillvela                                  302

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/jp", "destination": "https://rillvela.booth.pm/", "permanent": false },
+    { "source": "/booth", "destination": "https://rillvela.booth.pm/", "permanent": false },
+    { "source": "/en", "destination": "https://ko-fi.com/rillvela/shop", "permanent": false },
+    { "source": "/global", "destination": "https://ko-fi.com/rillvela/shop", "permanent": false },
+    { "source": "/free", "destination": "/#free", "permanent": false },
+    { "source": "/checklist", "destination": "https://rillvela.booth.pm/items/9489107", "permanent": false },
+    { "source": "/quicksheet", "destination": "https://rillvela.booth.pm/items/9490896", "permanent": false },
+    { "source": "/frames", "destination": "https://github.com/lcclicheng/ai-video-frame-extractor", "permanent": false },
+    { "source": "/github", "destination": "https://github.com/lcclicheng/ai-video-frame-extractor", "permanent": false },
+    { "source": "/k1", "destination": "/#k1", "permanent": false },
+    { "source": "/portfolio", "destination": "https://portfolio.ernestbuilds.top/", "permanent": false },
+    { "source": "/x", "destination": "https://x.com/rillvela", "permanent": false }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rillvela Studio | AI漫画動画 量産・品質管理キット</title>
+  <meta name="description" content="Rillvela Studio (Ernest Li / @rillvela) — AI漫画動画の量産パイプライン設計と4次元品質管理。日本語ストア(BOOTH)、海外ストア、無料ツール＆チェックリスト、ポートフォリオへのリンク集。">
+  <meta name="theme-color" content="#0b0d14">
+  <meta property="og:title" content="Rillvela Studio | AI Manga-Drama Production & QC Kits">
+  <meta property="og:description" content="JP store (BOOTH), global store, free QC checklists & tools, portfolio and X — all in one place.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shop.ernestbuilds.top/">
+  <link rel="canonical" href="https://shop.ernestbuilds.top/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d14'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='36' font-weight='700' text-anchor='middle' fill='%23f5c26b'%3ER%3C/text%3E%3C/svg%3E">
+  <style>
+    :root{--bg:#0b0d14;--card:#141826;--card2:#1a1f30;--line:#262c42;--text:#eef0f7;--muted:#9aa1b8;--gold:#f5c26b;--accent:#7c8cff}
+    *{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%}
+    body{margin:0;background:radial-gradient(1200px 600px at 50% -200px,#1c2240 0%,var(--bg) 60%);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI","Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;line-height:1.55;min-height:100vh}
+    main{max-width:560px;margin:0 auto;padding:28px 18px 40px}
+    header{text-align:center;margin-bottom:22px}
+    .avatar{width:76px;height:76px;border-radius:22px;margin:0 auto 12px;display:grid;place-items:center;font-size:36px;font-weight:800;color:#0b0d14;background:linear-gradient(135deg,#f5c26b,#ff9f6b);box-shadow:0 8px 30px rgba(245,194,107,.25)}
+    h1{font-size:24px;margin:0 0 4px;letter-spacing:.02em}
+    .handle{color:var(--muted);font-size:14px;margin:0 0 12px}
+    .handle a{color:var(--gold);text-decoration:none}
+    .tagline{font-size:15px;margin:0;color:var(--text)}
+    .tagline small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+    .lang{display:inline-flex;margin-top:14px;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+    .lang button{background:transparent;color:var(--muted);border:0;padding:6px 14px;font-size:13px;cursor:pointer}
+    .lang button[aria-pressed="true"]{background:var(--card2);color:var(--text)}
+    h2{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:26px 0 10px 4px;font-weight:600}
+    .links{display:flex;flex-direction:column;gap:10px}
+    a.btn{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--text);text-decoration:none;transition:transform .12s ease,border-color .12s ease,background .12s ease}
+    a.btn:hover,a.btn:focus-visible{transform:translateY(-1px);border-color:var(--accent);background:var(--card2);outline:none}
+    a.btn.primary{border-color:rgba(245,194,107,.45);background:linear-gradient(135deg,#1c1f2e,#20243a)}
+    .ico{flex:0 0 40px;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:#0f1220}
+    .txt{flex:1;min-width:0}
+    .txt b{display:block;font-size:15.5px;font-weight:650}
+    .txt span{display:block;font-size:12.5px;color:var(--muted)}
+    .arrow{color:var(--muted);font-size:18px}
+    .soon{opacity:.55;pointer-events:none}
+    .badge{font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
+    .stats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
+    .stats b{display:block;font-size:17px;color:var(--gold)}
+    .stats span{font-size:11px;color:var(--muted)}
+    footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
+    .hidden{display:none!important}
+    @media (prefers-reduced-motion:reduce){a.btn{transition:none}}
+  </style>
+</head>
+<body>
+<!--
+  ============================================================
+  LINK CONFIG — edit ONLY the URLs below to re-point every button
+  and every short link (/jp /en /free /k1 /portfolio /x).
+  Short links are handled by _redirects (Cloudflare/Netlify) or
+  vercel.json — keep those files in sync when you change a URL.
+  Set "enabled": false to show a button as "Coming soon".
+  ============================================================
+-->
+<script id="link-config" type="application/json">
+{
+  "jpStore":        { "url": "https://rillvela.booth.pm/",               "enabled": true },
+  "enStore":        { "url": "https://ko-fi.com/rillvela/shop",           "enabled": true },
+  "enStoreAlt":     { "url": "https://PLACEHOLDER-payhip-store-url/",     "enabled": false },
+  "freeChecklist":  { "url": "https://rillvela.booth.pm/items/9489107",   "enabled": true },
+  "freeQuickSheet": { "url": "https://rillvela.booth.pm/items/9490896",   "enabled": true },
+  "freeFrameTool":  { "url": "https://rillvela.booth.pm/items/9490905",   "enabled": true },
+  "github":         { "url": "https://github.com/lcclicheng/ai-video-frame-extractor", "enabled": true },
+  "k1":             { "url": "https://rillvela.booth.pm/",               "enabled": false },
+  "portfolio":      { "url": "https://portfolio.ernestbuilds.top/",      "enabled": true },
+  "x":              { "url": "https://x.com/rillvela",                    "enabled": true }
+}
+</script>
+
+<main>
+  <header>
+    <div class="avatar" aria-hidden="true">R</div>
+    <h1>Rillvela Studio</h1>
+    <p class="handle">Ernest Li · <a href="https://x.com/rillvela" data-link="x" rel="noopener">@rillvela</a></p>
+    <p class="tagline" data-t="tagline">AI漫画動画の量産パイプライン設計 ＋ 4次元品質管理
+      <small data-t="taglineSub">AI manga-drama production pipelines &amp; 4D quality control</small></p>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ja" aria-pressed="true">日本語</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+    </div>
+  </header>
+
+  <div class="stats" aria-label="Track record">
+    <div><b>5</b><span data-t="s1">本の商用AI漫画動画</span></div>
+    <div><b>24</b><span data-t="s2">人の制作チーム</span></div>
+    <div><b>1,000+</b><span data-t="s3">本/日のAI動画検品</span></div>
+  </div>
+
+  <h2 data-t="hStores">ストア / Stores</h2>
+  <nav class="links">
+    <a class="btn primary" data-link="jpStore" href="https://rillvela.booth.pm/" rel="noopener">
+      <span class="ico" aria-hidden="true">🇯🇵</span>
+      <span class="txt"><b data-t="jp">日本語ストア（BOOTH）</b><span data-t="jpSub">テンプレート・検品キット・バンドル（円）</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn primary" data-link="enStore" href="https://ko-fi.com/rillvela/shop" rel="noopener">
+      <span class="ico" aria-hidden="true">🌐</span>
+      <span class="txt"><b data-t="en">Global / English Store</b><span data-t="enSub">English production kits &amp; bundles (USD)</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" data-link="enStoreAlt" role="link" aria-disabled="true" rel="noopener">
+      <span class="ico" aria-hidden="true">🛍️</span>
+      <span class="txt"><b>Payhip Store</b><span data-t="altSub">準備中 / coming soon</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" id="k1" data-link="k1" role="link" aria-disabled="true" rel="noopener">
+      <span class="ico" aria-hidden="true">🎬</span>
+      <span class="txt"><b data-t="k1">K1 複数クリップ連結・継ぎ目修復 検収パック</b><span data-t="k1Sub">準備中 / coming soon</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+  </nav>
+
+  <h2 id="free" data-t="hFree">無料ツール＆チェックリスト / Free tools</h2>
+  <nav class="links">
+    <a class="btn" data-link="freeChecklist" href="https://rillvela.booth.pm/items/9489107" rel="noopener">
+      <span class="ico" aria-hidden="true">✅</span>
+      <span class="txt"><b data-t="f1">納品前 15項目チェックリスト（無料）</b><span data-t="f1Sub">15-item pre-delivery QC checklist</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" data-link="freeQuickSheet" href="https://rillvela.booth.pm/items/9490896" rel="noopener">
+      <span class="ico" aria-hidden="true">📋</span>
+      <span class="txt"><b data-t="f2">4次元検品クイックシート（無料）</b><span data-t="f2Sub">4D QC quick sheet: 構図・色彩・光影・動き</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" data-link="github" href="https://github.com/lcclicheng/ai-video-frame-extractor" rel="noopener">
+      <span class="ico" aria-hidden="true">🎞️</span>
+      <span class="txt"><b data-t="f3">先頭・最終フレーム一括抽出ツール（GitHub・無料）</b><span data-t="f3Sub">Frame extractor: first/last frames, zero pip installs</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" data-link="freeFrameTool" href="https://rillvela.booth.pm/items/9490905" rel="noopener">
+      <span class="ico" aria-hidden="true">🪟</span>
+      <span class="txt"><b data-t="f4">フレーム抽出ツール BOOTH版（無料）</b><span data-t="f4Sub">Same tool as a BOOTH free download</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+  </nav>
+
+  <h2 data-t="hMore">その他 / More</h2>
+  <nav class="links">
+    <a class="btn" data-link="portfolio" href="https://portfolio.ernestbuilds.top/" rel="noopener">
+      <span class="ico" aria-hidden="true">💼</span>
+      <span class="txt"><b data-t="p">ポートフォリオ / Portfolio</b><span data-t="pSub">実績・制作フロー / work &amp; pipeline</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="btn" data-link="x" href="https://x.com/rillvela" rel="noopener">
+      <span class="ico" aria-hidden="true">𝕏</span>
+      <span class="txt"><b data-t="x">X（旧Twitter）でフォロー</b><span data-t="xSub">Daily AI manga-drama production &amp; QC tips</span></span>
+      <span class="arrow" aria-hidden="true">›</span></a>
+  </nav>
+
+  <footer>© <span id="year">2026</span> Rillvela Studio · Ernest Li</footer>
+</main>
+
+<script>
+(function () {
+  var cfg = {};
+  try { cfg = JSON.parse(document.getElementById("link-config").textContent); } catch (e) { cfg = {}; }
+  document.querySelectorAll("[data-link]").forEach(function (a) {
+    var item = cfg[a.getAttribute("data-link")];
+    if (!item) return;
+    if (item.enabled === false || !item.url || item.url.indexOf("PLACEHOLDER") !== -1) {
+      a.classList.add("soon");
+      a.setAttribute("aria-disabled", "true");
+      a.removeAttribute("href");
+    } else {
+      a.setAttribute("href", item.url);
+    }
+  });
+
+  var I18N = {
+    ja: {
+      tagline: "AI漫画動画の量産パイプライン設計 ＋ 4次元品質管理", taglineSub: "AI manga-drama production pipelines & 4D quality control",
+      s1: "本の商用AI漫画動画", s2: "人の制作チーム", s3: "本/日のAI動画検品",
+      hStores: "ストア", jp: "日本語ストア（BOOTH）", jpSub: "テンプレート・検品キット・バンドル（円）",
+      en: "海外 / 英語ストア", enSub: "英語版制作キット＆バンドル（USD）", altSub: "準備中",
+      k1: "K1 複数クリップ連結・継ぎ目修復 検収パック", k1Sub: "準備中（近日公開）",
+      hFree: "無料ツール＆チェックリスト", f1: "納品前 15項目チェックリスト（無料）", f1Sub: "AI漫画動画の納品前チェック",
+      f2: "4次元検品クイックシート（無料）", f2Sub: "構図・色彩・光影・動き",
+      f3: "先頭・最終フレーム一括抽出ツール（GitHub・無料）", f3Sub: "pip インストール不要・Windows ドラッグ＆ドロップ対応",
+      f4: "フレーム抽出ツール BOOTH版（無料）", f4Sub: "BOOTHから無料ダウンロード",
+      hMore: "その他", p: "ポートフォリオ", pSub: "実績・制作フロー", x: "X（旧Twitter）でフォロー", xSub: "AI漫画動画の制作・検品ノウハウを発信中"
+    },
+    en: {
+      tagline: "AI manga-drama production pipeline design + 4D quality control", taglineSub: "AI漫画動画の量産パイプライン設計 ＋ 4次元品質管理",
+      s1: "commercial AI manga-dramas", s2: "person production team", s3: "AI clips QC'd per day",
+      hStores: "Stores", jp: "Japanese Store (BOOTH)", jpSub: "Templates, QC kits & bundles (JPY)",
+      en: "Global / English Store", enSub: "English production kits & bundles (USD)", altSub: "Coming soon",
+      k1: "K1 Multi-Clip Stitching & Seam-Repair Acceptance Kit", k1Sub: "Coming soon",
+      hFree: "Free tools & checklists", f1: "15-Item Pre-Delivery QC Checklist (Free)", f1Sub: "納品前 15項目チェックリスト",
+      f2: "4D QC Quick Sheet (Free)", f2Sub: "Composition · Color · Lighting · Motion",
+      f3: "First/Last Frame Extractor (GitHub, Free)", f3Sub: "Zero pip installs · Windows drag-and-drop",
+      f4: "Frame Extractor on BOOTH (Free)", f4Sub: "Same tool as a BOOTH free download",
+      hMore: "More", p: "Portfolio", pSub: "Work & production pipeline", x: "Follow on X", xSub: "Daily AI manga-drama production & QC tips"
+    }
+  };
+
+  function setLang(lang) {
+    var dict = I18N[lang] || I18N.ja;
+    document.documentElement.lang = lang;
+    document.querySelectorAll("[data-t]").forEach(function (el) {
+      var v = dict[el.getAttribute("data-t")];
+      if (v == null) return;
+      var small = el.querySelector("small");
+      if (small) {
+        el.replaceChild(document.createTextNode(v), el.firstChild);
+      } else {
+        el.textContent = v;
+      }
+    });
+    document.querySelectorAll(".lang button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang));
+    });
+    try { localStorage.setItem("rillvela-lang", lang); } catch (e) {}
+  }
+
+  document.querySelectorAll(".lang button").forEach(function (b) {
+    b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+  });
+
+  var saved = null;
+  try { saved = localStorage.getItem("rillvela-lang"); } catch (e) {}
+  var initial = saved || ((navigator.language || "ja").toLowerCase().indexOf("ja") === 0 ? "ja" : "en");
+  setLang(initial);
+  document.getElementById("year").textContent = String(new Date().getFullYear());
+})();
+</script>
+</body>
+</html>
