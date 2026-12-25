@@ -1,81 +1,126 @@
-# Cloudflare Pages / Netlify redirects for shop.ernestbuilds.top
-# Format:  <short path>  <destination>  <status>
-# 302 = temporary, so browsers/X don't cache the old store when you switch.
-# To move a short link to a new store, change ONLY the destination URL here
-# (and the matching entry in vercel.json, the fallback <slug>/index.html page,
-# and the LINK CONFIG in index.html).
-# Updated 2026-12-24: all stores point to the new email-based storefronts.
-
-/jp          https://ernestli.booth.pm/  302
-/jp/         https://ernestli.booth.pm/  302
-/booth       https://ernestli.booth.pm/  302
-/booth/      https://ernestli.booth.pm/  302
-
-/en          https://ko-fi.com/ernestli/shop  302
-/en/         https://ko-fi.com/ernestli/shop  302
-/global      https://ko-fi.com/ernestli/shop  302
-/global/     https://ko-fi.com/ernestli/shop  302
-
-/kofi        https://ko-fi.com/ernestli/shop  302
-/kofi/       https://ko-fi.com/ernestli/shop  302
-
-/payhip      https://payhip.com/ernestLi  302
-/payhip/     https://payhip.com/ernestLi  302
-
-/gumroad     https://licorice620.gumroad.com/  302
-/gumroad/    https://licorice620.gumroad.com/  302
-
-/itch        https://lcclicheng.itch.io/  302
-/itch/       https://lcclicheng.itch.io/  302
-
-/k1          /#k1  302
-/k1-jp       https://ernestli.booth.pm/items/9498883  302
-/k1-jp/      https://ernestli.booth.pm/items/9498883  302
-/k1-booth    https://ernestli.booth.pm/items/9498883  302
-/k1-booth/   https://ernestli.booth.pm/items/9498883  302
-/k1-en       https://ko-fi.com/s/9af14fcb69  302
-/k1-en/      https://ko-fi.com/s/9af14fcb69  302
-/k1-kofi     https://ko-fi.com/s/9af14fcb69  302
-/k1-kofi/    https://ko-fi.com/s/9af14fcb69  302
-/k1-payhip   https://payhip.com/b/OqZVU  302
+/jp  https://ernestli.booth.pm/  302
+/jp/  https://ernestli.booth.pm/  302
+/booth  https://ernestli.booth.pm/  302
+/booth/  https://ernestli.booth.pm/  302
+/en  https://ko-fi.com/ernestli/shop  302
+/en/  https://ko-fi.com/ernestli/shop  302
+/global  https://ko-fi.com/ernestli/shop  302
+/global/  https://ko-fi.com/ernestli/shop  302
+/kofi  https://ko-fi.com/ernestli/shop  302
+/kofi/  https://ko-fi.com/ernestli/shop  302
+/payhip  https://payhip.com/ernestLi  302
+/payhip/  https://payhip.com/ernestLi  302
+/gumroad  https://licorice620.gumroad.com/  302
+/gumroad/  https://licorice620.gumroad.com/  302
+/itch  https://lcclicheng.itch.io/  302
+/itch/  https://lcclicheng.itch.io/  302
+/k1-jp  https://ernestli.booth.pm/items/9498883  302
+/k1-jp/  https://ernestli.booth.pm/items/9498883  302
+/k1-booth  https://ernestli.booth.pm/items/9498883  302
+/k1-booth/  https://ernestli.booth.pm/items/9498883  302
+/k1-en  https://ko-fi.com/s/9af14fcb69  302
+/k1-en/  https://ko-fi.com/s/9af14fcb69  302
+/k1-kofi  https://ko-fi.com/s/9af14fcb69  302
+/k1-kofi/  https://ko-fi.com/s/9af14fcb69  302
+/k1-payhip  https://payhip.com/b/OqZVU  302
 /k1-payhip/  https://payhip.com/b/OqZVU  302
 /k1-gumroad  https://licorice620.gumroad.com/l/nrqikk  302
-/k1-gumroad/ https://licorice620.gumroad.com/l/nrqikk  302
-/k1-itch     https://lcclicheng.itch.io/ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20  302
-/k1-itch/    https://lcclicheng.itch.io/ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20  302
-
-/k2          /#k2  302
-/k2-jp       https://ernestli.booth.pm/items/9498891  302
-/k2-jp/      https://ernestli.booth.pm/items/9498891  302
-/k2-booth    https://ernestli.booth.pm/items/9498891  302
-/k2-booth/   https://ernestli.booth.pm/items/9498891  302
-/k2-en       https://ko-fi.com/s/5091d6ff53  302
-/k2-en/      https://ko-fi.com/s/5091d6ff53  302
-/k2-kofi     https://ko-fi.com/s/5091d6ff53  302
-/k2-kofi/    https://ko-fi.com/s/5091d6ff53  302
-/k2-payhip   https://payhip.com/b/3UWqO  302
+/k1-gumroad/  https://licorice620.gumroad.com/l/nrqikk  302
+/k1-itch  https://lcclicheng.itch.io/ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20  302
+/k1-itch/  https://lcclicheng.itch.io/ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20  302
+/k2-jp  https://ernestli.booth.pm/items/9498891  302
+/k2-jp/  https://ernestli.booth.pm/items/9498891  302
+/k2-booth  https://ernestli.booth.pm/items/9498891  302
+/k2-booth/  https://ernestli.booth.pm/items/9498891  302
+/k2-en  https://ko-fi.com/s/5091d6ff53  302
+/k2-en/  https://ko-fi.com/s/5091d6ff53  302
+/k2-kofi  https://ko-fi.com/s/5091d6ff53  302
+/k2-kofi/  https://ko-fi.com/s/5091d6ff53  302
+/k2-payhip  https://payhip.com/b/3UWqO  302
 /k2-payhip/  https://payhip.com/b/3UWqO  302
 /k2-gumroad  https://licorice620.gumroad.com/l/txffg  302
-/k2-gumroad/ https://licorice620.gumroad.com/l/txffg  302
-/k2-itch     https://lcclicheng.itch.io/k2-novel-to-storyboard-cinematic-prompt-engineering-kit-v20  302
-/k2-itch/    https://lcclicheng.itch.io/k2-novel-to-storyboard-cinematic-prompt-engineering-kit-v20  302
-
-/free        /#free  302
-
-/checklist   https://rillvela.booth.pm/items/9489107  302
-/checklist/  https://rillvela.booth.pm/items/9489107  302
-
-/quicksheet  https://rillvela.booth.pm/items/9490896  302
-/quicksheet/ https://rillvela.booth.pm/items/9490896  302
-
-/frames      https://github.com/lcclicheng/ai-video-frame-extractor  302
-/frames/     https://github.com/lcclicheng/ai-video-frame-extractor  302
-
-/github      https://github.com/lcclicheng/ai-video-frame-extractor  302
-/github/     https://github.com/lcclicheng/ai-video-frame-extractor  302
-
-/portfolio   https://portfolio.ernestbuilds.top/  302
+/k2-gumroad/  https://licorice620.gumroad.com/l/txffg  302
+/k2-itch  https://lcclicheng.itch.io/k2-novel-to-storyboard-cinematic-prompt-engineering-kit-v20  302
+/k2-itch/  https://lcclicheng.itch.io/k2-novel-to-storyboard-cinematic-prompt-engineering-kit-v20  302
+/k3-jp  https://ernestli.booth.pm/items/9500747  302
+/k3-jp/  https://ernestli.booth.pm/items/9500747  302
+/k3-booth  https://ernestli.booth.pm/items/9500747  302
+/k3-booth/  https://ernestli.booth.pm/items/9500747  302
+/k3-en  https://ko-fi.com/s/9541ef8300  302
+/k3-en/  https://ko-fi.com/s/9541ef8300  302
+/k3-kofi  https://ko-fi.com/s/9541ef8300  302
+/k3-kofi/  https://ko-fi.com/s/9541ef8300  302
+/k3-payhip  https://payhip.com/b/4GyXJ  302
+/k3-payhip/  https://payhip.com/b/4GyXJ  302
+/k3-gumroad  https://licorice620.gumroad.com/l/gdwing  302
+/k3-gumroad/  https://licorice620.gumroad.com/l/gdwing  302
+/k3-itch  https://lcclicheng.itch.io/k3-code-rendered-video-craft-qc-kit  302
+/k3-itch/  https://lcclicheng.itch.io/k3-code-rendered-video-craft-qc-kit  302
+/k4-jp  https://ernestli.booth.pm/items/9500767  302
+/k4-jp/  https://ernestli.booth.pm/items/9500767  302
+/k4-booth  https://ernestli.booth.pm/items/9500767  302
+/k4-booth/  https://ernestli.booth.pm/items/9500767  302
+/k4-en  https://ko-fi.com/s/8095fc81aa  302
+/k4-en/  https://ko-fi.com/s/8095fc81aa  302
+/k4-kofi  https://ko-fi.com/s/8095fc81aa  302
+/k4-kofi/  https://ko-fi.com/s/8095fc81aa  302
+/k4-payhip  https://payhip.com/b/DG8cu  302
+/k4-payhip/  https://payhip.com/b/DG8cu  302
+/k4-gumroad  https://licorice620.gumroad.com/l/ighxjo  302
+/k4-gumroad/  https://licorice620.gumroad.com/l/ighxjo  302
+/k4-itch  https://lcclicheng.itch.io/k4-vertical-explainer-batch-production-kit  302
+/k4-itch/  https://lcclicheng.itch.io/k4-vertical-explainer-batch-production-kit  302
+/k5-jp  https://ernestli.booth.pm/items/9500783  302
+/k5-jp/  https://ernestli.booth.pm/items/9500783  302
+/k5-booth  https://ernestli.booth.pm/items/9500783  302
+/k5-booth/  https://ernestli.booth.pm/items/9500783  302
+/k5-en  https://ko-fi.com/s/d627268667  302
+/k5-en/  https://ko-fi.com/s/d627268667  302
+/k5-kofi  https://ko-fi.com/s/d627268667  302
+/k5-kofi/  https://ko-fi.com/s/d627268667  302
+/k5-payhip  https://payhip.com/b/qcEN6  302
+/k5-payhip/  https://payhip.com/b/qcEN6  302
+/k5-gumroad  https://licorice620.gumroad.com/l/nzhpvu  302
+/k5-gumroad/  https://licorice620.gumroad.com/l/nzhpvu  302
+/k5-itch  https://lcclicheng.itch.io/k5-anti-template-editorial-landing-page-design-system  302
+/k5-itch/  https://lcclicheng.itch.io/k5-anti-template-editorial-landing-page-design-system  302
+/f1-jp  https://ernestli.booth.pm/items/9500791  302
+/f1-jp/  https://ernestli.booth.pm/items/9500791  302
+/f1-booth  https://ernestli.booth.pm/items/9500791  302
+/f1-booth/  https://ernestli.booth.pm/items/9500791  302
+/f1-en  https://ko-fi.com/s/02e76ff5c2  302
+/f1-en/  https://ko-fi.com/s/02e76ff5c2  302
+/f1-kofi  https://ko-fi.com/s/02e76ff5c2  302
+/f1-kofi/  https://ko-fi.com/s/02e76ff5c2  302
+/f1-payhip  https://payhip.com/b/IyKDZ  302
+/f1-payhip/  https://payhip.com/b/IyKDZ  302
+/f1-gumroad  https://licorice620.gumroad.com/l/ycwhpo  302
+/f1-gumroad/  https://licorice620.gumroad.com/l/ycwhpo  302
+/f1-itch  https://lcclicheng.itch.io/f1-free-ai-video-qc-checklist-frame-extractor  302
+/f1-itch/  https://lcclicheng.itch.io/f1-free-ai-video-qc-checklist-frame-extractor  302
+/f2-jp  https://ernestli.booth.pm/items/9500799  302
+/f2-jp/  https://ernestli.booth.pm/items/9500799  302
+/f2-booth  https://ernestli.booth.pm/items/9500799  302
+/f2-booth/  https://ernestli.booth.pm/items/9500799  302
+/f2-en  https://ko-fi.com/s/8db2a1cec5  302
+/f2-en/  https://ko-fi.com/s/8db2a1cec5  302
+/f2-kofi  https://ko-fi.com/s/8db2a1cec5  302
+/f2-kofi/  https://ko-fi.com/s/8db2a1cec5  302
+/f2-payhip  https://payhip.com/b/rKd5j  302
+/f2-payhip/  https://payhip.com/b/rKd5j  302
+/f2-gumroad  https://licorice620.gumroad.com/l/nczsh  302
+/f2-gumroad/  https://licorice620.gumroad.com/l/nczsh  302
+/f2-itch  https://lcclicheng.itch.io/f2-free-landing-page-quick-start-pack  302
+/f2-itch/  https://lcclicheng.itch.io/f2-free-landing-page-quick-start-pack  302
+/checklist  https://ernestli.booth.pm/items/9500791  302
+/checklist/  https://ernestli.booth.pm/items/9500791  302
+/quicksheet  https://ernestli.booth.pm/items/9500791  302
+/quicksheet/  https://ernestli.booth.pm/items/9500791  302
+/frames  https://github.com/lcclicheng/ai-video-frame-extractor  302
+/frames/  https://github.com/lcclicheng/ai-video-frame-extractor  302
+/github  https://github.com/lcclicheng/ai-video-frame-extractor  302
+/github/  https://github.com/lcclicheng/ai-video-frame-extractor  302
+/portfolio  https://portfolio.ernestbuilds.top/  302
 /portfolio/  https://portfolio.ernestbuilds.top/  302
-
-/x           https://x.com/rillvela  302
-/x/          https://x.com/rillvela  302
+/x  https://x.com/rillvela  302
+/x/  https://x.com/rillvela  302

@@ -1,5 +1,4 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "redirects": [
     {
@@ -43,11 +42,6 @@
       "permanent": false
     },
     {
-      "source": "/k1",
-      "destination": "/#k1",
-      "permanent": false
-    },
-    {
       "source": "/k1-jp",
       "destination": "https://ernestli.booth.pm/items/9498883",
       "permanent": false
@@ -80,11 +74,6 @@
     {
       "source": "/k1-itch",
       "destination": "https://lcclicheng.itch.io/ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20",
-      "permanent": false
-    },
-    {
-      "source": "/k2",
-      "destination": "/#k2",
       "permanent": false
     },
     {
@@ -123,18 +112,188 @@
       "permanent": false
     },
     {
-      "source": "/free",
-      "destination": "/#free",
+      "source": "/k3-jp",
+      "destination": "https://ernestli.booth.pm/items/9500747",
+      "permanent": false
+    },
+    {
+      "source": "/k3-booth",
+      "destination": "https://ernestli.booth.pm/items/9500747",
+      "permanent": false
+    },
+    {
+      "source": "/k3-en",
+      "destination": "https://ko-fi.com/s/9541ef8300",
+      "permanent": false
+    },
+    {
+      "source": "/k3-kofi",
+      "destination": "https://ko-fi.com/s/9541ef8300",
+      "permanent": false
+    },
+    {
+      "source": "/k3-payhip",
+      "destination": "https://payhip.com/b/4GyXJ",
+      "permanent": false
+    },
+    {
+      "source": "/k3-gumroad",
+      "destination": "https://licorice620.gumroad.com/l/gdwing",
+      "permanent": false
+    },
+    {
+      "source": "/k3-itch",
+      "destination": "https://lcclicheng.itch.io/k3-code-rendered-video-craft-qc-kit",
+      "permanent": false
+    },
+    {
+      "source": "/k4-jp",
+      "destination": "https://ernestli.booth.pm/items/9500767",
+      "permanent": false
+    },
+    {
+      "source": "/k4-booth",
+      "destination": "https://ernestli.booth.pm/items/9500767",
+      "permanent": false
+    },
+    {
+      "source": "/k4-en",
+      "destination": "https://ko-fi.com/s/8095fc81aa",
+      "permanent": false
+    },
+    {
+      "source": "/k4-kofi",
+      "destination": "https://ko-fi.com/s/8095fc81aa",
+      "permanent": false
+    },
+    {
+      "source": "/k4-payhip",
+      "destination": "https://payhip.com/b/DG8cu",
+      "permanent": false
+    },
+    {
+      "source": "/k4-gumroad",
+      "destination": "https://licorice620.gumroad.com/l/ighxjo",
+      "permanent": false
+    },
+    {
+      "source": "/k4-itch",
+      "destination": "https://lcclicheng.itch.io/k4-vertical-explainer-batch-production-kit",
+      "permanent": false
+    },
+    {
+      "source": "/k5-jp",
+      "destination": "https://ernestli.booth.pm/items/9500783",
+      "permanent": false
+    },
+    {
+      "source": "/k5-booth",
+      "destination": "https://ernestli.booth.pm/items/9500783",
+      "permanent": false
+    },
+    {
+      "source": "/k5-en",
+      "destination": "https://ko-fi.com/s/d627268667",
+      "permanent": false
+    },
+    {
+      "source": "/k5-kofi",
+      "destination": "https://ko-fi.com/s/d627268667",
+      "permanent": false
+    },
+    {
+      "source": "/k5-payhip",
+      "destination": "https://payhip.com/b/qcEN6",
+      "permanent": false
+    },
+    {
+      "source": "/k5-gumroad",
+      "destination": "https://licorice620.gumroad.com/l/nzhpvu",
+      "permanent": false
+    },
+    {
+      "source": "/k5-itch",
+      "destination": "https://lcclicheng.itch.io/k5-anti-template-editorial-landing-page-design-system",
+      "permanent": false
+    },
+    {
+      "source": "/f1-jp",
+      "destination": "https://ernestli.booth.pm/items/9500791",
+      "permanent": false
+    },
+    {
+      "source": "/f1-booth",
+      "destination": "https://ernestli.booth.pm/items/9500791",
+      "permanent": false
+    },
+    {
+      "source": "/f1-en",
+      "destination": "https://ko-fi.com/s/02e76ff5c2",
+      "permanent": false
+    },
+    {
+      "source": "/f1-kofi",
+      "destination": "https://ko-fi.com/s/02e76ff5c2",
+      "permanent": false
+    },
+    {
+      "source": "/f1-payhip",
+      "destination": "https://payhip.com/b/IyKDZ",
+      "permanent": false
+    },
+    {
+      "source": "/f1-gumroad",
+      "destination": "https://licorice620.gumroad.com/l/ycwhpo",
+      "permanent": false
+    },
+    {
+      "source": "/f1-itch",
+      "destination": "https://lcclicheng.itch.io/f1-free-ai-video-qc-checklist-frame-extractor",
+      "permanent": false
+    },
+    {
+      "source": "/f2-jp",
+      "destination": "https://ernestli.booth.pm/items/9500799",
+      "permanent": false
+    },
+    {
+      "source": "/f2-booth",
+      "destination": "https://ernestli.booth.pm/items/9500799",
+      "permanent": false
+    },
+    {
+      "source": "/f2-en",
+      "destination": "https://ko-fi.com/s/8db2a1cec5",
+      "permanent": false
+    },
+    {
+      "source": "/f2-kofi",
+      "destination": "https://ko-fi.com/s/8db2a1cec5",
+      "permanent": false
+    },
+    {
+      "source": "/f2-payhip",
+      "destination": "https://payhip.com/b/rKd5j",
+      "permanent": false
+    },
+    {
+      "source": "/f2-gumroad",
+      "destination": "https://licorice620.gumroad.com/l/nczsh",
+      "permanent": false
+    },
+    {
+      "source": "/f2-itch",
+      "destination": "https://lcclicheng.itch.io/f2-free-landing-page-quick-start-pack",
       "permanent": false
     },
     {
       "source": "/checklist",
-      "destination": "https://rillvela.booth.pm/items/9489107",
+      "destination": "https://ernestli.booth.pm/items/9500791",
       "permanent": false
     },
     {
       "source": "/quicksheet",
-      "destination": "https://rillvela.booth.pm/items/9490896",
+      "destination": "https://ernestli.booth.pm/items/9500791",
       "permanent": false
     },
     {
@@ -156,21 +315,6 @@
       "source": "/x",
       "destination": "https://x.com/rillvela",
       "permanent": false
-    }
-  ],
-  "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "strict-origin-when-cross-origin"
-        }
-      ]
     }
   ]
 }

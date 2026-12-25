@@ -1,102 +1,23 @@
-# shop.ernestbuilds.top — Rillvela Studio link hub & short links
+# Rillvela Studio — Storefront Hub
 
-A zero-dependency static site (one HTML file, no build step) that acts as the single,
-permanent link for X posts. Visitors see a bilingual JP/EN link hub; short paths
-redirect to the current store, so **if a storefront changes you edit one line here
-instead of old X posts**.
+Unified bilingual (JP/EN) storefront link hub for **Rillvela Studio (Ernest Li / [@rillvela](https://x.com/rillvela))**.
 
-## Files
+- Live hub: https://lcclicheng.github.io/rillvela-shop/
 
-| File | Purpose |
-|---|---|
-| `index.html` | Bilingual (JP/EN) mobile-first link hub. All button URLs live in the `<script id="link-config">` JSON block at the top of `<body>`. |
-| `_redirects` | Short-path redirects for **Cloudflare Pages** and **Netlify**. |
-| `_headers` | Security headers for Cloudflare Pages / Netlify. |
-| `vercel.json` | Same short-path redirects for **Vercel**. |
-| `jp/`, `en/`, `free/`, `k1-jp/`, … (31 folders) | Fallback short-link pages (meta refresh + JS) for hosts that ignore `_redirects`, such as **GitHub Pages**. Cloudflare/Netlify/Vercel keep using their 302 rules. |
-| `404.html` | Unknown paths go back to the hub (used by GitHub Pages, Cloudflare Pages, Netlify). |
-| `.nojekyll` | Tells GitHub Pages to publish files that start with `_` as-is. |
-| `README.md` | This guide. |
-| `github-about.md`, `GITHUB_ABOUT_DEPLOY.md` | GitHub About / Website / Topics kit for `lcclicheng/ai-video-frame-extractor` (notes only, not needed by the site). |
+## Active Storefronts (Updated 2026-12-25)
+- **BOOTH (JP, JPY)**: https://ernestli.booth.pm/
+- **Ko-fi (Global, USD)**: https://ko-fi.com/ernestli/shop
+- **Payhip (Global, USD)**: https://payhip.com/ernestLi
+- **Gumroad (Global, USD)**: https://licorice620.gumroad.com/
+- **itch.io (Global, USD)**: https://lcclicheng.itch.io/
 
-## Short links
+All legacy `rillvela.booth.pm` links have been removed and replaced by the new Wave 1 free packs (`F1` and `F2`) across all five storefronts.
 
-| Short link | Goes to (current) |
-|---|---|
-| `https://shop.ernestbuilds.top/jp` | Japanese store — BOOTH `https://ernestli.booth.pm/` |
-| `https://shop.ernestbuilds.top/en` | Global/English store — Ko-fi `https://ko-fi.com/ernestli/shop` |
-| `https://shop.ernestbuilds.top/kofi` | Ko-fi store `https://ko-fi.com/ernestli/shop` |
-| `https://shop.ernestbuilds.top/payhip` | Payhip store `https://payhip.com/ernestLi` |
-| `https://shop.ernestbuilds.top/gumroad` | Gumroad store `https://licorice620.gumroad.com/` |
-| `https://shop.ernestbuilds.top/itch` | itch.io store `https://lcclicheng.itch.io/` |
-| `https://shop.ernestbuilds.top/free` | Free tools section of the hub (`/#free`) |
-| `https://shop.ernestbuilds.top/checklist` | Free 15-item QC checklist (BOOTH item 9489107) |
-| `https://shop.ernestbuilds.top/quicksheet` | Free 4D QC quick sheet (BOOTH item 9490896) |
-| `https://shop.ernestbuilds.top/frames` | GitHub frame extractor |
-| `https://shop.ernestbuilds.top/k1` | K1 section of the hub (`/#k1`) |
-| `https://shop.ernestbuilds.top/k1-jp` | K1 JP on BOOTH `https://ernestli.booth.pm/items/9498883` (¥2,480) |
-| `https://shop.ernestbuilds.top/k1-en` | K1 EN on Ko-fi `https://ko-fi.com/s/9af14fcb69` ($24) |
-| `https://shop.ernestbuilds.top/k1-payhip` / `/k1-gumroad` / `/k1-itch` | K1 EN on Payhip `https://payhip.com/b/OqZVU` / Gumroad `https://licorice620.gumroad.com/l/nrqikk` / itch.io `https://lcclicheng.itch.io/ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20` |
-| `https://shop.ernestbuilds.top/k2` | K2 section of the hub (`/#k2`) |
-| `https://shop.ernestbuilds.top/k2-jp` | K2 JP on BOOTH `https://ernestli.booth.pm/items/9498891` (¥1,980) |
-| `https://shop.ernestbuilds.top/k2-en` | K2 EN on Ko-fi `https://ko-fi.com/s/5091d6ff53` ($19) |
-| `https://shop.ernestbuilds.top/k2-payhip` / `/k2-gumroad` / `/k2-itch` | K2 EN on Payhip `https://payhip.com/b/3UWqO` / Gumroad `https://licorice620.gumroad.com/l/txffg` / itch.io `https://lcclicheng.itch.io/k2-novel-to-storyboard-cinematic-prompt-engineering-kit-v20` |
-| `https://shop.ernestbuilds.top/portfolio` | `https://portfolio.ernestbuilds.top/` |
-| `https://shop.ernestbuilds.top/x` | `https://x.com/rillvela` |
-
-Aliases: `/booth` = `/jp`, `/global` = `/en`, `/github` = `/frames`, `/k1-booth` = `/k1-jp`, `/k1-kofi` = `/k1-en`, `/k2-booth` = `/k2-jp`, `/k2-kofi` = `/k2-en`.
-
-On GitHub Pages (`https://lcclicheng.github.io/rillvela-shop/`) the same short links work under the project path, e.g. `https://lcclicheng.github.io/rillvela-shop/k1-jp`.
-
-Updated 2026-12-24: store and K1/K2 links moved to the new email-based storefronts. The three free BOOTH downloads (`/checklist`, `/quicksheet`, and the BOOTH frame-tool button) still point to the earlier `rillvela.booth.pm` shop, because they have not been republished on `ernestli.booth.pm` (which lists only K1 and K2).
-
-All host redirects are **302 (temporary)** on purpose, so browsers and apps don't cache an
-old store URL after you switch.
-
-## Changing a store URL (10 seconds)
-
-1. Open `index.html`, find the `LINK CONFIG` block, replace the URL (e.g. `"enStore"`).
-   Disabled buttons or URLs containing `PLACEHOLDER` are shown greyed out as "coming soon".
-2. Update the same destination in `_redirects` **and** `vercel.json` (short links are
-   served by the host, not by JavaScript).
-3. Update the matching fallback page too (e.g. `jp/index.html`: the `url=` in the
-   `<meta http-equiv="refresh">` and the `location.replace(...)` line).
-4. Re-deploy (drag the folder again, or push to Git).
-
-## Deploy — option A: Cloudflare Pages (recommended, DNS is already on Cloudflare)
-
-1. **Upload:** Cloudflare dashboard → **Workers & Pages** → **Create** → **Pages** →
-   **Upload assets** (Direct Upload). Name the project e.g. `rillvela-shop`, drag this whole
-   folder in, click **Deploy**. You get `https://rillvela-shop.pages.dev`.
-   (Alternative: push the folder to a GitHub repo and connect it; framework preset **None**,
-   build command empty, output directory `/`.)
-2. **Custom domain:** open the Pages project → **Custom domains** → **Set up a domain** →
-   enter `shop.ernestbuilds.top` → **Activate**. Because `ernestbuilds.top` is already on
-   Cloudflare DNS, Cloudflare creates the record for you.
-3. **Check DNS / HTTPS:** in **DNS → Records** for `ernestbuilds.top` there should be
-   `CNAME  shop  →  rillvela-shop.pages.dev` (Proxied / orange cloud). If you use another
-   host, add it manually. Wait a few minutes, then open `https://shop.ernestbuilds.top/`
-   and `https://shop.ernestbuilds.top/jp`.
-
-## Deploy — option B: Vercel
-
-1. **Upload:** install the CLI (`npm i -g vercel`), run `vercel` inside this folder and
-   follow the prompts (or import a GitHub repo containing it in the Vercel dashboard;
-   framework **Other**, no build command).
-2. **Custom domain:** Vercel project → **Settings → Domains** → add `shop.ernestbuilds.top`.
-   Vercel shows the required record.
-3. **DNS in Cloudflare:** **DNS → Records** → add `CNAME`, name `shop`, target
-   `cname.vercel-dns.com`, set proxy status to **DNS only (grey cloud)** so Vercel can issue
-   the certificate. Wait for Vercel to show "Valid Configuration", then test `/` and `/jp`.
-
-## Deploy — option C: GitHub Pages / Netlify
-
-See `GITHUB_ABOUT_DEPLOY.md` for the 3-step guide using `shop_redirect_release.zip`.
-
-## Notes
-
-- `shop.ernestbuilds.top` does not resolve yet (checked 2026-12-24 via public DNS: NXDOMAIN), so
-  nothing is overwritten by deploying it.
-- `ernestbuilds.top` nameservers: Cloudflare (`anuj.ns.cloudflare.com`, `ryleigh.ns.cloudflare.com`).
-- Opening `index.html` directly from disk works for previewing the hub, but short-path
-  redirects only work once deployed.
+## Catalog (K1–K5 & F1–F2)
+- **K1 v2.0** (¥2,480 / $24): BOOTH `9498883` · Ko-fi `9af14fcb69` · Payhip `OqZVU` · Gumroad `nrqikk` · itch.io `ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20`
+- **K2 v2.0** (¥1,980 / $19): BOOTH `9498891` · Ko-fi `5091d6ff53` · Payhip `3UWqO` · Gumroad `txffg` · itch.io `k2-novel-to-storyboard-cinematic-prompt-engineering-kit-v20`
+- **K3 v1.0** (¥1,980 / $19): [BOOTH](https://ernestli.booth.pm/items/9500747) · [Ko-fi](https://ko-fi.com/s/9541ef8300) · [Payhip](https://payhip.com/b/4GyXJ) · [Gumroad](https://licorice620.gumroad.com/l/gdwing) · [itch.io](https://lcclicheng.itch.io/k3-code-rendered-video-craft-qc-kit)
+- **K4 v1.0** (¥1,980 / $19): [BOOTH](https://ernestli.booth.pm/items/9500767) · [Ko-fi](https://ko-fi.com/s/8095fc81aa) · [Payhip](https://payhip.com/b/DG8cu) · [Gumroad](https://licorice620.gumroad.com/l/ighxjo) · [itch.io](https://lcclicheng.itch.io/k4-vertical-explainer-batch-production-kit)
+- **K5 v1.0** (¥1,980 / $19): [BOOTH](https://ernestli.booth.pm/items/9500783) · [Ko-fi](https://ko-fi.com/s/d627268667) · [Payhip](https://payhip.com/b/qcEN6) · [Gumroad](https://licorice620.gumroad.com/l/nzhpvu) · [itch.io](https://lcclicheng.itch.io/k5-anti-template-editorial-landing-page-design-system)
+- **F1 v1.0** (¥0 / $0): [BOOTH](https://ernestli.booth.pm/items/9500791) · [Ko-fi](https://ko-fi.com/s/02e76ff5c2) · [Payhip](https://payhip.com/b/IyKDZ) · [Gumroad](https://licorice620.gumroad.com/l/ycwhpo) · [itch.io](https://lcclicheng.itch.io/f1-free-ai-video-qc-checklist-frame-extractor)
+- **F2 v1.0** (¥0 / $0): [BOOTH](https://ernestli.booth.pm/items/9500799) · [Ko-fi](https://ko-fi.com/s/8db2a1cec5) · [Payhip](https://payhip.com/b/rKd5j) · [Gumroad](https://licorice620.gumroad.com/l/nczsh) · [itch.io](https://lcclicheng.itch.io/f2-free-landing-page-quick-start-pack)

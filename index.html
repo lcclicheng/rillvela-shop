@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rillvela Studio | AI漫画動画 量産・品質管理キット</title>
-  <meta name="description" content="Rillvela Studio (Ernest Li / @rillvela) — AI漫画動画の量産パイプライン設計と4次元品質管理。日本語ストア(BOOTH)、海外ストア、無料ツール＆チェックリスト、ポートフォリオへのリンク集。">
+  <meta name="description" content="Rillvela Studio (Ernest Li / @rillvela) — AI漫画動画の量産パイプライン設計と4次元品質管理。日本語ストア(BOOTH)、海外ストア(Ko-fi, Payhip, Gumroad, itch.io)、K1〜K5キット＆無料スターターパック(F1/F2)。">
   <meta name="theme-color" content="#0b0d14">
-  <meta property="og:title" content="Rillvela Studio | AI Manga-Drama Production & QC Kits">
-  <meta property="og:description" content="JP store (BOOTH), global stores (Ko-fi, Payhip, Gumroad, itch.io), K1 &amp; K2 kits, free QC checklists & tools, portfolio and X — all in one place.">
+  <meta property="og:title" content="Rillvela Studio | AI Manga-Drama Production &amp; QC Kits">
+  <meta property="og:description" content="JP store (BOOTH), global stores (Ko-fi, Payhip, Gumroad, itch.io), K1–K5 kits, free starter packs (F1 &amp; F2), portfolio and X — all in one place.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://shop.ernestbuilds.top/">
   <link rel="canonical" href="https://shop.ernestbuilds.top/">
@@ -29,6 +29,7 @@
     .lang button{background:transparent;color:var(--muted);border:0;padding:6px 14px;font-size:13px;cursor:pointer}
     .lang button[aria-pressed="true"]{background:var(--card2);color:var(--text)}
     h2{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:26px 0 10px 4px;font-weight:600}
+    h3{font-size:13px;color:var(--gold);margin:18px 0 8px 4px;font-weight:600}
     .links{display:flex;flex-direction:column;gap:10px}
     a.btn{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--text);text-decoration:none;transition:transform .12s ease,border-color .12s ease,background .12s ease}
     a.btn:hover,a.btn:focus-visible{transform:translateY(-1px);border-color:var(--accent);background:var(--card2);outline:none}
@@ -36,60 +37,29 @@
     .ico{flex:0 0 40px;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:#0f1220}
     .txt{flex:1;min-width:0}
     .txt b{display:block;font-size:15.5px;font-weight:650}
-    .txt span{display:block;font-size:12.5px;color:var(--muted)}
-    .arrow{color:var(--muted);font-size:18px}
-    .soon{opacity:.55;pointer-events:none}
-    .badge{font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
-    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
-    .stats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
-    .stats b{display:block;font-size:17px;color:var(--gold)}
-    .stats span{font-size:11px;color:var(--muted)}
+    .txt span{display:block;font-size:13px;color:var(--muted)}
+    .arr{color:var(--muted);font-size:18px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:20px 0 6px;text-align:center}
+    .stats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 6px}
+    .stats b{display:block;font-size:18px;color:var(--gold)}
+    .stats span{font-size:11.5px;color:var(--muted)}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+    a.chip{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:13px;transition:border-color .12s ease,background .12s ease}
+    a.chip:hover{border-color:var(--accent);background:var(--card2)}
+    a.chip.jp{border-color:rgba(245,194,107,.45)}
+    .kit-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+    .kit-card b{display:block;font-size:15px;font-weight:650;margin-bottom:3px}
+    .kit-card p{margin:0 0 10px;font-size:13px;color:var(--muted)}
     footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
-    .hidden{display:none!important}
-    @media (prefers-reduced-motion:reduce){a.btn{transition:none}}
+    footer a{color:var(--muted)}
   </style>
 </head>
 <body>
-<!--
-  ============================================================
-  LINK CONFIG — edit ONLY the URLs below to re-point every button
-  and every short link (/jp /en /free /k1 /portfolio /x).
-  Short links are handled by _redirects (Cloudflare/Netlify) or
-  vercel.json — keep those files in sync when you change a URL.
-  Set "enabled": false to show a button as "Coming soon".
-  ============================================================
--->
-<script id="link-config" type="application/json">
-{
-  "jpStore":        { "url": "https://ernestli.booth.pm/",                                            "enabled": true },
-  "enStore":        { "url": "https://ko-fi.com/ernestli/shop",                                       "enabled": true },
-  "payhipStore":    { "url": "https://payhip.com/ernestLi",                                           "enabled": true },
-  "gumroadStore":   { "url": "https://licorice620.gumroad.com/",                                      "enabled": true },
-  "itchStore":      { "url": "https://lcclicheng.itch.io/",                                           "enabled": true },
-  "k1Booth":        { "url": "https://ernestli.booth.pm/items/9498883",                               "enabled": true },
-  "k1Kofi":         { "url": "https://ko-fi.com/s/9af14fcb69",                                        "enabled": true },
-  "k1Payhip":       { "url": "https://payhip.com/b/OqZVU",                                            "enabled": true },
-  "k1Gumroad":      { "url": "https://licorice620.gumroad.com/l/nrqikk",                              "enabled": true },
-  "k1Itch":         { "url": "https://lcclicheng.itch.io/ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20", "enabled": true },
-  "k2Booth":        { "url": "https://ernestli.booth.pm/items/9498891",                               "enabled": true },
-  "k2Kofi":         { "url": "https://ko-fi.com/s/5091d6ff53",                                        "enabled": true },
-  "k2Payhip":       { "url": "https://payhip.com/b/3UWqO",                                            "enabled": true },
-  "k2Gumroad":      { "url": "https://licorice620.gumroad.com/l/txffg",                               "enabled": true },
-  "k2Itch":         { "url": "https://lcclicheng.itch.io/k2-novel-to-storyboard-cinematic-prompt-engineering-kit-v20", "enabled": true },
-  "freeChecklist":  { "url": "https://rillvela.booth.pm/items/9489107",                               "enabled": true },
-  "freeQuickSheet": { "url": "https://rillvela.booth.pm/items/9490896",                               "enabled": true },
-  "freeFrameTool":  { "url": "https://rillvela.booth.pm/items/9490905",                               "enabled": true },
-  "github":         { "url": "https://github.com/lcclicheng/ai-video-frame-extractor",                "enabled": true },
-  "portfolio":      { "url": "https://portfolio.ernestbuilds.top/",                                   "enabled": true },
-  "x":              { "url": "https://x.com/rillvela",                                                "enabled": true }
-}
-</script>
-
 <main>
   <header>
     <div class="avatar" aria-hidden="true">R</div>
     <h1>Rillvela Studio</h1>
-    <p class="handle">Ernest Li · <a href="https://x.com/rillvela" data-link="x" rel="noopener">@rillvela</a></p>
+    <p class="handle">Ernest Li · <a href="https://x.com/rillvela" rel="noopener">@rillvela</a></p>
     <p class="tagline" data-t="tagline">AI漫画動画の量産パイプライン設計 ＋ 4次元品質管理
       <small data-t="taglineSub">AI manga-drama production pipelines &amp; 4D quality control</small></p>
     <div class="lang" role="group" aria-label="Language">
@@ -104,188 +74,233 @@
     <div><b>1,000+</b><span data-t="s3">本/日のAI動画検品</span></div>
   </div>
 
-  <h2 data-t="hStores">ストア / Stores</h2>
-  <nav class="links">
-    <a class="btn primary" data-link="jpStore" href="https://ernestli.booth.pm/" rel="noopener">
-      <span class="ico" aria-hidden="true">🇯🇵</span>
-      <span class="txt"><b data-t="jp">日本語ストア（BOOTH）</b><span data-t="jpSub">テンプレート・検品キット・バンドル（円）</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn primary" data-link="enStore" href="https://ko-fi.com/ernestli/shop" rel="noopener">
-      <span class="ico" aria-hidden="true">🌐</span>
-      <span class="txt"><b data-t="en">Global / English Store（Ko-fi）</b><span data-t="enSub">English production kits &amp; bundles (USD)</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="payhipStore" href="https://payhip.com/ernestLi" rel="noopener">
-      <span class="ico" aria-hidden="true">🛍️</span>
-      <span class="txt"><b data-t="payhip">Payhip Store</b><span data-t="payhipSub">Global kits (USD)</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="gumroadStore" href="https://licorice620.gumroad.com/" rel="noopener">
-      <span class="ico" aria-hidden="true">💗</span>
-      <span class="txt"><b data-t="gumroad">Gumroad Store</b><span data-t="gumroadSub">Global kits (USD)</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="itchStore" href="https://lcclicheng.itch.io/" rel="noopener">
-      <span class="ico" aria-hidden="true">🎮</span>
-      <span class="txt"><b data-t="itch">itch.io Store</b><span data-t="itchSub">Global kits (USD)</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-  </nav>
+  <h2 data-t="hStores">ストア</h2>
+  <div class="links">
+    <a class="btn primary" href="https://ernestli.booth.pm/" rel="noopener">
+      <span class="ico">🇯🇵</span>
+      <span class="txt"><b data-t="jp">日本語ストア（BOOTH）</b><span data-t="jpSub">テンプレート・検品キット・無料パック（円建て）</span></span>
+      <span class="arr">→</span>
+    </a>
+    <a class="btn" href="https://ko-fi.com/ernestli/shop" rel="noopener">
+      <span class="ico">🌍</span>
+      <span class="txt"><b data-t="en">海外・英語ストア（Ko-fi）</b><span data-t="enSub">English production kits &amp; free packs (USD)</span></span>
+      <span class="arr">→</span>
+    </a>
+    <a class="btn" href="https://payhip.com/ernestLi" rel="noopener">
+      <span class="ico">🛒</span>
+      <span class="txt"><b data-t="payhip">Payhip ストア</b><span data-t="payhipSub">Global kits &amp; free packs (USD)</span></span>
+      <span class="arr">→</span>
+    </a>
+    <a class="btn" href="https://licorice620.gumroad.com/" rel="noopener">
+      <span class="ico">📦</span>
+      <span class="txt"><b data-t="gumroad">Gumroad ストア</b><span data-t="gumroadSub">Global kits &amp; free packs (USD)</span></span>
+      <span class="arr">→</span>
+    </a>
+    <a class="btn" href="https://lcclicheng.itch.io/" rel="noopener">
+      <span class="ico">🎮</span>
+      <span class="txt"><b data-t="itch">itch.io ストア</b><span data-t="itchSub">Global kits &amp; free packs (USD)</span></span>
+      <span class="arr">→</span>
+    </a>
+  </div>
 
-  <h2 data-t="hKits">キット / Kits</h2>
-  <nav class="links">
-    <a class="btn primary" id="k1" data-link="k1Booth" href="https://ernestli.booth.pm/items/9498883" rel="noopener">
-      <span class="ico" aria-hidden="true">🎬</span>
-      <span class="txt"><b data-t="k1">K1 複数クリップ連結・継ぎ目修復 検収パック</b><span data-t="k1BoothSub">BOOTH · ¥2,480（日本語）</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="k1Kofi" href="https://ko-fi.com/s/9af14fcb69" rel="noopener">
-      <span class="ico" aria-hidden="true">🎬</span>
-      <span class="txt"><b data-t="k1en">K1 Multi-Clip Stitching &amp; Seam-Repair Acceptance Kit</b><span>Ko-fi · $24 (English)</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="k1Payhip" href="https://payhip.com/b/OqZVU" rel="noopener">
-      <span class="ico" aria-hidden="true">🎬</span>
-      <span class="txt"><b data-t="k1en">K1 Multi-Clip Stitching &amp; Seam-Repair Acceptance Kit</b><span>Payhip · $24 (English)</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="k1Gumroad" href="https://licorice620.gumroad.com/l/nrqikk" rel="noopener">
-      <span class="ico" aria-hidden="true">🎬</span>
-      <span class="txt"><b data-t="k1en">K1 Multi-Clip Stitching &amp; Seam-Repair Acceptance Kit</b><span>Gumroad · $24 (English)</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="k1Itch" href="https://lcclicheng.itch.io/ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20" rel="noopener">
-      <span class="ico" aria-hidden="true">🎬</span>
-      <span class="txt"><b data-t="k1en">K1 Multi-Clip Stitching &amp; Seam-Repair Acceptance Kit</b><span>itch.io · $24 (English)</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn primary" id="k2" data-link="k2Booth" href="https://ernestli.booth.pm/items/9498891" rel="noopener">
-      <span class="ico" aria-hidden="true">🎞️</span>
-      <span class="txt"><b data-t="k2">K2 小説→絵コンテ 映像プロンプト設計キット</b><span data-t="k2BoothSub">BOOTH · ¥1,980（日本語）</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="k2Kofi" href="https://ko-fi.com/s/5091d6ff53" rel="noopener">
-      <span class="ico" aria-hidden="true">🎞️</span>
-      <span class="txt"><b data-t="k2en">K2 Novel-to-Storyboard Cinematic Prompt Engineering Kit</b><span>Ko-fi · $19 (English)</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="k2Payhip" href="https://payhip.com/b/3UWqO" rel="noopener">
-      <span class="ico" aria-hidden="true">🎞️</span>
-      <span class="txt"><b data-t="k2en">K2 Novel-to-Storyboard Cinematic Prompt Engineering Kit</b><span>Payhip · $19 (English)</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="k2Gumroad" href="https://licorice620.gumroad.com/l/txffg" rel="noopener">
-      <span class="ico" aria-hidden="true">🎞️</span>
-      <span class="txt"><b data-t="k2en">K2 Novel-to-Storyboard Cinematic Prompt Engineering Kit</b><span>Gumroad · $19 (English)</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="k2Itch" href="https://lcclicheng.itch.io/k2-novel-to-storyboard-cinematic-prompt-engineering-kit-v20" rel="noopener">
-      <span class="ico" aria-hidden="true">🎞️</span>
-      <span class="txt"><b data-t="k2en">K2 Novel-to-Storyboard Cinematic Prompt Engineering Kit</b><span>itch.io · $19 (English)</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-  </nav>
+  <h2 id="kits" data-t="hKits">有料キット（K1〜K5）</h2>
+  <div class="links">
+    <div class="kit-card" id="k1">
+      <b data-t="k1">K1 v2.0｜複数クリップ連結・継ぎ目修復 検収パック</b>
+      <p data-t="k1Desc">Python 6ツール＋Excel検収表＋マニュアル（BOOTH ¥2,480 / 海外 $24）</p>
+      <div class="chips">
+        <a class="chip jp" href="https://ernestli.booth.pm/items/9498883" rel="noopener">BOOTH ¥2,480</a>
+        <a class="chip" href="https://ko-fi.com/s/9af14fcb69" rel="noopener">Ko-fi $24</a>
+        <a class="chip" href="https://payhip.com/b/OqZVU" rel="noopener">Payhip $24</a>
+        <a class="chip" href="https://licorice620.gumroad.com/l/nrqikk" rel="noopener">Gumroad $24</a>
+        <a class="chip" href="https://lcclicheng.itch.io/ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20" rel="noopener">itch.io $24</a>
+      </div>
+    </div>
 
-  <h2 id="free" data-t="hFree">無料ツール＆チェックリスト / Free tools</h2>
-  <nav class="links">
-    <a class="btn" data-link="freeChecklist" href="https://rillvela.booth.pm/items/9489107" rel="noopener">
-      <span class="ico" aria-hidden="true">✅</span>
-      <span class="txt"><b data-t="f1">納品前 15項目チェックリスト（無料）</b><span data-t="f1Sub">15-item pre-delivery QC checklist</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="freeQuickSheet" href="https://rillvela.booth.pm/items/9490896" rel="noopener">
-      <span class="ico" aria-hidden="true">📋</span>
-      <span class="txt"><b data-t="f2">4次元検品クイックシート（無料）</b><span data-t="f2Sub">4D QC quick sheet: 構図・色彩・光影・動き</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="github" href="https://github.com/lcclicheng/ai-video-frame-extractor" rel="noopener">
-      <span class="ico" aria-hidden="true">🎞️</span>
-      <span class="txt"><b data-t="f3">先頭・最終フレーム一括抽出ツール（GitHub・無料）</b><span data-t="f3Sub">Frame extractor: first/last frames, zero pip installs</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="freeFrameTool" href="https://rillvela.booth.pm/items/9490905" rel="noopener">
-      <span class="ico" aria-hidden="true">🪟</span>
-      <span class="txt"><b data-t="f4">フレーム抽出ツール BOOTH版（無料）</b><span data-t="f4Sub">Same tool as a BOOTH free download</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-  </nav>
+    <div class="kit-card" id="k2">
+      <b data-t="k2">K2 v2.0｜小説→絵コンテ 映像プロンプト設計キット</b>
+      <p data-t="k2Desc">分鏡設計・三面図/小道具照合・撮影プロンプト体系（BOOTH ¥1,980 / 海外 $19）</p>
+      <div class="chips">
+        <a class="chip jp" href="https://ernestli.booth.pm/items/9498891" rel="noopener">BOOTH ¥1,980</a>
+        <a class="chip" href="https://ko-fi.com/s/5091d6ff53" rel="noopener">Ko-fi $19</a>
+        <a class="chip" href="https://payhip.com/b/3UWqO" rel="noopener">Payhip $19</a>
+        <a class="chip" href="https://licorice620.gumroad.com/l/txffg" rel="noopener">Gumroad $19</a>
+        <a class="chip" href="https://lcclicheng.itch.io/k2-novel-to-storyboard-cinematic-prompt-engineering-kit-v20" rel="noopener">itch.io $19</a>
+      </div>
+    </div>
 
-  <h2 data-t="hMore">その他 / More</h2>
-  <nav class="links">
-    <a class="btn" data-link="portfolio" href="https://portfolio.ernestbuilds.top/" rel="noopener">
-      <span class="ico" aria-hidden="true">💼</span>
-      <span class="txt"><b data-t="p">ポートフォリオ / Portfolio</b><span data-t="pSub">実績・制作フロー / work &amp; pipeline</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-    <a class="btn" data-link="x" href="https://x.com/rillvela" rel="noopener">
-      <span class="ico" aria-hidden="true">𝕏</span>
-      <span class="txt"><b data-t="x">X（旧Twitter）でフォロー</b><span data-t="xSub">Daily AI manga-drama production &amp; QC tips</span></span>
-      <span class="arrow" aria-hidden="true">›</span></a>
-  </nav>
+    <div class="kit-card" id="k3">
+      <b data-t="k3">K3 v1.0｜コード動画 クラフト＆品質検収キット</b>
+      <p data-t="k3Desc">30fps動き連続性・文字可読性・フォーリー効果音合成 Python 4本＋Excel（BOOTH ¥1,980 / 海外 $19）</p>
+      <div class="chips">
+        <a class="chip jp" href="https://ernestli.booth.pm/items/9500747" rel="noopener">BOOTH ¥1,980</a>
+        <a class="chip" href="https://ko-fi.com/s/9541ef8300" rel="noopener">Ko-fi $19</a>
+        <a class="chip" href="https://payhip.com/b/4GyXJ" rel="noopener">Payhip $19</a>
+        <a class="chip" href="https://licorice620.gumroad.com/l/gdwing" rel="noopener">Gumroad $19</a>
+        <a class="chip" href="https://lcclicheng.itch.io/k3-code-rendered-video-craft-qc-kit" rel="noopener">itch.io $19</a>
+      </div>
+    </div>
 
-  <footer>© <span id="year">2026</span> Rillvela Studio · Ernest Li</footer>
+    <div class="kit-card" id="k4">
+      <b data-t="k4">K4 v1.0｜縦型ショート解説動画 量産パイプライン＆自動バッチキット</b>
+      <p data-t="k4Desc">台本QC・5工程チェック・中断復帰バッチランナー Python 3本＋Excel（BOOTH ¥1,980 / 海外 $19）</p>
+      <div class="chips">
+        <a class="chip jp" href="https://ernestli.booth.pm/items/9500767" rel="noopener">BOOTH ¥1,980</a>
+        <a class="chip" href="https://ko-fi.com/s/8095fc81aa" rel="noopener">Ko-fi $19</a>
+        <a class="chip" href="https://payhip.com/b/DG8cu" rel="noopener">Payhip $19</a>
+        <a class="chip" href="https://licorice620.gumroad.com/l/ighxjo" rel="noopener">Gumroad $19</a>
+        <a class="chip" href="https://lcclicheng.itch.io/k4-vertical-explainer-batch-production-kit" rel="noopener">itch.io $19</a>
+      </div>
+    </div>
+
+    <div class="kit-card" id="k5">
+      <b data-t="k5">K5 v1.0｜脱テンプレート・エディトリアルLP デザインシステムキット</b>
+      <p data-t="k5Desc">React 8コンポーネント・独自SVG 17種・CSS・Markdown安全変換（BOOTH ¥1,980 / 海外 $19）</p>
+      <div class="chips">
+        <a class="chip jp" href="https://ernestli.booth.pm/items/9500783" rel="noopener">BOOTH ¥1,980</a>
+        <a class="chip" href="https://ko-fi.com/s/d627268667" rel="noopener">Ko-fi $19</a>
+        <a class="chip" href="https://payhip.com/b/qcEN6" rel="noopener">Payhip $19</a>
+        <a class="chip" href="https://licorice620.gumroad.com/l/nzhpvu" rel="noopener">Gumroad $19</a>
+        <a class="chip" href="https://lcclicheng.itch.io/k5-anti-template-editorial-landing-page-design-system" rel="noopener">itch.io $19</a>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="free" data-t="hFree">無料スターターパック＆ツール（¥0 / $0）</h2>
+  <div class="links">
+    <div class="kit-card" id="f1">
+      <b data-t="f1">F1 v1.0｜AI動画 品質チェックリスト＆フレーム抽出スターターパック（無料）</b>
+      <p data-t="f1Desc">納品前15項目QCチェックリスト＋光影/カメラ早見表＋Pythonフレーム抽出ツール</p>
+      <div class="chips">
+        <a class="chip jp" href="https://ernestli.booth.pm/items/9500791" rel="noopener">BOOTH ¥0</a>
+        <a class="chip" href="https://ko-fi.com/s/02e76ff5c2" rel="noopener">Ko-fi $0</a>
+        <a class="chip" href="https://payhip.com/b/IyKDZ" rel="noopener">Payhip $0</a>
+        <a class="chip" href="https://licorice620.gumroad.com/l/ycwhpo" rel="noopener">Gumroad $0</a>
+        <a class="chip" href="https://lcclicheng.itch.io/f1-free-ai-video-qc-checklist-frame-extractor" rel="noopener">itch.io $0</a>
+      </div>
+    </div>
+
+    <div class="kit-card" id="f2">
+      <b data-t="f2">F2 v1.0｜ランディングページ制作 クイックスタートパック（無料）</b>
+      <p data-t="f2Desc">LP 6工程マップ＋Openverse CC画像ガイド＋公開前12項目チェックシート</p>
+      <div class="chips">
+        <a class="chip jp" href="https://ernestli.booth.pm/items/9500799" rel="noopener">BOOTH ¥0</a>
+        <a class="chip" href="https://ko-fi.com/s/8db2a1cec5" rel="noopener">Ko-fi $0</a>
+        <a class="chip" href="https://payhip.com/b/rKd5j" rel="noopener">Payhip $0</a>
+        <a class="chip" href="https://licorice620.gumroad.com/l/nczsh" rel="noopener">Gumroad $0</a>
+        <a class="chip" href="https://lcclicheng.itch.io/f2-free-landing-page-quick-start-pack" rel="noopener">itch.io $0</a>
+      </div>
+    </div>
+
+    <a class="btn" href="https://github.com/lcclicheng/ai-video-frame-extractor" rel="noopener">
+      <span class="ico">🧰</span>
+      <span class="txt"><b data-t="ghTool">先頭・最終フレーム一括抽出ツール（GitHub・無料）</b><span data-t="ghToolSub">pip インストール不要・Windows ドラッグ＆ドロップ対応</span></span>
+      <span class="arr">→</span>
+    </a>
+  </div>
+
+  <h2 data-t="hMore">その他</h2>
+  <div class="links">
+    <a class="btn" href="https://portfolio.ernestbuilds.top/" rel="noopener">
+      <span class="ico">🗂️</span>
+      <span class="txt"><b data-t="p">ポートフォリオ</b><span data-t="pSub">実績・制作フロー</span></span>
+      <span class="arr">→</span>
+    </a>
+    <a class="btn" href="https://x.com/rillvela" rel="noopener">
+      <span class="ico">𝕏</span>
+      <span class="txt"><b data-t="x">X（旧Twitter）でフォロー</b><span data-t="xSub">AI漫画動画の制作・検品ノウハウを発信中</span></span>
+      <span class="arr">→</span>
+    </a>
+  </div>
+
+  <footer>
+    <p>© Rillvela Studio · Support via X (<a href="https://x.com/rillvela" rel="noopener">@rillvela</a>) async text DM only</p>
+  </footer>
 </main>
-
 <script>
-(function () {
-  var cfg = {};
-  try { cfg = JSON.parse(document.getElementById("link-config").textContent); } catch (e) { cfg = {}; }
-  document.querySelectorAll("[data-link]").forEach(function (a) {
-    var item = cfg[a.getAttribute("data-link")];
-    if (!item) return;
-    if (item.enabled === false || !item.url || item.url.indexOf("PLACEHOLDER") !== -1) {
-      a.classList.add("soon");
-      a.setAttribute("aria-disabled", "true");
-      a.removeAttribute("href");
-    } else {
-      a.setAttribute("href", item.url);
-    }
-  });
-
-  var I18N = {
+(function(){
+  var dict = {
     ja: {
-      tagline: "AI漫画動画の量産パイプライン設計 ＋ 4次元品質管理", taglineSub: "AI manga-drama production pipelines & 4D quality control",
+      tagline: "AI漫画動画の量産パイプライン設計 ＋ 4次元品質管理",
+      taglineSub: "AI manga-drama production pipelines & 4D quality control",
       s1: "本の商用AI漫画動画", s2: "人の制作チーム", s3: "本/日のAI動画検品",
-      hStores: "ストア", jp: "日本語ストア（BOOTH）", jpSub: "テンプレート・検品キット・バンドル（円）",
-      en: "海外 / 英語ストア（Ko-fi）", enSub: "英語版制作キット＆バンドル（USD）",
-      payhip: "Payhip ストア", payhipSub: "海外向けキット（USD）", gumroad: "Gumroad ストア", gumroadSub: "海外向けキット（USD）", itch: "itch.io ストア", itchSub: "海外向けキット（USD）",
-      hKits: "キット", k1: "K1 複数クリップ連結・継ぎ目修復 検収パック", k1BoothSub: "BOOTH · ¥2,480（日本語）",
-      k1en: "K1 複数クリップ連結・継ぎ目修復 検収パック（英語版）",
-      k2: "K2 小説→絵コンテ 映像プロンプト設計キット", k2BoothSub: "BOOTH · ¥1,980（日本語）",
-      k2en: "K2 小説→絵コンテ 映像プロンプト設計キット（英語版）",
-      hFree: "無料ツール＆チェックリスト", f1: "納品前 15項目チェックリスト（無料）", f1Sub: "AI漫画動画の納品前チェック",
-      f2: "4次元検品クイックシート（無料）", f2Sub: "構図・色彩・光影・動き",
-      f3: "先頭・最終フレーム一括抽出ツール（GitHub・無料）", f3Sub: "pip インストール不要・Windows ドラッグ＆ドロップ対応",
-      f4: "フレーム抽出ツール BOOTH版（無料）", f4Sub: "BOOTHから無料ダウンロード",
-      hMore: "その他", p: "ポートフォリオ", pSub: "実績・制作フロー", x: "X（旧Twitter）でフォロー", xSub: "AI漫画動画の制作・検品ノウハウを発信中"
+      hStores: "ストア",
+      jp: "日本語ストア（BOOTH）", jpSub: "テンプレート・検品キット・無料パック（円建て）",
+      en: "海外・英語ストア（Ko-fi）", enSub: "English production kits & free packs (USD)",
+      payhip: "Payhip ストア", payhipSub: "Global kits & free packs (USD)",
+      gumroad: "Gumroad ストア", gumroadSub: "Global kits & free packs (USD)",
+      itch: "itch.io ストア", itchSub: "Global kits & free packs (USD)",
+      hKits: "有料キット（K1〜K5）",
+      k1: "K1 v2.0｜複数クリップ連結・継ぎ目修復 検収パック",
+      k1Desc: "Python 6ツール＋Excel検収表＋マニュアル（BOOTH ¥2,480 / 海外 $24）",
+      k2: "K2 v2.0｜小説→絵コンテ 映像プロンプト設計キット",
+      k2Desc: "分鏡設計・三面図/小道具照合・撮影プロンプト体系（BOOTH ¥1,980 / 海外 $19）",
+      k3: "K3 v1.0｜コード動画 クラフト＆品質検収キット",
+      k3Desc: "30fps動き連続性・文字可読性・フォーリー効果音合成 Python 4本＋Excel（BOOTH ¥1,980 / 海外 $19）",
+      k4: "K4 v1.0｜縦型ショート解説動画 量産パイプライン＆自動バッチキット",
+      k4Desc: "台本QC・5工程チェック・中断復帰バッチランナー Python 3本＋Excel（BOOTH ¥1,980 / 海外 $19）",
+      k5: "K5 v1.0｜脱テンプレート・エディトリアルLP デザインシステムキット",
+      k5Desc: "React 8コンポーネント・独自SVG 17種・CSS・Markdown安全変換（BOOTH ¥1,980 / 海外 $19）",
+      hFree: "無料スターターパック＆ツール（¥0 / $0）",
+      f1: "F1 v1.0｜AI動画 品質チェックリスト＆フレーム抽出スターターパック（無料）",
+      f1Desc: "納品前15項目QCチェックリスト＋光影/カメラ早見表＋Pythonフレーム抽出ツール",
+      f2: "F2 v1.0｜ランディングページ制作 クイックスタートパック（無料）",
+      f2Desc: "LP 6工程マップ＋Openverse CC画像ガイド＋公開前12項目チェックシート",
+      ghTool: "先頭・最終フレーム一括抽出ツール（GitHub・無料）",
+      ghToolSub: "pip インストール不要・Windows ドラッグ＆ドロップ対応",
+      hMore: "その他", p: "ポートフォリオ", pSub: "実績・制作フロー",
+      x: "X（旧Twitter）でフォロー", xSub: "AI漫画動画の制作・検品ノウハウを発信中"
     },
     en: {
-      tagline: "AI manga-drama production pipeline design + 4D quality control", taglineSub: "AI漫画動画の量産パイプライン設計 ＋ 4次元品質管理",
+      tagline: "AI manga-drama production pipelines & 4D quality control",
+      taglineSub: "AI漫画動画の量産パイプライン設計 ＋ 4次元品質管理",
       s1: "commercial AI manga-dramas", s2: "person production team", s3: "AI clips QC'd per day",
-      hStores: "Stores", jp: "Japanese Store (BOOTH)", jpSub: "Templates, QC kits & bundles (JPY)",
-      en: "Global / English Store (Ko-fi)", enSub: "English production kits & bundles (USD)",
-      payhip: "Payhip Store", payhipSub: "Global kits (USD)", gumroad: "Gumroad Store", gumroadSub: "Global kits (USD)", itch: "itch.io Store", itchSub: "Global kits (USD)",
-      hKits: "Kits", k1: "K1 Multi-Clip Stitching & Seam-Repair Acceptance Kit", k1BoothSub: "BOOTH · ¥2,480 (Japanese)",
-      k1en: "K1 Multi-Clip Stitching & Seam-Repair Acceptance Kit",
-      k2: "K2 Novel-to-Storyboard Cinematic Prompt Engineering Kit", k2BoothSub: "BOOTH · ¥1,980 (Japanese)",
-      k2en: "K2 Novel-to-Storyboard Cinematic Prompt Engineering Kit",
-      hFree: "Free tools & checklists", f1: "15-Item Pre-Delivery QC Checklist (Free)", f1Sub: "納品前 15項目チェックリスト",
-      f2: "4D QC Quick Sheet (Free)", f2Sub: "Composition · Color · Lighting · Motion",
-      f3: "First/Last Frame Extractor (GitHub, Free)", f3Sub: "Zero pip installs · Windows drag-and-drop",
-      f4: "Frame Extractor on BOOTH (Free)", f4Sub: "Same tool as a BOOTH free download",
-      hMore: "More", p: "Portfolio", pSub: "Work & production pipeline", x: "Follow on X", xSub: "Daily AI manga-drama production & QC tips"
+      hStores: "Stores",
+      jp: "Japanese Store (BOOTH)", jpSub: "Japanese kits & free packs (JPY)",
+      en: "Global / English Store (Ko-fi)", enSub: "English production kits & free packs (USD)",
+      payhip: "Payhip Store", payhipSub: "Global kits & free packs (USD)",
+      gumroad: "Gumroad Store", gumroadSub: "Global kits & free packs (USD)",
+      itch: "itch.io Store", itchSub: "Global kits & free packs (USD)",
+      hKits: "Production Kits (K1–K5)",
+      k1: "K1 v2.0 — Multi-Segment Stitching & Seam-Drift Repair QC Pack",
+      k1Desc: "6 Python CLI tools + Excel QC workbook + manual (BOOTH ¥2,480 / Global $24)",
+      k2: "K2 v2.0 — Novel-to-Storyboard & Cinematic Prompt Engineering Kit",
+      k2Desc: "Storyboard workflow, turnaround & prop sheets, camera prompts (BOOTH ¥1,980 / Global $19)",
+      k3: "K3 v1.0 — Code-Rendered Video Craft & QC Kit",
+      k3Desc: "4 Python CLI tools (30fps motion, text dwell, procedural Foley, -14 LUFS mix) + Excel ($19 / ¥1,980)",
+      k4: "K4 v1.0 — Vertical Explainer Batch Production Kit",
+      k4Desc: "Script QC, 5-stage pipeline & resume-safe batch runner — 3 Python CLI tools + Excel ($19 / ¥1,980)",
+      k5: "K5 v1.0 — Anti-Template Editorial Landing Page Design System",
+      k5Desc: "8 theme-agnostic React components, 17 SVG signatures, editorial CSS & helpers ($19 / ¥1,980)",
+      hFree: "Free Starter Packs & Tools ($0 / ¥0)",
+      f1: "F1 v1.0 — Free AI Video QC Checklist & Frame Extractor Starter Pack",
+      f1Desc: "15-point delivery QC checklist, lighting/camera quick-ref & standalone Python frame extractor",
+      f2: "F2 v1.0 — Free Landing Page Quick-Start Pack",
+      f2Desc: "6-step LP workflow map, Openverse CC placeholder guide & 12-point pre-launch checklist",
+      ghTool: "AI Video First/Last Frame Extractor (GitHub · Free)",
+      ghToolSub: "Zero pip installs · Windows drag-and-drop ready",
+      hMore: "More", p: "Portfolio", pSub: "Track record & production workflow",
+      x: "Follow on X", xSub: "AI manga-drama workflows & QC notes"
     }
   };
-
-  function setLang(lang) {
-    var dict = I18N[lang] || I18N.ja;
+  function setLang(lang){
+    var d = dict[lang] || dict.ja;
     document.documentElement.lang = lang;
-    document.querySelectorAll("[data-t]").forEach(function (el) {
-      var v = dict[el.getAttribute("data-t")];
-      if (v == null) return;
-      var small = el.querySelector("small");
-      if (small) {
-        el.replaceChild(document.createTextNode(v), el.firstChild);
-      } else {
-        el.textContent = v;
+    document.querySelectorAll("[data-t]").forEach(function(el){
+      var k = el.getAttribute("data-t");
+      if(k === "tagline"){
+        el.childNodes[0].textContent = d[k] + "\n      ";
+      } else if(d[k]){
+        el.textContent = d[k];
       }
     });
-    document.querySelectorAll(".lang button").forEach(function (b) {
-      b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang));
+    document.querySelectorAll(".lang button").forEach(function(b){
+      b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false");
     });
-    try { localStorage.setItem("rillvela-lang", lang); } catch (e) {}
   }
-
-  document.querySelectorAll(".lang button").forEach(function (b) {
-    b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+  document.querySelectorAll(".lang button").forEach(function(b){
+    b.addEventListener("click", function(){ setLang(b.getAttribute("data-lang")); });
   });
-
-  var saved = null;
-  try { saved = localStorage.getItem("rillvela-lang"); } catch (e) {}
-  var initial = saved || ((navigator.language || "ja").toLowerCase().indexOf("ja") === 0 ? "ja" : "en");
-  setLang(initial);
-  document.getElementById("year").textContent = String(new Date().getFullYear());
 })();
 </script>
 </body>

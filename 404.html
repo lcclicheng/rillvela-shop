@@ -10,8 +10,6 @@
 <body>
   <p>移動中… / Redirecting… <a href="/" id="home">Rillvela Studio</a></p>
   <script>
-  // Works both at a domain root (shop.ernestbuilds.top) and under a
-  // GitHub Pages project subpath (/rillvela-shop/).
   (function () {
     var base = "/";
     var parts = location.pathname.split("/").filter(Boolean);
@@ -31,7 +29,6 @@
       "payhip": "https://payhip.com/ernestLi",
       "gumroad": "https://licorice620.gumroad.com/",
       "itch": "https://lcclicheng.itch.io/",
-      "k1": base + "#k1",
       "k1-jp": "https://ernestli.booth.pm/items/9498883",
       "k1-booth": "https://ernestli.booth.pm/items/9498883",
       "k1-en": "https://ko-fi.com/s/9af14fcb69",
@@ -39,7 +36,6 @@
       "k1-payhip": "https://payhip.com/b/OqZVU",
       "k1-gumroad": "https://licorice620.gumroad.com/l/nrqikk",
       "k1-itch": "https://lcclicheng.itch.io/ai-video-multi-segment-stitching-seam-drift-repair-qc-pack-k1-v20",
-      "k2": base + "#k2",
       "k2-jp": "https://ernestli.booth.pm/items/9498891",
       "k2-booth": "https://ernestli.booth.pm/items/9498891",
       "k2-en": "https://ko-fi.com/s/5091d6ff53",
@@ -47,13 +43,55 @@
       "k2-payhip": "https://payhip.com/b/3UWqO",
       "k2-gumroad": "https://licorice620.gumroad.com/l/txffg",
       "k2-itch": "https://lcclicheng.itch.io/k2-novel-to-storyboard-cinematic-prompt-engineering-kit-v20",
-      "free": base + "#free",
-      "checklist": "https://rillvela.booth.pm/items/9489107",
-      "quicksheet": "https://rillvela.booth.pm/items/9490896",
-      "frames": "https://rillvela.booth.pm/items/9490905",
+      "k3-jp": "https://ernestli.booth.pm/items/9500747",
+      "k3-booth": "https://ernestli.booth.pm/items/9500747",
+      "k3-en": "https://ko-fi.com/s/9541ef8300",
+      "k3-kofi": "https://ko-fi.com/s/9541ef8300",
+      "k3-payhip": "https://payhip.com/b/4GyXJ",
+      "k3-gumroad": "https://licorice620.gumroad.com/l/gdwing",
+      "k3-itch": "https://lcclicheng.itch.io/k3-code-rendered-video-craft-qc-kit",
+      "k4-jp": "https://ernestli.booth.pm/items/9500767",
+      "k4-booth": "https://ernestli.booth.pm/items/9500767",
+      "k4-en": "https://ko-fi.com/s/8095fc81aa",
+      "k4-kofi": "https://ko-fi.com/s/8095fc81aa",
+      "k4-payhip": "https://payhip.com/b/DG8cu",
+      "k4-gumroad": "https://licorice620.gumroad.com/l/ighxjo",
+      "k4-itch": "https://lcclicheng.itch.io/k4-vertical-explainer-batch-production-kit",
+      "k5-jp": "https://ernestli.booth.pm/items/9500783",
+      "k5-booth": "https://ernestli.booth.pm/items/9500783",
+      "k5-en": "https://ko-fi.com/s/d627268667",
+      "k5-kofi": "https://ko-fi.com/s/d627268667",
+      "k5-payhip": "https://payhip.com/b/qcEN6",
+      "k5-gumroad": "https://licorice620.gumroad.com/l/nzhpvu",
+      "k5-itch": "https://lcclicheng.itch.io/k5-anti-template-editorial-landing-page-design-system",
+      "f1-jp": "https://ernestli.booth.pm/items/9500791",
+      "f1-booth": "https://ernestli.booth.pm/items/9500791",
+      "f1-en": "https://ko-fi.com/s/02e76ff5c2",
+      "f1-kofi": "https://ko-fi.com/s/02e76ff5c2",
+      "f1-payhip": "https://payhip.com/b/IyKDZ",
+      "f1-gumroad": "https://licorice620.gumroad.com/l/ycwhpo",
+      "f1-itch": "https://lcclicheng.itch.io/f1-free-ai-video-qc-checklist-frame-extractor",
+      "f2-jp": "https://ernestli.booth.pm/items/9500799",
+      "f2-booth": "https://ernestli.booth.pm/items/9500799",
+      "f2-en": "https://ko-fi.com/s/8db2a1cec5",
+      "f2-kofi": "https://ko-fi.com/s/8db2a1cec5",
+      "f2-payhip": "https://payhip.com/b/rKd5j",
+      "f2-gumroad": "https://licorice620.gumroad.com/l/nczsh",
+      "f2-itch": "https://lcclicheng.itch.io/f2-free-landing-page-quick-start-pack",
+      "checklist": "https://ernestli.booth.pm/items/9500791",
+      "quicksheet": "https://ernestli.booth.pm/items/9500791",
+      "frames": "https://github.com/lcclicheng/ai-video-frame-extractor",
       "github": "https://github.com/lcclicheng/ai-video-frame-extractor",
       "portfolio": "https://portfolio.ernestbuilds.top/",
-      "x": "https://x.com/rillvela"
+      "x": "https://x.com/rillvela",
+      "k1": base + "#k1",
+      "k2": base + "#k2",
+      "k3": base + "#k3",
+      "k4": base + "#k4",
+      "k5": base + "#k5",
+      "f1": base + "#f1",
+      "f2": base + "#f2",
+      "free": base + "#free"
     };
     var target = routes[slug] || base;
     var a = document.getElementById("home"); if (a) a.setAttribute("href", target);
