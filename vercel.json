@@ -42,6 +42,41 @@
       "permanent": false
     },
     {
+      "source": "/b1-jp",
+      "destination": "https://ernestli.booth.pm/items/9507052",
+      "permanent": false
+    },
+    {
+      "source": "/b1-booth",
+      "destination": "https://ernestli.booth.pm/items/9507052",
+      "permanent": false
+    },
+    {
+      "source": "/b1-en",
+      "destination": "https://ko-fi.com/s/21de2aa037",
+      "permanent": false
+    },
+    {
+      "source": "/b1-kofi",
+      "destination": "https://ko-fi.com/s/21de2aa037",
+      "permanent": false
+    },
+    {
+      "source": "/b1-payhip",
+      "destination": "https://payhip.com/b/rlkhL",
+      "permanent": false
+    },
+    {
+      "source": "/b1-gumroad",
+      "destination": "https://licorice620.gumroad.com/l/ayrmeb",
+      "permanent": false
+    },
+    {
+      "source": "/b1-itch",
+      "destination": "https://lcclicheng.itch.io/complete-ai-video-production-suite-b1-bundle-v10-k1-k2-k3-k4-save-22",
+      "permanent": false
+    },
+    {
       "source": "/k1-jp",
       "destination": "https://ernestli.booth.pm/items/9498883",
       "permanent": false
