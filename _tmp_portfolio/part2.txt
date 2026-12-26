@@ -1,0 +1,210 @@
+prop-img" href="assets/71c9530600f9.webp" target="_blank" rel="noopener" aria-label="查看七龙碎片 · 排布规格图原图"><img src="assets/71c9530600f9.webp" alt="七龙碎片技术规格图：七块碎片的排布、各自能量属性与符文片段标注" loading="lazy" /></a>
+              <figcaption>七龙碎片 · 排布规格图<span class="stage">STEP 1–2 规格锁定</span></figcaption>
+            </figure>
+            <div class="prop-arrow" aria-hidden="true">→<small>RENDER</small></div>
+            <figure>
+              <a class="prop-img render" href="assets/8f7d4817b42c.webp" target="_blank" rel="noopener" aria-label="查看七龙碎片 · 实物渲染原图"><img src="assets/8f7d4817b42c.webp" alt="七龙碎片实物渲染图：七块不同色泽的碎片置于工作台，金纹走向与规格图对应" loading="lazy" /></a>
+              <figcaption>七龙碎片 · 实物渲染<span class="stage">STEP 3 渲染成图</span></figcaption>
+            </figure>
+          </div>
+        </article>
+        <article class="prop-card">
+          <div class="prop-head"><span class="no">PROP 08</span><h3>虚界腐蚀结晶</h3><span class="en">VOID-CORRUPTION CRYSTAL</span></div>
+          <p class="prop-lock">锁定点：<strong>漩涡核心、锯齿有机边缘、腐蚀蔓延纹路</strong>，规格图连剖面结构与腐蚀扩散效果都定义了。反派侧的材质语言（暗紫、冷光、吞噬感）与主角侧道具形成对照，渲染图完整保留漩涡中心与地面腐蚀痕。</p>
+          <div class="prop-pair">
+            <figure>
+              <a class="prop-img" href="assets/b40e6ae48a8a.webp" target="_blank" rel="noopener" aria-label="查看虚界腐蚀结晶 · 技术规格图原图"><img src="assets/b40e6ae48a8a.webp" alt="虚界腐蚀结晶技术规格图：外观三视图、内部剖面漩涡结构与腐蚀扩散效果标注" loading="lazy" /></a>
+              <figcaption>虚界腐蚀结晶 · 技术规格图<span class="stage">STEP 1–2 规格锁定</span></figcaption>
+            </figure>
+            <div class="prop-arrow" aria-hidden="true">→<small>RENDER</small></div>
+            <figure>
+              <a class="prop-img render" href="assets/cf6a5de47671.webp" target="_blank" rel="noopener" aria-label="查看虚界腐蚀结晶 · 实物渲染原图"><img src="assets/cf6a5de47671.webp" alt="虚界腐蚀结晶实物渲染图：暗紫结晶置于龟裂地面，漩涡核心与腐蚀蔓延纹与规格图一致" loading="lazy" /></a>
+              <figcaption>虚界腐蚀结晶 · 实物渲染<span class="stage">STEP 3 渲染成图</span></figcaption>
+            </figure>
+          </div>
+        </article>
+        <article class="prop-card">
+          <div class="prop-head"><span class="no">PROP 09</span><h3>净化龙息珠</h3><span class="en">PURIFICATION DRAGON-BREATH PEARL</span></div>
+          <p class="prop-lock">锁定点：<strong>珍珠自发光表面、内部水流能量纹、中央能量核、珊瑚支架</strong>。与腐蚀结晶成对设计：一暗一明、一吞噬一净化，规格阶段就把视觉对立关系定下来，渲染只负责执行。</p>
+          <div class="prop-pair">
+            <figure>
+              <a class="prop-img" href="assets/aa953cc3213b.webp" target="_blank" rel="noopener" aria-label="查看净化龙息珠 · 技术规格图原图"><img src="assets/aa953cc3213b.webp" alt="净化龙息珠技术规格图：珍珠表面、内部水流能量纹、中央能量核与珊瑚支架标注" loading="lazy" /></a>
+              <figcaption>净化龙息珠 · 技术规格图<span class="stage">STEP 1–2 规格锁定</span></figcaption>
+            </figure>
+            <div class="prop-arrow" aria-hidden="true">→<small>RENDER</small></div>
+            <figure>
+              <a class="prop-img render" href="assets/8bba5784c713.webp" target="_blank" rel="noopener" aria-label="查看净化龙息珠 · 实物渲染原图"><img src="assets/8bba5784c713.webp" alt="净化龙息珠实物渲染图：发光珍珠被手托起，内部水流纹理与规格图一致" loading="lazy" /></a>
+              <figcaption>净化龙息珠 · 实物渲染<span class="stage">STEP 3 渲染成图</span></figcaption>
+            </figure>
+          </div>
+        </article>
+        </div>
+
+        <p class="terms prop-note"><strong>为什么先画规格图：</strong>提示词描述的是「大概长什么样」，规格图锁定的是「就是这个样」。双形态道具（驾驶舱觉醒 / 共鸣、龙核静默 / 激活）共用同一套结构定义、只切换状态参数；成对道具（腐蚀结晶 / 龙息珠）在规格阶段就定好视觉对立。资产先入库、后入镜，跨集复用时不用重新碰运气——这和角色身份板、场景资产库是同一套方法。</p>
+      </section>
+
+      <!-- 06 服务与报价 -->
+      <section id="services" aria-labelledby="s6">
+        <div class="sec-head">
+          <div class="sec-kicker"><span class="sec-no">06</span><span class="spec">SERVICES · 远程交付 · 按条 / 项目制</span></div>
+          <h2 id="s6">服务与报价</h2>
+          <p class="sec-lede">三类可直接下单的交付，报价锚点先讲清，细节按剧本与素材量确认。<strong>远程协作、异步交付</strong>，进度与验收标准在开工前对齐。</p>
+        </div>
+
+        <div class="svc-rows">
+          <article class="svc">
+            <div class="price">500–800 元/条起<small>AI 漫剧 / 短剧 · 按条结</small></div>
+            <div>
+              <h3>AI 漫剧按条制作</h3>
+              <p>剧本到成片 7 道工序全包：资产、分镜、图生视频、配音、剪辑、封面。背后是 <strong>5 部商用漫剧、884 段分镜</strong>的量产经验，团队量产时单集稳定 1 天以内；个人接单按集数与素材量排期，开工前给出明确交付时间。角色数、场景复杂度、时长超出常规范围时，报价在锚点上上浮并提前确认。</p>
+              <ul class="includes">
+                <li>剧本拆解</li><li>角色 / 场景资产</li><li>分镜与图生视频</li><li>配音</li><li>剪辑成片</li><li>封面</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="svc">
+            <div class="price">先诊断，后报价<small>一致性修复 · 按段 / 按量</small></div>
+            <div>
+              <h3>角色一致性修复诊断</h3>
+              <p>角色漂移、循环接缝跳变、取景「呼吸」、暗帧黑帧——先用帧级指标出<strong>诊断结论（问题定位 + 量化数据 + 修复方案）</strong>，再按段数与难度报修复价，不盲目开工。已交付状态链实测：循环接缝跳变 <strong>17.8x → 3.8x</strong>、取景漂移 MAE <strong>22.5 → 4.8</strong>、暗帧偏差收进 ±0.9。</p>
+              <ul class="includes">
+                <li>接缝检测</li><li>漂移对齐</li><li>暗帧核查</li><li>状态链拼接</li><li>验收报告</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="svc">
+            <div class="price">按范围报价<small>自动化管线 · 项目制</small></div>
+            <div>
+              <h3>自动化生产管线搭建</h3>
+              <p>把重复生成与质检做成管线：<strong>coding agent 任务编排、批量生成、失败重试、质检规则与验收指标</strong>，工序输入输出标准化，支持多人并行。工程底座来自 Go 后端与开源流水线 <strong>ONESEC</strong>；范围先对齐（工序数、工具链、交付形态）再报价。</p>
+              <ul class="includes">
+                <li>工序标准化</li><li>任务编排</li><li>批量生成</li><li>失败重试</li><li>质检规则</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <p class="terms"><strong>合作方式：</strong>首期预付款 50%，交付验收后结清余款。不做免费全稿试作，可先做 15 秒带水印小样验证风格与一致性。默认交付成片与约定素材，不含工程文件、提示词库与 LoRA（如需可单独谈）。岗位投递与项目咨询都可直接联系：<strong>Telegram @striderli</strong>。</p>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="wrap foot-inner">
+        <p class="foot-name">Ernest Li</p>
+        <p class="foot-line">管线搭建者 ＋ 质量评判者 · 远程全职 / 兼职 / 按条项目<br />AI 漫剧制作（500–800 元/条起）/ 角色一致性修复诊断 / 自动化管线搭建</p>
+        <div class="contacts">
+          <a href="https://t.me/striderli" target="_blank" rel="noopener"><span class="k">Telegram</span><span class="num">@striderli</span></a>
+          <a href="tel:19056142535"><span class="k">电话</span><span class="num">190-5614-2535</span></a>
+          <a href="https://github.com/lcclicheng" target="_blank" rel="noopener"><span class="k">GitHub</span><span class="num">github.com/lcclicheng</span></a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function(){
+        var main = document.getElementById('mainVideo');
+        var chain = document.getElementById('chainVideo');
+        var nowTitle = document.getElementById('nowTitle');
+        var nowMeta = document.getElementById('nowMeta');
+        var rows = Array.prototype.slice.call(document.querySelectorAll('button.row'));
+
+        rows.forEach(function(row){
+          row.addEventListener('click', function(){
+            if (row.getAttribute('aria-pressed') === 'true') {
+              if (main.paused) { main.play(); } else { main.pause(); }
+              return;
+            }
+            rows.forEach(function(r){ r.setAttribute('aria-pressed','false'); });
+            row.setAttribute('aria-pressed','true');
+            chain.pause();
+            main.pause();
+            main.src = row.getAttribute('data-src');
+            main.poster = row.getAttribute('data-poster');
+            main.setAttribute('aria-label', row.getAttribute('data-title'));
+            nowTitle.textContent = row.getAttribute('data-title');
+            nowMeta.innerHTML = row.getAttribute('data-meta');
+            var p = main.play();
+            if (p && p.catch) p.catch(function(){ /* 等待用户点播放 */ });
+          });
+        });
+
+        main.addEventListener('play', function(){ chain.pause(); });
+        chain.addEventListener('play', function(){ main.pause(); });
+      })();
+    </script>
+    <script>
+      (function(){
+        var LANGS = [
+          {code:'zh', label:'中文', html:'zh-CN', dir:'ltr'},
+          {code:'en', label:'English', html:'en', dir:'ltr'},
+          {code:'ja', label:'日本語', html:'ja', dir:'ltr'},
+          {code:'ko', label:'한국어', html:'ko', dir:'ltr'},
+          {code:'de', label:'Deutsch', html:'de', dir:'ltr'},
+          {code:'fr', label:'Français', html:'fr', dir:'ltr'},
+          {code:'es', label:'Español', html:'es', dir:'ltr'},
+          {code:'pt', label:'Português', html:'pt', dir:'ltr'},
+          {code:'ar', label:'العربية', html:'ar', dir:'rtl'},
+          {code:'ru', label:'Русский', html:'ru', dir:'ltr'}
+        ];
+        var VIEW_TPL = {
+          en:'View {x} at full size', ja:'{x}を原寸表示', ko:'{x} 원본 보기',
+          de:'{x} in voller Größe ansehen', fr:'Voir {x} en plein format',
+          es:'Ver {x} en tamaño completo', pt:'Ver {x} em tamanho real',
+          ar:'عرض {x} بالحجم الكامل', ru:'{x} в полном размере'
+        };
+        /* 每条：[中文, English, 日本語, 한국어, Deutsch, Français, Español, Português, العربية, Русский] */
+        var ENTRIES = [
+["Ernest Li · 管线搭建者 ＋ 质量评判者","Ernest Li · Pipeline Builder + Quality Judge","Ernest Li｜パイプライン設計者＋品質評価者","Ernest Li · 파이프라인 빌더 + 품질 평가자","Ernest Li · Pipeline-Architekt + Qualitätsprüfer","Ernest Li · Architecte de pipeline + juge qualité","Ernest Li · Arquitecto de pipelines + juez de calidad","Ernest Li · Arquiteto de pipelines + avaliador de qualidade","Ernest Li · مهندس خطوط الإنتاج + حَكَم الجودة","Ernest Li · Архитектор пайплайнов + оценщик качества"],
+["Ernest Li：管线搭建者＋质量评判者。5 部商用漫剧、884 段分镜、3,005 张素材，单集量产 1 天以内；字节 AI 视频四维美感评价、日均质检 1,000+。承接 AI 漫剧按条制作、角色一致性修复诊断、自动化管线搭建。Telegram @striderli","Ernest Li, pipeline builder and quality judge. 5 commercial AI comic dramas, 884 storyboard clips and 3,005 assets, each episode produced in under a day; four-dimensional aesthetic evaluation for ByteDance AI video, 1,000+ clips reviewed daily. Services: per-episode AI drama production, character-consistency repair, and automation pipelines. Telegram @striderli","Ernest Li：パイプライン設計者＋品質評価者。商用AI漫画動画5作品・884カット・3,005素材、1話を1日以内に量産。ByteDanceのAI動画向け4次元美感評価を構築し、1日1,000本以上を検品。AI漫画動画の制作、キャラクター一貫性の修復診断、自動化パイプライン構築を受注。Telegram @striderli","Ernest Li: 파이프라인 빌더 + 품질 평가자. 상업용 AI 코믹 드라마 5편, 스토리보드 클립 884개, 에셋 3,005개, 회차당 하루 이내 양산. ByteDance AI 영상의 4차원 미감 평가 체계를 구축해 하루 1,000개 이상 검수. AI 드라마 회차 제작, 캐릭터 일관성 복구 진단, 자동화 파이프라인 구축 수주. Telegram @striderli","Ernest Li: Pipeline-Architekt und Qualitätsprüfer. 5 kommerzielle KI-Comicserien, 884 Storyboard-Clips, 3.005 Assets, jede Folge in unter einem Tag produziert; vierdimensionale Ästhetikbewertung für ByteDance-KI-Video, über 1.000 Clips täglich geprüft. Leistungen: KI-Serienproduktion pro Folge, Konsistenz-Reparatur und Automatisierungs-Pipelines. Telegram @striderli","Ernest Li : architecte de pipeline et juge qualité. 5 séries commerciales en bande dessinée IA, 884 plans storyboardés, 3 005 assets, chaque épisode produit en moins d'une journée ; évaluation esthétique en quatre dimensions pour la vidéo IA de ByteDance, plus de 1 000 clips contrôlés par jour. Prestations : production d'épisodes IA, réparation de cohérence des personnages, pipelines d'automatisation. Telegram @striderli","Ernest Li: arquitecto de pipelines y juez de calidad. 5 series comerciales de cómic con IA, 884 clips de storyboard y 3.005 recursos, cada episodio producido en menos de un día; evaluación estética en cuatro dimensiones para el vídeo con IA de ByteDance, más de 1.000 clips revisados al día. Servicios: producción de episodios con IA, reparación de consistencia de personajes y pipelines de automatización. Telegram @striderli","Ernest Li: arquiteto de pipelines e avaliador de qualidade. 5 séries comerciais de quadrinhos com IA, 884 clipes de storyboard e 3.005 assets, cada episódio produzido em menos de um dia; avaliação estética em quatro dimensões para o vídeo com IA da ByteDance, mais de 1.000 clipes revisados por dia. Serviços: produção de episódios com IA, reparo de consistência de personagens e pipelines de automação. Telegram @striderli","Ernest Li: مهندس خطوط إنتاج وحَكَم جودة. 5 أعمال درامية مصوّرة تجارية بالذكاء الاصطناعي، و884 مقطعًا مصوّرًا، و3,005 أصول، تُنتج الحلقة الواحدة في أقل من يوم؛ تقييم جمالي رباعي الأبعاد لفيديو الذكاء الاصطناعي لدى ByteDance، وفحص أكثر من 1,000 مقطع يوميًا. الخدمات: إنتاج الحلقات، وإصلاح اتساق الشخصيات، وبناء خطوط الأتمتة. Telegram @striderli","Ernest Li: архитектор пайплайнов и оценщик качества. 5 коммерческих AI-комикс-сериалов, 884 раскадровочных клипа и 3 005 ассетов, серия производится менее чем за день; четырёхмерная эстетическая оценка для AI-видео ByteDance, более 1 000 клипов проверки в день. Услуги: производство эпизодов, ремонт консистентности персонажей и автоматизация пайплайнов. Telegram @striderli"],
+["管线搭建者 ＋ 质量评判者 <span>/ PIPELINE × QC</span>","Pipeline Builder + Quality Judge <span>/ PIPELINE × QC</span>","パイプライン設計者＋品質評価者 <span>/ PIPELINE × QC</span>","파이프라인 빌더 + 품질 평가자 <span>/ PIPELINE × QC</span>","Pipeline-Architekt + Qualitätsprüfer <span>/ PIPELINE × QC</span>","Architecte de pipeline + juge qualité <span>/ PIPELINE × QC</span>","Arquitecto de pipelines + juez de calidad <span>/ PIPELINE × QC</span>","Arquiteto de pipelines + avaliador de qualidade <span>/ PIPELINE × QC</span>","مهندس خطوط الإنتاج + حَكَم الجودة <span>/ PIPELINE × QC</span>","Архитектор пайплайнов + оценщик качества <span>/ PIPELINE × QC</span>"],
+["远程 · 全职 / 兼职 / 按条项目","Remote · Full-time / Part-time / Per-episode projects","リモート・常勤／非常勤／案件単位","원격 · 정규직 / 파트타임 / 회차 단위 프로젝트","Remote · Vollzeit / Teilzeit / Projekte pro Folge","À distance · Temps plein / temps partiel / projets à l'épisode","Remoto · Tiempo completo / parcial / proyectos por episodio","Remoto · Tempo integral / parcial / projetos por episódio","عن بُعد · دوام كامل / جزئي / مشاريع بالحلقة","Удалённо · Полная / частичная занятость / проекты по эпизодам"],
+["管线搭建者 ＋ 质量评判者——<em>把 AI 视频做成可量产、可验收的工程系统。</em>","Pipeline builder + quality judge — <em>turning AI video into an engineered system that scales and passes inspection.</em>","パイプライン設計者＋品質評価者——<em>AI動画を、量産でき検収できるエンジニアリングシステムへ。</em>","파이프라인 빌더 + 품질 평가자 — <em>AI 영상을 양산 가능하고 검수 가능한 엔지니어링 시스템으로 만듭니다.</em>","Pipeline-Architekt + Qualitätsprüfer — <em>KI-Video als skalierbares, abnahmefähiges Ingenieursystem.</em>","Architecte de pipeline + juge qualité — <em>faire de la vidéo IA un système d'ingénierie scalable et vérifiable.</em>","Arquitecto de pipelines + juez de calidad: <em>convertir el vídeo con IA en un sistema de ingeniería escalable y verificable.</em>","Arquiteto de pipelines + avaliador de qualidade: <em>transformar o vídeo com IA em um sistema de engenharia escalável e verificável.</em>","مهندس خطوط إنتاج + حَكَم جودة — <em>أحوّل فيديو الذكاء الاصطناعي إلى نظام هندسي قابل للتوسع والقبول بالفحص.</em>","Архитектор пайплайнов + оценщик качества — <em>превращаю AI-видео в масштабируемую инженерную систему с измеримой приёмкой.</em>"],
+["Go 后端出身，AI 漫剧制作负责人。用后端工程的思路做内容生产：工序可编排、产能可规划、质量可量化验收，而不是单镜演示。已交付 <strong>5 部商用漫剧、884 段分镜、3,005 张素材</strong>；在字节 AI 视频生成模型项目自建四维美感评价体系，日均质检 1,000+ 条。","Go backend engineer turned AI comic-drama production lead. I run content production like backend engineering: orchestrated stages, plannable capacity, measurable quality — not one-off demo shots. Delivered <strong>5 commercial series, 884 storyboard clips and 3,005 assets</strong>; built a four-dimensional aesthetic evaluation system for ByteDance's AI video model, reviewing 1,000+ clips a day.","Goバックエンド出身、AI漫画動画の制作責任者。コンテンツ制作をバックエンド工学の発想で回します。工程は編成可能、生産能力は計画可能、品質は数値で検収可能——単発のデモ映像ではありません。納品実績は<strong>商用5作品・884カット・3,005素材</strong>。ByteDanceのAI動画生成モデルでは4次元美感評価体系を自ら構築し、1日1,000本以上を検品しました。","Go 백엔드 출신, AI 코믹 드라마 제작 책임자. 콘텐츠 제작을 백엔드 엔지니어링 방식으로 운영합니다. 공정은 오케스트레이션 가능하고, 생산량은 계획 가능하며, 품질은 수치로 검수할 수 있습니다. 단발성 데모 컷이 아닙니다. <strong>상업용 5편, 스토리보드 클립 884개, 에셋 3,005개</strong>를 납품했고, ByteDance AI 영상 모델 프로젝트에서 4차원 미감 평가 체계를 구축해 하루 1,000개 이상을 검수했습니다.","Go-Backend-Ingenieur, später Produktionsleiter für KI-Comicserien. Ich betreibe Content-Produktion wie Backend-Engineering: orchestrierte Schritte, planbare Kapazität, messbare Qualität — keine Einzel-Demos. Geliefert: <strong>5 kommerzielle Serien, 884 Storyboard-Clips, 3.005 Assets</strong>; für das KI-Videomodell von ByteDance eine vierdimensionale Ästhetikbewertung aufgebaut, über 1.000 geprüfte Clips pro Tag.","Ingénieur backend Go devenu responsable de production de séries IA. Je pilote la production de contenu comme de l'ingénierie backend : étapes orchestrées, capacité planifiable, qualité mesurable — pas des plans de démonstration isolés. Livré : <strong>5 séries commerciales, 884 plans storyboardés, 3 005 assets</strong> ; système d'évaluation esthétique en quatre dimensions pour le modèle vidéo IA de ByteDance, plus de 1 000 clips contrôlés par jour.","Ingeniero backend en Go, hoy responsable de producción de series de cómic con IA. Gestiono la producción de contenido como ingeniería backend: etapas orquestadas, capacidad planificable y calidad medible, no planos de demostración sueltos. Entregado: <strong>5 series comerciales, 884 clips de storyboard y 3.005 recursos</strong>; sistema de evaluación estética en cuatro dimensiones para el modelo de vídeo con IA de ByteDance, con más de 1.000 clips revisados al día.","Engenheiro backend Go que virou líder de produção de séries de quadrinhos com IA. Conduzo a produção de conteúdo como engenharia backend: etapas orquestradas, capacidade planejável e qualidade mensurável — nada de planos de demonstração isolados. Entregue: <strong>5 séries comerciais, 884 clipes de storyboard e 3.005 assets</strong>; sistema de avaliação estética em quatro dimensões para o modelo de vídeo com IA da ByteDance, com mais de 1.000 clipes revisados por dia.","مهندس خلفيات بلغة Go أصبح مسؤول إنتاج الدراما المصوّرة بالذكاء الاصطناعي. أدير إنتاج المحتوى بعقلية هندسة الخلفية: مراحل قابلة للتنسيق، وطاقة إنتاجية قابلة للتخطيط، وجودة قابلة للقياس والقبول — لا لقطات استعراضية منفردة. سلّمت <strong>5 أعمال تجارية و884 مقطعًا مصوّرًا و3,005 أصول</strong>؛ وبنيت نظام تقييم جمالي رباعي الأبعاد لنموذج فيديو ByteDance، بفحص يتجاوز 1,000 مقطع يوميًا.","Go-бэкенд-инженер, ставший руководителем производства AI-комикс-сериалов. Веду производство контента как бэкенд-инженерию: оркестрируемые этапы, планируемая мощность, измеримое качество — а не разовые демо-кадры. Сдано: <strong>5 коммерческих сериалов, 884 раскадровочных клипа и 3 005 ассетов</strong>; для AI-видеомодели ByteDance построил четырёхмерную систему эстетической оценки, проверяя более 1 000 клипов в день."],
+["服务与报价","Services & rates","サービスと料金","서비스와 단가","Leistungen & Preise","Services et tarifs","Servicios y tarifas","Serviços e preços","الخدمات والأسعار","Услуги и цены"],
+["看代表作","See the work","代表作を見る","대표작 보기","Arbeiten ansehen","Voir les réalisations","Ver trabajos","Ver trabalhos","شاهد الأعمال","Смотреть работы"],
+["正在寻找：<strong>AI 视频内容工程师 / AIGC 导演 / AI 创意评审与质检 / 管线工程师</strong>等远程岗位，也承接按条与项目制交付。","Open to remote roles: <strong>AI video content engineer / AIGC director / AI creative reviewer & QC / pipeline engineer</strong> — and to per-episode or project-based work.","募集中：<strong>AI動画コンテンツエンジニア／AIGCディレクター／AIクリエイティブ審査・検品／パイプラインエンジニア</strong>などのリモート職。話数単位・プロジェクト単位の受注も可能です。","찾는 직무: <strong>AI 영상 콘텐츠 엔지니어 / AIGC 디렉터 / AI 크리에이티브 심사·검수 / 파이프라인 엔지니어</strong> 등 원격 포지션. 회차 단위·프로젝트 단위 수주도 가능합니다.","Offen für Remote-Rollen: <strong>KI-Video-Content-Ingenieur / AIGC-Regisseur / KI-Kreativprüfung & QC / Pipeline-Ingenieur</strong> — sowie Projekte pro Folge oder auf Projektbasis.","Ouvert aux postes à distance : <strong>ingénieur contenu vidéo IA / réalisateur AIGC / relecteur créatif IA et contrôle qualité / ingénieur pipeline</strong>, ainsi qu'aux missions à l'épisode ou au projet.","Busco roles remotos: <strong>ingeniero de contenido de vídeo con IA / director AIGC / revisor creativo y de calidad con IA / ingeniero de pipelines</strong>, y también trabajo por episodio o por proyecto.","Aberto a vagas remotas: <strong>engenheiro de conteúdo de vídeo com IA / diretor AIGC / revisor criativo e de qualidade com IA / engenheiro de pipelines</strong> — e a trabalhos por episódio ou por projeto.","أبحث عن وظائف عن بُعد: <strong>مهندس محتوى فيديو بالذكاء الاصطناعي / مخرج AIGC / مراجع إبداعي وفحص جودة / مهندس خطوط إنتاج</strong>، وأقبل أيضًا العمل بالحلقة أو بالمشروع.","Открыт к удалённым ролям: <strong>инженер AI-видеоконтента / режиссёр AIGC / AI-креативный ревьюер и QC / инженер пайплайнов</strong>, а также к работе по эпизодам и проектам."],
+["核心数据","Key figures","主要実績","핵심 수치","Kennzahlen","Chiffres clés","Cifras clave","Números-chave","الأرقام الأساسية","Ключевые цифры"],
+["5<i>部</i>","5<i>series</i>","5<i>作品</i>","5<i>편</i>","5<i>Serien</i>","5<i>séries</i>","5<i>series</i>","5<i>séries</i>","5<i>أعمال</i>","5<i>сериалов</i>"],
+["商用漫剧","Commercial AI comic dramas","商用AI漫画動画","상업용 AI 코믹 드라마","Kommerzielle KI-Comicserien","Séries commerciales IA","Series comerciales con IA","Séries comerciais com IA","دراما مصوّرة تجارية","Коммерческие AI-сериалы"],
+["884<i>段</i>","884<i>clips</i>","884<i>カット</i>","884<i>클립</i>","884<i>Clips</i>","884<i>plans</i>","884<i>clips</i>","884<i>clipes</i>","884<i>مقطعًا</i>","884<i>клипа</i>"],
+["分镜视频","Storyboard clips","分鏡カット動画","스토리보드 클립","Storyboard-Clips","Plans storyboardés","Clips de storyboard","Clipes de storyboard","مقاطع مصوّرة","Раскадровочных клипов"],
+["3,005<i>张</i>","3,005<i>assets</i>","3,005<i>素材</i>","3,005<i>에셋</i>","3.005<i>Assets</i>","3 005<i>assets</i>","3.005<i>recursos</i>","3.005<i>assets</i>","3,005<i>أصول</i>","3 005<i>ассетов</i>"],
+["素材","Assets","素材","에셋","Assets","Assets","Recursos","Assets","أصول","Ассетов"],
+["1,000<i>+ 条</i>","1,000<i>+ /day</i>","1,000<i>+ 本/日</i>","1,000<i>+ 개/일</i>","1.000<i>+ /Tag</i>","1 000<i>+ /jour</i>","1.000<i>+ /día</i>","1.000<i>+ /dia</i>","1,000<i>+ يوميًا</i>","1 000<i>+ в день</i>"],
+["日均质检（字节项目）","Clips reviewed daily (ByteDance)","日次検品（ByteDance）","일일 검수 (ByteDance)","Täglich geprüft (ByteDance)","Contrôlés par jour (ByteDance)","Revisados al día (ByteDance)","Revisados por dia (ByteDance)","فحص يومي (ByteDance)","Проверка в день (ByteDance)"],
+["1<i>天以内</i>","≤1<i>day</i>","1<i>日以内</i>","1<i>일 이내</i>","≤1<i>Tag</i>","≤1<i>jour</i>","≤1<i>día</i>","≤1<i>dia</i>","≤1<i>يوم</i>","≤1<i>дня</i>"],
+["单集量产","Per episode, produced","1話の量産","회차당 양산","Produktion pro Folge","Production par épisode","Producción por episodio","Produção por episódio","إنتاج الحلقة الواحدة","Производство серии"],
+["技术能力索引","Capability index","技術インデックス","기술 역량 목차","Kompetenzindex","Index des compétences","Índice de capacidades","Índice de competências","فهرس القدرات","Индекс компетенций"],
+["量产管线工程","Production pipeline engineering","量産パイプライン工学","양산 파이프라인 엔지니어링","Produktions-Pipeline","Ingénierie de pipeline de production","Ingeniería de pipeline de producción","Engenharia de pipeline de produção","هندسة خط الإنتاج","Инженерия производственного пайплайна"],
+["帧级质检技术","Frame-level QC","フレーム単位の検品技術","프레임 단위 검수 기술","Frame-genaue Qualitätsprüfung","Contrôle qualité image par image","Control de calidad fotograma a fotograma","Controle de qualidade quadro a quadro","فحص الجودة على مستوى الإطار","Покадровый контроль качества"],
+["评估体系","Evaluation system","評価体系","평가 체계","Bewertungssystem","Système d'évaluation","Sistema de evaluación","Sistema de avaliação","نظام التقييم","Система оценки"],
+["程序化建模","Procedural modeling","プロシージャルモデリング","절차적 모델링","Prozedurale Modellierung","Modélisation procédurale","Modelado procedural","Modelagem procedural","النمذجة الإجرائية","Процедурное моделирование"],
+["道具一致性管线","Prop consistency pipeline","小道具一貫性パイプライン","소품 일관성 파이프라인","Prop-Konsistenz-Pipeline","Pipeline de cohérence des accessoires","Pipeline de consistencia de objetos","Pipeline de consistência de objetos","خط اتساق الأدوات","Пайплайн консистентности реквизита"],
+["联系我","Contact","連絡先","연락하기","Kontakt","Contact","Contacto","Contato","تواصل معي","Контакты"],
+["把「剧本到成片」拆成可编排、可并行、可重试的工序系统：<strong>7 道工序标准化、coding agent 做任务编排与失败重试、24 人团队单集量产稳定在 1 天以内</strong>。产能不是靠堆人，是靠管线设计。","Script-to-screen, broken into stages that can be orchestrated, parallelized and retried: <strong>7 standardized stages, coding agents handling task orchestration and failure retries, a 24-person team shipping each episode in under a day</strong>. Capacity comes from pipeline design, not headcount.","「脚本から完成映像まで」を、編成・並行・再試行できる工程システムに分解：<strong>7工程の標準化、coding agentによるタスク編成と失敗時リトライ、24名体制で1話を1日以内に安定量産</strong>。生産能力は人数ではなく、パイプライン設計で決まります。","「대본에서 완성본까지」를 오케스트레이션·병렬 처리·재시도가 가능한 공정 시스템으로 분해: <strong>7단계 공정 표준화, coding agent의 작업 오케스트레이션과 실패 재시도, 24명 팀으로 회차당 하루 이내 안정 양산</strong>. 생산량은 인원이 아니라 파이프라인 설계에서 나옵니다.","Vom Drehbuch zum fertigen Video — zerlegt in orchestrierbare, parallelisierbare, wiederholbare Schritte: <strong>7 standardisierte Stufen, Coding-Agents für Orchestrierung und Fehler-Retries, ein 24-köpfiges Team mit unter einem Tag pro Folge</strong>. Kapazität entsteht durch Pipeline-Design, nicht durch mehr Leute.","Du scénario à l'écran, découpé en étapes orchestrées, parallélisables et rejouables : <strong>7 étapes standardisées, des coding agents pour l'orchestration et les reprises après échec, une équipe de 24 personnes livrant chaque épisode en moins d'une journée</strong>. La capacité vient de la conception du pipeline, pas des effectifs.","Del guion a la pantalla, dividido en etapas orquestables, paralelizables y reintentables: <strong>7 etapas estandarizadas, coding agents para la orquestación y los reintentos ante fallos, un equipo de 24 personas que entrega cada episodio en menos de un día</strong>. La capacidad nace del diseño del pipeline, no de sumar gente.","Do roteiro à tela, dividido em etapas orquestráveis, paralelizáveis e com novas tentativas: <strong>7 etapas padronizadas, coding agents cuidando da orquestração e das retentativas, equipe de 24 pessoas entregando cada episódio em menos de um dia</strong>. Capacidade vem do desenho do pipeline, não de mais gente.","من السيناريو إلى الشاشة، مقسّمًا إلى مراحل قابلة للتنسيق والتوازي وإعادة المحاولة: <strong>7 مراحل موحّدة، ووكلاء برمجة يديرون تنسيق المهام وإعادة المحاولة عند الفشل، وفريق من 24 شخصًا يسلّم كل حلقة في أقل من يوم</strong>. الطاقة الإنتاجية تأتي من تصميم الخط، لا من زيادة العدد.","От сценария до экрана — этапы, которые можно оркестрировать, распараллеливать и повторять: <strong>7 стандартизированных стадий, coding-агенты для оркестрации и повторов при сбоях, команда из 24 человек, выпускающая серию менее чем за день</strong>. Мощность даёт дизайн пайплайна, а не численность."],
+["剧本到封面七道工序","Seven stages, script to cover","脚本から表紙までの7工程","대본에서 표지까지 7단계","Sieben Stufen, Drehbuch bis Cover","Sept étapes, du scénario à la couverture","Siete etapas, del guion a la portada","Sete etapas, do roteiro à capa","سبع مراحل من السيناريو إلى الغلاف","Семь стадий: от сценария до обложки"],
+["剧本","Script","脚本","대본","Drehbuch","Scénario","Guion","Roteiro","السيناريو","Сценарий"],
+["结构化拆解","Structured breakdown","構造化して分解","구조화 분해","Strukturierte Zerlegung","Découpage structuré","Desglose estructurado","Decomposição estruturada","تفكيك منظّم","Структурная разбивка"],
+["资产","Assets","アセット","에셋","Assets","Assets","Recursos","Assets","الأصول","Ассеты"],
+["角色 / 场景 / 道具分库","Characters / scenes / props, library-sorted","キャラクター／シーン／小道具をライブラリ管理","캐릭터 / 장면 / 소품 라이브러리 분류","Figuren / Szenen / Props in Bibliotheken","Personnages / décors / accessoires en bibliothèques","Personajes / escenarios / objetos en bibliotecas","Personagens / cenários / objetos em bibliotecas","الشخصيات / المشاهد / الأدوات في مكتبات","Персонажи / сцены / реквизит по библиотекам"],
+["分镜","Storyboard","絵コンテ","스토리보드","Storyboard","Storyboard","Storyboard","Storyboard","اللوحات المصوّرة","Раскадровка"],
+["单帧与脚本一一对应","Each frame mapped to the script","各フレームが脚本と1対1対応","각 프레임이 대본과 1:1 대응","Jedes Bild dem Drehbuch zugeordnet","Chaque image rattachée au scénario","Cada fotograma ligado al guion","Cada quadro ligado ao roteiro","كل إطار مرتبط بالسيناريو","Каждый кадр привязан к сценарию"],
+["视频","Video","動画","영상","Video","Vidéo","Vídeo","Vídeo","الفيديو","Видео"],
+["图生视频批量生成","Image-to-video, generated in batches","画像から動画を一括生成","이미지-투-비디오 일괄 생성","Image-to-Video in Batches","Image-vers-vidéo en lots","Imagen a vídeo por lotes","Imagem para vídeo em lote","من الصورة إلى الفيديو على دفعات","Image-to-video пакетами"],
+["配音","Voice","音声","더빙","Vertonung","Voix","Voces","Vozes","التعليق الصوتي","Озвучка"],
+["版本可追溯","Version-tracked","バージョン追跡可能","버전 추적 가능","Versioniert und nachvollziehbar","Versions traçables","Versiones trazables","Versões rastreáveis","إصدارات قابلة للتتبع","Версии отслеживаются"],
+["剪辑","Edit","編集","편집","Schnitt","Montage","Edición","Edição","المونتاج","Монтаж"],
+["按剧本顺序组装","Assembled in script order","脚本順に組み立て","대본 순서대로 조립","In Drehbuchreihenfolge montiert","Assemblé dans l'ordre du scénario","Montado en orden del guion","Montado na ordem do roteiro","يُجمَّع بترتيب السيناريو","Сборка по порядку сценария"],
+["封面","Cover","表紙","표지","Cover","Couverture","Portada","Capa","الغلاف","Обложка"],
+["交付物收口","Final deliverable, closed out","納品物の仕上げ","납품물 마감","Finales Deliverable","Livrable final bouclé","Entregable final cerrado","Entrega final fechada","إغلاق التسليم النهائي","Финальный результат"],
+["7<i>道工序</i>","7<i>stages</i>","7<i>工程</i>","7<i>단계 공정</i>","7<i>Stufen</i>","7<i>étapes</i>","7<i>etapas</i>","7<i>etapas</i>","7<i>مراحل</i>","7<i>стадий</i>"],
+["工序标准化","Standardized stages","工程の標準化","공정 표준화","Standardisierte Stufen","Étapes standardisées","Etapas estandarizadas","Etapas padronizadas","توحيد المراحل","Стандартизация стадий"],
+["每道工序定义<strong>输入 / 输出标准与质检点</strong>，支持多人并行分工；资产库复用降低新剧启动的重复出图成本。","Every stage defines its <strong>input/output standards and QC checkpoints</strong>, so work splits across people in parallel; a reusable asset library cuts the cost of starting each new series.","各工程に<strong>入出力基準と検品ポイント</strong>を定義し、多人数の並行分業に対応。アセットライブラリの再利用で、新作立ち上げ時の重複生成コストを下げます。","각 공정에 <strong>입력/출력 기준과 검수 지점</strong>을 정의해 여러 명이 병렬로 나눠 맡을 수 있습니다. 에셋 라이브러리 재사용으로 새 작품 시작 시 중복 생성 비용을 줄입니다.","Jede Stufe definiert <strong>Input-/Output-Standards und QC-Punkte</strong> für parallele Arbeitsteilung; eine wiederverwendbare Asset-Bibliothek senkt die Startkosten jeder neuen Serie.","Chaque étape définit ses <strong>standards d'entrée/sortie et ses points de contrôle</strong>, pour un travail en parallèle ; la bibliothèque d'assets réutilisables réduit le coût de lancement de chaque nouvelle série.","Cada etapa define sus <strong>estándares de entrada/salida y puntos de control</strong>, para trabajar en paralelo; la biblioteca de recursos reutilizables reduce el coste de arrancar cada serie nueva.","Cada etapa define seus <strong>padrões de entrada/saída e pontos de controle</strong>, para trabalho em paralelo; a biblioteca de assets reutilizáveis reduz o custo de iniciar cada nova série.","لكل مرحلة <strong>معايير إدخال وإخراج ونقاط فحص</strong> تتيح تقسيم العمل بالتوازي؛ ومكتبة الأصول القابلة لإعادة الاستخدام تخفّض كلفة بدء كل عمل جديد.","У каждой стадии заданы <strong>стандарты входа/выхода и точки контроля</strong> для параллельной работы; переиспользуемая библиотека ассетов снижает стоимость запуска каждого нового сериала."],
+["Agent<i>编排</i>","Agent<i>orchestration</i>","Agent<i>編成</i>","Agent<i>오케스트레이션</i>","Agenten<i>steuerung</i>","Agents<i>orchestrateurs</i>","Agentes<i>orquestadores</i>","Agentes<i>orquestradores</i>","تنسيق<i>الوكلاء</i>","Оркестрация<i>агентами</i>"],
+["流程自动化","Workflow automation","ワークフロー自動化","워크플로 자동화","Workflow-Automatisierung","Automatisation du flux","Automatización del flujo","Automação do fluxo","أتمتة سير العمل","Автоматизация процесса"],
+["用 coding agent 做<strong>任务编排、批量生成、失败重试</strong>——生成失败不靠人工盯，管线自己兜底。","Coding agents handle <strong>task orchestration, batch generation and failure retries</strong> — when generation fails, the pipeline recovers on its own instead of waiting for a human.","coding agentで<strong>タスク編成・一括生成・失敗時リトライ</strong>を担わせます。生成が失敗しても人が張り付く必要はなく、パイプライン自身がリカバリします。","coding agent가 <strong>작업 오케스트레이션, 일괄 생성, 실패 재시도</strong>를 맡습니다. 생성이 실패해도 사람이 지켜볼 필요 없이 파이프라인이 스스로 복구합니다.","Coding-Agents übernehmen <strong>Orchestrierung, Batch-Generierung und Fehler-Retries</strong> — schlägt eine Generierung fehl, fängt die Pipeline es selbst ab, statt auf einen Menschen zu warten.","Des coding agents assurent <strong>l'orchestration des tâches, la génération en lots et les reprises après échec</strong> : quand une génération échoue, le pipeline se rattrape seul, sans surveillance humaine.","Los coding agents se encargan de la <strong>orquestación de tareas, la generación por lotes y los reintentos ante fallos</strong>: si una generación falla, el pipeline se recupera solo, sin vigilancia humana.","Coding agents cuidam da <strong>orquestração de tarefas, geração em lote e retentativas</strong>: quando uma geração falha, o pipeline se recupera sozinho, sem vigilância humana.","يتولى وكلاء البرمجة <strong>تنسيق المهام والتوليد على دفعات وإعادة المحاولة عند الفشل</strong> — فإذا فشل التوليد، يستعيد الخط نفسه دون انتظار مراقبة بشرية.","Coding-агенты ведут <strong>оркестрацию задач, пакетную генерацию и повторы при сбоях</strong>: если генерация падает, пайплайн восстанавливается сам, без дежурного человека."],
+["24<i>人 · &lt;1 天/集</i>","24<i>people · &lt;1 day/ep</i>","24<i>名・1話1日以内</i>","24<i>명 · 회차당 1일 이내</i>","24<i>Leute · &lt;1 Tag/Folge</i>","24<i>pers. · &lt;1 jour/ép.</i>","24<i>pers. · &lt;1 día/ep.</i>","24<i>pes. · &lt;1 dia/ep.</i>","24<i>شخصًا · أقل من يوم/حلقة</i>","24<i>человека · &lt;1 дня/серия</i>"],
+["团队量产","Team-scale production","チーム量産","팀 양산","Produktion im Teammaßstab","Production en équipe","Producción en equipo","Produção em equipe","إنتاج بفريق كامل","Командное производство"],
+["统筹 24 人团队对接出版社客户，管线标准化后<strong>单集量产稳定在 1 天以内</strong>。","Led a 24-person team serving publisher clients; once the pipeline was standardized, <strong>each episod
