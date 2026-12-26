@@ -1,0 +1,182 @@
+переди"],
+["圣母殿 3D 模型近景渲染图：盘龙柱与匾额细节","Shengmu Hall 3D model, close render: dragon columns and plaque detail","聖母殿3Dモデル近景レンダリング：盤龍柱と扁額のディテール","성모전 3D 모델 근경 렌더: 반룡주와 편액 디테일","Shengmu-Halle 3D-Modell, Nahansicht: Drachensäulen und Tafel im Detail","Modèle 3D de la salle Shengmu, vue rapprochée : colonnes-dragons et plaque","Modelo 3D del Salón Shengmu, vista cercana: columnas dragón y placa","Modelo 3D do Salão Shengmu, vista próxima: colunas dragão e placa","نموذج قاعة شنغمو ثلاثي الأبعاد، منظر قريب: أعمدة التنانين واللوحة","3D-модель зала Шэнму крупно: колонны с драконами и табличка"],
+["龙神号第三形态机甲概念设计图，含三视图与细节放大","Dragon God third-form mecha concept sheet with three views and detail enlargements","龍神号第三形態メカのコンセプト図、三面図とディテール拡大付き","용신호 제3형태 메카 콘셉트 시트, 삼면도와 디테일 확대 포함","Concept-Sheet der Drachengott-Mecha, dritte Form, mit Dreiseitenansicht und Detailvergrößerungen","Planche concept du mecha dieu-dragon, troisième forme, trois vues et détails agrandis","Hoja conceptual del mecha Dios Dragón, tercera forma, tres vistas y detalles ampliados","Prancha conceitual do mecha Deus Dragão, terceira forma, três vistas e detalhes ampliados","ورقة تصميم روبوت إله التنين بالشكل الثالث، مع المناظر الثلاثة وتكبير التفاصيل","Концепт-лист мехи бога-дракона, третья форма, три вида и увеличенные детали"],
+["反派铁骨赛博肖像，金属面部与机械义眼细节","Villain Ironbone cyber portrait, metal face and mechanical eye detail","悪役鉄骨のサイバーポートレート、金属の顔と機械義眼のディテール","악역 철골 사이버 초상, 금속 얼굴과 기계 의안 디테일","Cyber-Porträt des Schurken Eisenknochen, Metallgesicht und mechanisches Auge im Detail","Portrait cyber du méchant Os-de-fer, visage métallique et œil mécanique","Retrato ciber del villano Hueso de Hierro, rostro metálico y ojo mecánico","Retrato ciber do vilão Osso de Ferro, rosto metálico e olho mecânico","بورتريه سيبراني للشرير عظم الحديد، وجه معدني وعين ميكانيكية","Кибер-портрет злодея Железная Кость, металлическое лицо и механический глаз"],
+["珊瑚龙庭水下场景特写：热液烟囱、晶体与珊瑚，背景为水下宫殿","Coral Dragon Court underwater close-up: hydrothermal vents, crystals and coral before an undersea palace","珊瑚龍庭の水中クローズアップ：熱水噴出孔、結晶、珊瑚、背景に海底宮殿","산호용정 수중 클로즈업: 열수 분출구, 결정, 산호, 배경은 해저 궁전","Korallen-Drachenhof unter Wasser, Nahaufnahme: Hydrothermalquellen, Kristalle und Korallen vor einem Unterwasserpalast","Cour du dragon de corail sous l'eau, gros plan : cheminées hydrothermales, cristaux et corail devant un palais sous-marin","Corte del Dragón de Coral bajo el agua, primer plano: chimeneas hidrotermales, cristales y coral ante un palacio submarino","Corte do Dragão de Coral subaquático, close: chaminés hidrotermais, cristais e coral diante de um palácio submarino","بلاط تنين المرجان تحت الماء، لقطة قريبة: مداخن حرارية وبلّورات ومرجان أمام قصر تحت الماء","Коралловый двор дракона под водой крупно: гидротермальные источники, кристаллы и кораллы перед подводным дворцом"],
+["龙神核心球形道具：发光球体表面布满符文与能量纹路","Dragon God Core spherical prop: glowing orb covered in runes and energy veins","龍神コア球体小道具：光る球体表面にルーンとエネルギー紋様","용신 코어 구형 소품: 빛나는 구 표면에 룬과 에너지 무늬","Drachengott-Kern als Kugel-Prop: leuchtende Kugel voller Runen und Energieadern","Accessoire sphérique du noyau du dieu-dragon : orbe lumineux couvert de runes et de veines d'énergie","Objeto esférico del Núcleo del Dios Dragón: orbe luminoso cubierto de runas y venas de energía","Objeto esférico do Núcleo do Deus Dragão: orbe luminoso coberto de runas e veios de energia","أداة كروية لنواة إله التنين: كرة مضيئة مغطاة بالرونات وعروق الطاقة","Сферический предмет ядра бога-дракона: светящаяся сфера в рунах и энергетических жилах"],
+["柳媚角色身份板：多视角、头饰与眼部特写","Liumei character identity board: multiple angles, headdress and eye close-ups","柳媚キャラクターアイデンティティボード：多視点、髪飾り、眼部クローズアップ","유미 캐릭터 아이덴티티 보드: 다각도, 머리 장식, 눈 클로즈업","Liumei Figuren-Identity-Board: mehrere Winkel, Kopfschmuck und Augen-Nahaufnahmen","Planche d'identité de Liumei : angles multiples, coiffure et gros plans des yeux","Tablero de identidad de Liumei: múltiples ángulos, tocado y primeros planos de ojos","Prancha de identidade de Liumei: vários ângulos, adorno de cabeça e closes dos olhos","لوحة هوية ليومي: زوايا متعددة وزينة رأس ولقطات قريبة للعينين","Айдентити-борд Люмэй: несколько ракурсов, головной убор и крупные планы глаз"],
+["机械都市场景概念图：蒸汽朋克城市俯瞰夜景","Mecha City scene concept: steampunk city aerial night view","機械都市シーンコンセプト図：スチームパンク都市の俯瞰夜景","기계 도시 장면 콘셉트: 스팀펑크 도시 조감 야경","Mecha-Stadt Szenen-Concept: Steampunk-Stadt, nächtliche Luftansicht","Concept de décor de la cité mécanique : ville steampunk, vue aérienne nocturne","Concepto de escenario de la ciudad mecánica: ciudad steampunk, vista aérea nocturna","Conceito de cenário da cidade mecânica: cidade steampunk, vista aérea noturna","تصميم مشهد المدينة الميكانيكية: مدينة ستيمبانك، منظر جوي ليلي","Концепт сцены механического города: стимпанк-город, ночной вид с высоты"],
+["雷霆天槊技术规格图：全长比例、白金属矛头、金色螺旋纹、皮革握把与金球尾坠的标注和细节放大","Thunder-Sky Spear spec sheet: overall proportions, white-metal head, gold spirals, leather grip and gold ball pommel, annotated with detail enlargements","雷霆天槊技術仕様図：全長比率、白金属穂先、金色螺旋紋、革握り、金球尾飾りの注記とディテール拡大","뇌정천삭 기술 사양도: 전체 비율, 백금속 창날, 금색 나선, 가죽 손잡이, 금구슬 꼬리 장식 표기와 디테일 확대","Donnerhimmel-Speer Spec-Sheet: Gesamtproportionen, Weißmetall-Blatt, Goldspiralen, Ledergriff und Goldkugel, annotiert mit Detailvergrößerungen","Fiche technique de la lance du ciel de tonnerre : proportions, pointe en métal blanc, spirales dorées, poignée cuir et pommeau doré, annotés avec détails agrandis","Ficha técnica de la Lanza del Cielo de Trueno: proporciones, punta de metal blanco, espirales doradas, empuñadura de cuero y pomo dorado, anotados con detalles ampliados","Ficha técnica da Lança do Céu de Trovão: proporções, ponta de metal branco, espirais douradas, empunhadura de couro e pomo dourado, anotados com detalhes ampliados","ورقة مواصفات رمح سماء الرعد: النسب الكلية ورأس المعدن الأبيض والحلزونات الذهبية والمقبض الجلدي والكرة الذهبية، موثّقة مع تكبير التفاصيل","Лист спецификаций копья Громового Неба: пропорции, наконечник из белого металла, золотые спирали, кожаная рукоять и золотой шар, аннотации и увеличенные детали"],
+["雷霆天槊实物渲染图：金色长槊横置，矛头、螺旋纹杆身与尾坠与规格图一致","Thunder-Sky Spear render: golden spear laid horizontally, head, spiral shaft and pommel matching the spec sheet","雷霆天槊実物レンダリング：金色の長槊を横置き、穂先・螺旋紋の柄・尾飾りが仕様図と一致","뇌정천삭 실물 렌더: 금색 긴 창을 가로로 놓고 창날·나선 자루·꼬리 장식이 사양도와 일치","Donnerhimmel-Speer Rendering: goldener Speer horizontal, Blatt, Spiralschaft und Endkugel wie im Spec-Sheet","Rendu de la lance du ciel de tonnerre : lance dorée à l'horizontale, pointe, hampe spiralée et pommeau conformes à la fiche","Render de la Lanza del Cielo de Trueno: lanza dorada horizontal, punta, asta espiral y pomo conforme a la ficha","Render da Lança do Céu de Trovão: lança dourada na horizontal, ponta, haste espiral e pomo conforme a ficha","تصيير رمح سماء الرعد: رمح ذهبي أفقي، الرأس والعمود الحلزوني والكرة مطابقة لورقة المواصفات","Рендер копья Громового Неба: золотое копьё горизонтально, наконечник, спиральное древко и шар как на листе"],
+["苍牙龙渊剑技术规格图：剑身符文蚀刻、战损划痕、铁十字护手与玉石剑首的标注和细节放大","Dragon-Abyss Blade spec sheet: rune etching, battle scratches, iron crossguard and jade pommel, annotated with detail enlargements","蒼牙龍淵剣技術仕様図：刃のルーン刻印、戦損の傷、鉄十字鍔、玉柄頭の注記とディテール拡大","창아용연검 기술 사양도: 검날 룬 각인, 전투 스크래치, 철제 십자 가드, 옥 폼멜 표기와 디테일 확대","Drachenabgrund-Klinge Spec-Sheet: Runenätzung, Kampfschrammen, eiserne Parierstange und Jade-Knauf, annotiert mit Detailvergrößerungen","Fiche technique de la lame de l'abîme du dragon : runes gravées, rayures de combat, garde en croix de fer et pommeau de jade, annotés avec détails agrandis","Ficha técnica de la Espada del Abismo del Dragón: runas grabadas, arañazos de batalla, guarda en cruz de hierro y pomo de jade, anotados con detalles ampliados","Ficha técnica da Espada do Abismo do Dragão: runas gravadas, arranhões de batalha, guarda em cruz de ferro e pomo de jade, anotados com detalhes ampliados","ورقة مواصفات نصل هاوية التنين: نقش الرونات وخدوش القتال والواقية الحديدية المتقاطعة ومقبض اليشم، موثّقة مع تكبير التفاصيل","Лист спецификаций клинка Драконьей Бездны: рунная гравировка, боевые царапины, железная крестовина и нефритовое навершие, аннотации и детали"],
+["苍牙龙渊剑实物渲染图：暗色做旧长剑竖置，护手与剑首形制与规格图一致","Dragon-Abyss Blade render: dark aged longsword upright, guard and pommel matching the spec sheet","蒼牙龍淵剣実物レンダリング：暗色に経年した長剣を縦置き、鍔と柄頭が仕様図と一致","창아용연검 실물 렌더: 어둡게 노후한 장검을 세우고 가드와 폼멜이 사양도와 일치","Drachenabgrund-Klinge Rendering: dunkles gealtertes Langschwert aufrecht, Parierstange und Knauf wie im Spec-Sheet","Rendu de la lame de l'abîme du dragon : longue épée sombre et vieillie à la verticale, garde et pommeau conformes à la fiche","Render de la Espada del Abismo del Dragón: espada larga oscura y envejecida en vertical, guarda y pomo conforme a la ficha","Render da Espada do Abismo do Dragão: espada longa escura e envelhecida na vertical, guarda e pomo conforme a ficha","تصيير نصل هاوية التنين: سيف طويل داكن متقادم عموديًا، الواقية والمقبض مطابقان لورقة المواصفات","Рендер клинка Драконьей Бездны: тёмный состаренный длинный меч вертикально, крестовина и навершие как на листе"],
+["工具腰带技术规格图：正反面布局、银金属扣、扳手万用表线缆等挂载位置与皮革补丁缝线标注","Tool belt spec sheet: front/back layout, silver buckle, mounting positions for wrench, multimeter and cables, leather patch stitching annotated","工具ベルト技術仕様図：表裏レイアウト、銀金具、レンチ・マルチメーター・ケーブルの装着位置、革パッチ縫い目の注記","공구 벨트 기술 사양도: 앞뒤 배치, 은색 버클, 렌치·멀티미터·케이블 장착 위치, 가죽 패치 바느질 표기","Werkzeuggürtel Spec-Sheet: Vorder-/Rückseitenlayout, Silberschnalle, Haltepositionen für Schlüssel, Multimeter und Kabel, Ledernähte annotiert","Fiche technique de la ceinture à outils : disposition recto/verso, boucle argentée, positions de la clé, du multimètre et des câbles, coutures de cuir annotées","Ficha técnica del cinturón de herramientas: disposición anverso/reverso, hebilla plateada, posiciones de llave, multímetro y cables, costuras de cuero anotadas","Ficha técnica do cinto de ferramentas: disposição frente/verso, fivela prateada, posições de chave, multímetro e cabos, costuras de couro anotadas","ورقة مواصفات حزام الأدوات: تخطيط الوجهين والإبزيم الفضي ومواضع المفتاح والمقياس والكابلات وغرز الجلد موثّقة","Лист спецификаций пояса с инструментами: раскладка спереди/сзади, серебряная пряжка, места ключа, мультиметра и кабелей, швы кожи аннотированы"],
+["工具腰带实物渲染图： 做旧皮革腰带置于工作台，工具挂载位置与规格图一致","Tool belt render: aged leather belt on a workbench, tool positions matching the spec sheet","工具ベルト実物レンダリング：経年した革ベルトを作業台に置き、工具位置が仕様図と一致","공구 벨트 실물 렌더: 노후한 가죽 벨트가 작업대 위에, 공구 위치가 사양도와 일치","Werkzeuggürtel Rendering: gealterter Ledergürtel auf der Werkbank, Werkzeugpositionen wie im Spec-Sheet","Rendu de la ceinture à outils : ceinture en cuir vieilli sur un établi, positions des outils conformes à la fiche","Render del cinturón de herramientas: cinturón de cuero envejecido sobre un banco de trabajo, posiciones conforme a la ficha","Render do cinto de ferramentas: cinto de couro envelhecido sobre uma bancada, posições conforme a ficha","تصيير حزام الأدوات: حزام جلدي متقادم على طاولة عمل، مواضع الأدوات مطابقة لورقة المواصفات","Рендер пояса с инструментами: состаренный кожаный пояс на верстаке, места инструментов как на листе"],
+["真实之镜技术规格图：前视图、后视图、侧视图与蓝光电路、旋钮、贴纸的细节标注","Truth-Mirror spec sheet: front, back and side views with blue circuits, knob and stickers annotated","真実の鏡技術仕様図：前・後・側面図と青光回路、ノブ、ステッカーのディテール注記","진실의 거울 기술 사양도: 정면·후면·측면도와 파란 회로, 노브, 스티커 디테일 표기","Wahrheitsspiegel Spec-Sheet: Front-, Rück- und Seitenansicht mit blauen Schaltungen, Knopf und Aufklebern annotiert","Fiche technique du miroir de vérité : vues avant, arrière et profil, circuits bleus, bouton et autocollants annotés","Ficha técnica del Espejo de la Verdad: vistas frontal, trasera y lateral, circuitos azules, mando y pegatinas anotados","Ficha técnica do Espelho da Verdade: vistas frontal, traseira e lateral, circuitos azuis, botão e adesivos anotados","ورقة مواصفات مرآة الحقيقة: مناظر أمامية وخلفية وجانبية مع الدوائر الزرقاء والمقبض والملصقات موثّقة","Лист спецификаций Зеркала Истины: виды спереди, сзади и сбоку, синие цепи, ручка и наклейки аннотированы"],
+["真实之镜实物渲染图：蓝光边框的镜面设备特写，贴纸与机身细节与规格图一致","Truth-Mirror render: close-up of the blue-lit mirror device, stickers and body detail matching the spec sheet","真実の鏡実物レンダリング：青光フレームの鏡面デバイス近景、ステッカーと本体ディテールが仕様図と一致","진실의 거울 실물 렌더: 파란 빛 프레임 거울 기기 클로즈업, 스티커와 본체 디테일이 사양도와 일치","Wahrheitsspiegel Rendering: Nahaufnahme des blau leuchtenden Spiegelgeräts, Aufkleber und Gehäusedetails wie im Spec-Sheet","Rendu du miroir de vérité : gros plan de l'appareil miroir à cadre bleu lumineux, autocollants et détails conformes à la fiche","Render del Espejo de la Verdad: primer plano del dispositivo espejo con marco azul luminoso, pegatinas y detalles conforme a la ficha","Render do Espelho da Verdade: close do dispositivo espelho com moldura azul luminosa, adesivos e detalhes conforme a ficha","تصيير مرآة الحقيقة: لقطة قريبة لجهاز المرآة بإطار أزرق مضيء، الملصقات وتفاصيل الجسم مطابقة لورقة المواصفات","Рендер Зеркала Истины: крупный план зеркального устройства с синей светящейся рамкой, наклейки и детали как на листе"],
+["龙神驾驶舱觉醒形态技术规格图：舱内布局、仪表盘、座椅与线缆的标注和细节放大","Dragon-God Cockpit awakened-form spec sheet: cabin layout, instrument panel, seat and cables annotated with detail enlargements","龍神コックピット覚醒形態技術仕様図：舱内レイアウト、計器盤、シート、ケーブルの注記とディテール拡大","용신 조종석 각성 형태 기술 사양도: 실내 배치, 계기판, 좌석, 케이블 표기와 디테일 확대","Drachengott-Cockpit Spec-Sheet erwachte Form: Kabinenlayout, Instrumententafel, Sitz und Kabel annotiert mit Detailvergrößerungen","Fiche technique du cockpit du dieu-dragon, forme éveillée : disposition de la cabine, tableau de bord, siège et câbles annotés avec détails agrandis","Ficha técnica de la cabina del Dios Dragón, forma despertar: disposición, panel de instrumentos, asiento y cables anotados con detalles ampliados","Ficha técnica da cabine do Deus Dragão, forma despertar: disposição, painel de instrumentos, assento e cabos anotados com detalhes ampliados","ورقة مواصفات قمرة إله التنين بشكل اليقظة: تخطيط القمرة ولوحة العدادات والمقعد والكابلات موثّقة مع تكبير التفاصيل","Лист кабины бога-дракона, форма пробуждения: раскладка, приборная панель, кресло и кабели, аннотации и детали"],
+["龙神驾驶舱觉醒形态渲染图：全舱橙色光效与全息显示，仪表与座椅布局与规格图一致","Dragon-God Cockpit awakened render: cabin flooded with orange light and holograms, instruments and seat matching the spec sheet","龍神コックピット覚醒形態レンダリング：全舱オレンジ光とホログラム表示、計器とシート配置が仕様図と一致","용신 조종석 각성 형태 렌더: 전실 오렌지 빛과 홀로그램 표시, 계기와 좌석 배치가 사양도와 일치","Drachengott-Cockpit Rendering erwacht: Kabine in Orange und Hologrammen, Instrumente und Sitz wie im Spec-Sheet","Rendu du cockpit du dieu-dragon éveillé : cabine inondée d'orange et d'hologrammes, instruments et siège conformes à la fiche","Render de la cabina del Dios Dragón despierta: cabina inundada de naranja y hologramas, instrumentos y asiento conforme a la ficha","Render da cabine do Deus Dragão desperta: cabine inundada de laranja e hologramas, instrumentos e assento conforme a ficha","تصيير قمرة إله التنين في اليقظة: قمرة غارقة بالبرتقالي والهولوغرام، العدادات والمقعد مطابقان لورقة المواصفات","Рендер кабины бога-дракона в пробуждении: кабина залита оранжевым и голограммами, приборы и кресло как на листе"],
+["龙神驾驶舱共鸣形态技术规格图：模拟仪表、座椅与舱壁细节标注","Dragon-God Cockpit resonance-form spec sheet: analog gauges, seat and cabin-wall details annotated","龍神コックピット共鳴形態技術仕様図：アナログ計器、シート、舱壁ディテールの注記","용신 조종석 공명 형태 기술 사양도: 아날로그 계기, 좌석, 실내벽 디테일 표기","Drachengott-Cockpit Spec-Sheet Resonanzform: Analoginstrumente, Sitz und Kabinenwand-Details annotiert","Fiche technique du cockpit du dieu-dragon, forme résonance : jauges analogiques, siège et parois annotés","Ficha técnica de la cabina del Dios Dragón, forma resonancia: indicadores analógicos, asiento y paredes anotados","Ficha técnica da cabine do Deus Dragão, forma ressonância: mostradores analógicos, assento e paredes anotados","ورقة مواصفات قمرة إله التنين بشكل الرنين: عدادات تناظرية ومقعد وجدران القمرة موثّقة","Лист кабины бога-дракона, форма резонанса: аналоговые приборы, кресло и стены кабины аннотированы"],
+["龙神驾驶舱共鸣形态渲染图：模拟仪表发出微光，舱内结构与觉醒形态同一空间","Dragon-God Cockpit resonance render: analog gauges glowing dimly, same cabin structure as the awakened form","龍神コックピット共鳴形態レンダリング：アナログ計器が微光を放ち、舱内構造は覚醒形態と同一空間","용신 조종석 공명 형태 렌더: 아날로그 계기가 은은히 빛나고 실내 구조는 각성 형태와 같은 공간","Drachengott-Cockpit Rendering Resonanz: Analoginstrumente leuchten gedimmt, gleiche Kabinenstruktur wie erwacht","Rendu du cockpit du dieu-dragon en résonance : jauges analogiques faiblement lumineuses, même structure de cabine que la forme éveillée","Render de la cabina del Dios Dragón en resonancia: indicadores analógicos con brillo tenue, misma estructura que la forma despertar","Render da cabine do Deus Dragão em ressonância: mostradores analógicos com brilho tênue, mesma estrutura da forma despertar","تصيير قمرة إله التنين في الرنين: عدادات تناظرية تتوهج بخفوت، وبنية القمرة نفسها كشكل اليقظة","Рендер кабины бога-дракона в резонансе: аналоговые приборы тускло светятся, структура кабины та же, что в пробуждении"],
+["龙核静默状态技术规格图：琥珀晶壳、符文蚀刻、能量脉络与深铁支架标注","Dragon Core dormant spec sheet: amber crystal shell, rune etching, energy veins and dark iron stand annotated","龍核静寂状態技術仕様図：琥珀晶殻、ルーン刻印、エネルギー脈絡、深鉄スタンドの注記","용핵 정적 상태 기술 사양도: 호박 결정 껍질, 룬 각인, 에너지 맥락, 짙은 철 스탠드 표기","Drachenkern Spec-Sheet ruhend: Bernstein-Kristallschale, Runenätzung, Energieadern und dunkler Eisenständer annotiert","Fiche technique du noyau du dragon dormant : coque ambrée, runes gravées, veines d'énergie et support en fer sombre annotés","Ficha técnica del Núcleo del Dragón latente: coraza ámbar, runas grabadas, venas de energía y soporte de hierro oscuro anotados","Ficha técnica do Núcleo do Dragão latente: casca âmbar, runas gravadas, veios de energia e suporte de ferro escuro anotados","ورقة مواصفات نواة التنين في السكون: قشرة كهرمانية ونقش رونات وعروق طاقة وحامل حديدي داكن موثّقة","Лист ядра дракона в спящем состоянии: янтарная оболочка, рунная гравировка, энергетические жилы и тёмная железная подставка аннотированы"],
+["龙核静默状态渲染图：琥珀色球核置于铁支架，内部炉心微光，脉络与规格图一致","Dragon Core dormant render: amber spherical core on an iron stand, inner furnace glowing faintly, veins matching the spec sheet","龍核静寂状態レンダリング：琥珀色球核を鉄スタンドに置き、内部炉心が微光、脈絡が仕様図と一致","용핵 정적 상태 렌더: 호박색 구형 코어가 철 스탠드 위에, 내부 노심이 은은히 빛나고 맥락이 사양도와 일치","Drachenkern Rendering ruhend: bernsteinfarbener Kugelkern auf Eisenständer, innerer Ofen glimmt, Adern wie im Spec-Sheet","Rendu du noyau du dragon dormant : noyau sphérique ambré sur support de fer, foyer interne faiblement lumineux, veines conformes à la fiche","Render del Núcleo del Dragón latente: núcleo esférico ámbar sobre soporte de hierro, horno interno con brillo tenue, venas conforme a la ficha","Render do Núcleo do Dragão latente: núcleo esférico âmbar sobre suporte de ferro, fornalha interna com brilho tênue, veios conforme a ficha","تصيير نواة التنين في السكون: نواة كروية كهرمانية على حامل حديدي، وفرن داخلي يتوهج بخفوت، والعروق مطابقة لورقة المواصفات","Рендер ядра дракона в спящем состоянии: янтарное сферическое ядро на железной подставке, внутренняя топка тускло светится, жилы как на листе"],
+["龙核激活状态技术规格图：符文点亮、能量脉络全流的标注","Dragon Core active spec sheet: runes lit, energy veins at full flow, annotated","龍核活性化状態技術仕様図：ルーン点灯、エネルギー脈絡全流の注記","용핵 활성화 상태 기술 사양도: 룬 점등, 에너지 맥락 전류 표기","Drachenkern Spec-Sheet aktiv: Runen leuchten, Energieadern im Vollfluss, annotiert","Fiche technique du noyau du dragon actif : runes allumées, veines d'énergie à plein flux, annotées","Ficha técnica del Núcleo del Dragón activo: runas encendidas, venas de energía a pleno flujo, anotadas","Ficha técnica do Núcleo do Dragão ativo: runas acesas, veios de energia em fluxo total, anotados","ورقة مواصفات نواة التنين في التفعيل: رونات مضيئة وعروق طاقة بتدفق كامل موثّقة","Лист ядра дракона в активном состоянии: руны зажжены, энергетические жилы в полном потоке, аннотировано"],
+["龙核激活状态渲染图：球核通体金色发光，符文环与能量脉络与静默状态同一结构","Dragon Core active render: spherical core glowing gold throughout, rune ring and veins the same structure as dormant","龍核活性化状態レンダリング：球核全体が金色に発光、ルーン環とエネルギー脈絡は静寂状態と同一構造","용핵 활성화 상태 렌더: 구형 코어 전체가 금빛으로 빛나고 룬 고리와 에너지 맥락은 정적 상태와 같은 구조","Drachenkern Rendering aktiv: Kugelkern leuchtet durchgehend golden, Runenring und Adern gleiche Struktur wie ruhend","Rendu du noyau du dragon actif : noyau sphérique doré et lumineux, anneau de runes et veines même structure que dormant","Render del Núcleo del Dragón activo: núcleo esférico dorado y luminoso, anillo de runas y venas misma estructura que latente","Render do Núcleo do Dragão ativo: núcleo esférico dourado e luminoso, anel de runas e veios mesma estrutura do latente","تصيير نواة التنين في التفعيل: نواة كروية ذهبية متوهجة بالكامل، وحلقة الرونات والعروق بالبنية نفسها كالسكون","Рендер ядра дракона в активном состоянии: сферическое ядро светится золотым целиком, рунное кольцо и жилы той же структуры, что в спящем"],
+["七龙碎片技术规格图：七块碎片的排布、各自能量属性与符文片段标注","Seven Dragon Shards spec sheet: layout of the seven shards, each one's energy attribute and rune fragments annotated","七龍の欠片技術仕様図：七つの欠片の配置、各エネルギー属性とルーン断片の注記","칠룡 파편 기술 사양도: 일곱 파편 배치, 각각의 에너지 속성과 룬 조각 표기","Sieben Drachensplitter Spec-Sheet: Anordnung der sieben Splitter, Energieattribute und Runenfragmente annotiert","Fiche technique des sept éclats du dragon : disposition des sept éclats, attributs d'énergie et fragments de runes annotés","Ficha técnica de los siete fragmentos del dragón: disposición, atributos de energía y fragmentos de runas anotados","Ficha técnica dos sete fragmentos do dragão: disposição, atributos de energia e fragmentos de runas anotados","ورقة مواصفات شظايا التنين السبع: ترتيب الشظايا وخصائص طاقة كل منها وشظايا الرونات موثّقة","Лист семи осколков дракона: раскладка, энергетические атрибуты и рунные фрагменты аннотированы"],
+["七龙碎片实物渲染图：七块不同色泽的碎片置于工作台，金纹走向与规格图对应","Seven Dragon Shards render: seven differently hued shards on a workbench, gold veins matching the spec sheet","七龍の欠片実物レンダリング：色合いの異なる七つの欠片を作業台に置き、金紋の走向が仕様図と対応","칠룡 파편 실물 렌더: 색조가 다른 일곱 파편이 작업대 위에, 금무늬 방향이 사양도와 대응","Sieben Drachensplitter Rendering: sieben verschieden gefärbte Splitter auf der Werkbank, Goldadern wie im Spec-Sheet","Rendu des sept éclats du dragon : sept éclats de teintes différentes sur un établi, veines dorées conformes à la fiche","Render de los siete fragmentos del dragón: siete fragmentos de tonos distintos sobre un banco de trabajo, vetas doradas conforme a la ficha","Render dos sete fragmentos do dragão: sete fragmentos de tons distintos sobre uma bancada, veios dourados conforme a ficha","تصيير شظايا التنين السبع: سبع شظايا مختلفة الدرجات على طاولة عمل، والعروق الذهبية مطابقة لورقة المواصفات","Рендер семи осколков дракона: семь осколков разных оттенков на верстаке, золотые жилы как на листе"],
+["虚界腐蚀结晶技术规格图：外观三视图、内部剖面漩涡结构与腐蚀扩散效果标注","Void-Corruption Crystal spec sheet: exterior three views, internal vortex cross-section and corrosion spread annotated","虚界腐蝕結晶技術仕様図：外観三面図、内部断面の渦構造、腐蝕拡散効果の注記","허계 부식 결정 기술 사양도: 외관 삼면도, 내부 단면 소용돌이 구조, 부식 확산 효과 표기","Leeren-Korruptionskristall Spec-Sheet: Außen-Dreiseitenansicht, innerer Wirbel-Querschnitt und Korrosionsausbreitung annotiert","Fiche technique du cristal de corruption du vide : trois vues extérieures, coupe du tourbillon interne et propagation de la corrosion annotées","Ficha técnica del cristal de corrupción del vacío: tres vistas exteriores, corte del vórtice interno y propagación de la corrosión anotados","Ficha técnica do cristal de corrupção do vazio: três vistas externas, corte do vórtice interno e propagação da corrosão anotados","ورقة مواصفات بلّورة فساد الفراغ: المناظر الخارجية الثلاثة ومقطع الدوّامة الداخلية وانتشار التآكل موثّقة","Лист кристалла порчи Пустоты: три внешних вида, разрез внутреннего вихря и распространение порчи аннотированы"],
+["虚界腐蚀结晶实物渲染图：暗紫结晶置于龟裂地面，漩涡核心与腐蚀蔓延纹与规格图一致","Void-Corruption Crystal render: dark violet crystal on cracked ground, vortex core and corrosion veins matching the spec sheet","虚界腐蝕結晶実物レンダリング：暗紫結晶を亀裂の地面に置き、渦核と腐蝕蔓延紋が仕様図と一致","허계 부식 결정 실물 렌더: 짙은 보라 결정이 갈라진 바닥 위에, 소용돌이 코어와 부식 확산 무늬가 사양도와 일치","Leeren-Korruptionskristall Rendering: dunkelvioletter Kristall auf rissigem Boden, Wirbelkern und Korrosionsadern wie im Spec-Sheet","Rendu du cristal de corruption du vide : cristal violet sombre sur sol craquelé, noyau tourbillonnaire et veines de corrosion conformes à la fiche","Render del cristal de corrupción del vacío: cristal violeta oscuro sobre suelo agrietado, núcleo en vórtice y vetas de corrosión conforme a la ficha","Render do cristal de corrupção do vazio: cristal violeta escuro sobre chão rachado, núcleo em vórtice e veios de corrosão conforme a ficha","تصيير بلّورة فساد الفراغ: بلّورة بنفسجية داكنة على أرض متشققة، ونواة الدوّامة وعروق التآكل مطابقة لورقة المواصفات","Рендер кристалла порчи Пустоты: тёмно-фиолетовый кристалл на треснувшей земле, вихревое ядро и жилы порчи как на листе"],
+["净化龙息珠技术规格图：珍珠表面、内部水流能量纹、中央能量核与珊瑚支架标注","Purification Pearl spec sheet: pearl surface, inner water-flow energy veins, central core and coral stand annotated","浄化龍息珠技術仕様図：真珠表面、内部水流エネルギー紋、中央エネルギー核、珊瑚スタンドの注記","정화 용식주 기술 사양도: 진주 표면, 내부 물결 에너지 무늬, 중앙 에너지 코어, 산호 스탠드 표기","Reinigungsperle Spec-Sheet: Perlenoberfläche, innere Wasserströmungs-Energieadern, Zentralkern und Korallenständer annotiert","Fiche technique de la perle purificatrice : surface de perle, veines d'énergie en flux d'eau, noyau central et support de corail annotés","Ficha técnica de la perla purificadora: superficie de perla, vetas internas de energía como flujo de agua, núcleo central y soporte de coral anotados","Ficha técnica da pérola purificadora: superfície de pérola, veios internos de energia como fluxo de água, núcleo central e suporte de coral anotados","ورقة مواصفات لؤلؤة التطهير: سطح اللؤلؤة وعروق الطاقة الداخلية كتدفق الماء والنواة المركزية والحامل المرجاني موثّقة","Лист очищающей жемчужины: жемчужная поверхность, внутренние энергетические жилы-потоки, центральное ядро и коралловая подставка аннотированы"],
+["净化龙息珠实物渲染图：发光珍珠被手托起，内部水流纹理与规格图一致","Purification Pearl render: glowing pearl held in a hand, inner water-flow texture matching the spec sheet","浄化龍息珠実物レンダリング：光る真珠を手に托し、内部水流紋様が仕様図と一致","정화 용식주 실물 렌더: 빛나는 진주를 손에 받치고 내부 물결 무늬가 사양도와 일치","Reinigungsperle Rendering: leuchtende Perle in der Hand, innere Wasserströmungs-Textur wie im Spec-Sheet","Rendu de la perle purificatrice : perle lumineuse tenue en main, texture interne en flux d'eau conforme à la fiche","Render de la perla purificadora: perla luminosa sostenida en una mano, textura interna de flujo de agua conforme a la ficha","Render da pérola purificadora: pérola luminosa segurada na mão, textura interna de fluxo de água conforme a ficha","تصيير لؤلؤة التطهير: لؤلؤة مضيئة محمولة باليد، وملمس تدفق الماء الداخلي مطابق لورقة المواصفات","Рендер очищающей жемчужины: светящаяся жемчужина в руке, внутренняя текстура потоков как на листе"],
+        ];
+        var MAP = {};
+        LANGS.forEach(function(l, i){
+          var m = {};
+          ENTRIES.forEach(function(e){ m[e[0]] = e[i]; });
+          MAP[l.code] = m;
+        });
+        function norm(s){ return s.replace(/\s+/g, ' ').trim(); }
+        function inSwitcher(el){ return el && el.closest && el.closest('[data-no-i18n]'); }
+
+        /* 收集原文：含标签的整段（rich）、纯文本节点、属性 */
+        var richEls = [];
+        Array.prototype.forEach.call(document.body.querySelectorAll('*'), function(el){
+          if (inSwitcher(el)) return;
+          var html = el.innerHTML;
+          if (html.indexOf('<') > -1 && MAP.zh.hasOwnProperty(norm(html))) {
+            richEls.push({el: el, orig: html, key: norm(html)});
+          }
+        });
+        var textNodes = [];
+        var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+          acceptNode: function(node){
+            var p = node.parentElement;
+            if (!p || p.tagName === 'SCRIPT' || p.tagName === 'STYLE' || inSwitcher(p)) return NodeFilter.FILTER_REJECT;
+            return node.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+          }
+        });
+        var tn;
+        while ((tn = walker.nextNode())) textNodes.push({node: tn, orig: tn.nodeValue});
+        var attrItems = [];
+        Array.prototype.forEach.call(document.body.querySelectorAll('[aria-label],[alt],[data-title],[data-meta]'), function(el){
+          if (inSwitcher(el)) return;
+          ['aria-label','alt','data-title','data-meta'].forEach(function(name){
+            if (el.hasAttribute(name)) attrItems.push({el: el, name: name, orig: el.getAttribute(name)});
+          });
+        });
+        var metaDesc = document.querySelector('meta[name="description"]');
+        var origTitle = document.title;
+        var origDesc = metaDesc ? metaDesc.getAttribute('content') : '';
+
+        var btn = document.getElementById('langBtn');
+        var menu = document.getElementById('langMenu');
+        var currentLabel = document.getElementById('langCurrent');
+        var menuBtns = {};
+        LANGS.forEach(function(l){
+          var li = document.createElement('li');
+          li.setAttribute('role', 'none');
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.setAttribute('role', 'menuitemradio');
+          b.setAttribute('aria-checked', 'false');
+          b.setAttribute('lang', l.html);
+          if (l.dir === 'rtl') b.setAttribute('dir', 'rtl');
+          b.innerHTML = '<span class="tick" aria-hidden="true">✓</span><span></span><span class="code"></span>';
+          b.children[1].textContent = l.label;
+          b.children[2].textContent = l.code.toUpperCase();
+          b.addEventListener('click', function(){ apply(l.code); closeMenu(true); });
+          li.appendChild(b);
+          menu.appendChild(li);
+          menuBtns[l.code] = b;
+        });
+
+        function closeMenu(refocus){
+          menu.hidden = true;
+          btn.setAttribute('aria-expanded', 'false');
+          if (refocus) btn.focus();
+        }
+        btn.addEventListener('click', function(){
+          var open = menu.hidden;
+          menu.hidden = !open;
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          if (open) {
+            var checked = menu.querySelector('[aria-checked="true"]');
+            if (checked) checked.focus();
+          }
+        });
+        document.addEventListener('click', function(ev){
+          if (!menu.hidden && !ev.target.closest('.lang-switch')) closeMenu(false);
+        });
+        document.addEventListener('keydown', function(ev){
+          if (ev.key === 'Escape' && !menu.hidden) closeMenu(true);
+          if (!menu.hidden && (ev.key === 'ArrowDown' || ev.key === 'ArrowUp')) {
+            ev.preventDefault();
+            var items = Array.prototype.slice.call(menu.querySelectorAll('button'));
+            var idx = items.indexOf(document.activeElement);
+            var next = ev.key === 'ArrowDown' ? (idx + 1) % items.length : (idx - 1 + items.length) % items.length;
+            items[next].focus();
+          }
+        });
+
+        function translateAttr(orig, code){
+          var dict = MAP[code];
+          if (dict.hasOwnProperty(orig)) return dict[orig];
+          var m = orig.match(/^查看(.+)原图$/);
+          if (m && VIEW_TPL[code]) {
+            var inner = dict.hasOwnProperty(m[1]) ? dict[m[1]] : m[1];
+            return VIEW_TPL[code].replace('{x}', inner);
+          }
+          return orig;
+        }
+
+        function apply(code){
+          var lang = LANGS.filter(function(l){ return l.code === code; })[0] || LANGS[0];
+          code = lang.code;
+          var dict = MAP[code];
+          richEls.forEach(function(item){
+            item.el.innerHTML = code === 'zh' ? item.orig : (dict[item.key] || item.orig);
+          });
+          textNodes.forEach(function(item){
+            if (!document.contains(item.node)) return;
+            var trimmed = item.orig.trim();
+            if (code !== 'zh' && dict.hasOwnProperty(trimmed)) {
+              var lead = item.orig.match(/^\s*/)[0];
+              var tail = item.orig.match(/\s*$/)[0];
+              item.node.nodeValue = lead + dict[trimmed] + tail;
+            } else {
+              item.node.nodeValue = item.orig;
+            }
+          });
+          attrItems.forEach(function(item){
+            item.el.setAttribute(item.name, code === 'zh' ? item.orig : translateAttr(item.orig, code));
+          });
+          document.title = code === 'zh' ? origTitle : (dict[origTitle] || origTitle);
+          if (metaDesc) metaDesc.setAttribute('content', code === 'zh' ? origDesc : (dict[origDesc] || origDesc));
+          document.documentElement.lang = lang.html;
+          document.documentElement.dir = lang.dir;
+          currentLabel.textContent = lang.label;
+          LANGS.forEach(function(l){ menuBtns[l.code].setAttribute('aria-checked', l.code === code ? 'true' : 'false'); });
+          /* 同步播放器标题到当前选中行（data-title/data-meta 已随语言更新） */
+          var pressed = document.querySelector('button.row[aria-pressed="true"]');
+          var nowTitle = document.getElementById('nowTitle');
+          var nowMeta = document.getElementById('nowMeta');
+          var mainVideo = document.getElementById('mainVideo');
+          if (pressed && nowTitle && nowMeta) {
+            nowTitle.textContent = pressed.getAttribute('data-title');
+            nowMeta.innerHTML = pressed.getAttribute('data-meta');
+            if (mainVideo) mainVideo.setAttribute('aria-label', pressed.getAttribute('data-title'));
+          }
+          try { localStorage.setItem('ernest-li-lang', code); } catch (e) {}
+        }
+
+        var initial = null;
+        try { initial = localStorage.getItem('ernest-li-lang'); } catch (e) {}
+        if (!initial || !MAP[initial]) {
+          var nav = (navigator.language || 'zh').toLowerCase().split('-')[0];
+          initial = MAP[nav] ? nav : 'zh';
+        }
+        apply(initial);
+      })();
+    </script>
+  </body>
+</html>
