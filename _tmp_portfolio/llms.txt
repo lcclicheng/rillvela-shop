@@ -1,0 +1,14 @@
+# Ernest Li
+
+> AI manga-drama pipeline builder and quality judge. Delivered 5 commercial AI manga dramas (884 storyboard clips, 3,005 assets), with one episode produced in under a day. Built a four-dimension AI video aesthetic evaluation system (composition, color, lighting, motion smoothness) and reviewed 1,000+ AI video clips daily on a major AI video model project.
+
+## Services
+- AI manga-drama production (per-clip / per-episode)
+- Character consistency and seam-repair diagnostics
+- AI video production pipeline setup and quality control
+
+## Links
+- Portfolio: https://portfolio.ernestbuilds.top/
+- Shop: https://lcclicheng.github.io/rillvela-shop/
+- X: https://x.com/rillvela
+- Contact: Telegram @striderli
