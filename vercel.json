@@ -77,6 +77,41 @@
       "permanent": false
     },
     {
+      "source": "/b2-jp",
+      "destination": "https://ernestli.booth.pm/items/9524905",
+      "permanent": false
+    },
+    {
+      "source": "/b2-booth",
+      "destination": "https://ernestli.booth.pm/items/9524905",
+      "permanent": false
+    },
+    {
+      "source": "/b2-en",
+      "destination": "https://ko-fi.com/s/61153aeeda",
+      "permanent": false
+    },
+    {
+      "source": "/b2-kofi",
+      "destination": "https://ko-fi.com/s/61153aeeda",
+      "permanent": false
+    },
+    {
+      "source": "/b2-payhip",
+      "destination": "https://payhip.com/b/P1Uab",
+      "permanent": false
+    },
+    {
+      "source": "/b2-gumroad",
+      "destination": "https://licorice620.gumroad.com/l/rmaiy",
+      "permanent": false
+    },
+    {
+      "source": "/b2-itch",
+      "destination": "https://lcclicheng.itch.io/b2-complete-studio-master-bundle",
+      "permanent": false
+    },
+    {
       "source": "/k1-jp",
       "destination": "https://ernestli.booth.pm/items/9498883",
       "permanent": false
@@ -249,6 +284,111 @@
     {
       "source": "/k5-itch",
       "destination": "https://lcclicheng.itch.io/k5-anti-template-editorial-landing-page-design-system",
+      "permanent": false
+    },
+    {
+      "source": "/k6-jp",
+      "destination": "https://ernestli.booth.pm/items/9524853",
+      "permanent": false
+    },
+    {
+      "source": "/k6-booth",
+      "destination": "https://ernestli.booth.pm/items/9524853",
+      "permanent": false
+    },
+    {
+      "source": "/k6-en",
+      "destination": "https://ko-fi.com/s/36f457f277",
+      "permanent": false
+    },
+    {
+      "source": "/k6-kofi",
+      "destination": "https://ko-fi.com/s/36f457f277",
+      "permanent": false
+    },
+    {
+      "source": "/k6-payhip",
+      "destination": "https://payhip.com/b/Ubvjm",
+      "permanent": false
+    },
+    {
+      "source": "/k6-gumroad",
+      "destination": "https://licorice620.gumroad.com/l/hdyaqu",
+      "permanent": false
+    },
+    {
+      "source": "/k6-itch",
+      "destination": "https://lcclicheng.itch.io/local-business-site-compliant-outreach-kit-k6-v10-page-audit-osm-lead-scan-dr",
+      "permanent": false
+    },
+    {
+      "source": "/k7-jp",
+      "destination": "https://ernestli.booth.pm/items/9524874",
+      "permanent": false
+    },
+    {
+      "source": "/k7-booth",
+      "destination": "https://ernestli.booth.pm/items/9524874",
+      "permanent": false
+    },
+    {
+      "source": "/k7-en",
+      "destination": "https://ko-fi.com/s/a39013486b",
+      "permanent": false
+    },
+    {
+      "source": "/k7-kofi",
+      "destination": "https://ko-fi.com/s/a39013486b",
+      "permanent": false
+    },
+    {
+      "source": "/k7-payhip",
+      "destination": "https://payhip.com/b/pdRA0",
+      "permanent": false
+    },
+    {
+      "source": "/k7-gumroad",
+      "destination": "https://licorice620.gumroad.com/l/ldjqch",
+      "permanent": false
+    },
+    {
+      "source": "/k7-itch",
+      "destination": "https://lcclicheng.itch.io/k7-floor-plan-blender-interior-render-kit",
+      "permanent": false
+    },
+    {
+      "source": "/k8-jp",
+      "destination": "https://ernestli.booth.pm/items/9524886",
+      "permanent": false
+    },
+    {
+      "source": "/k8-booth",
+      "destination": "https://ernestli.booth.pm/items/9524886",
+      "permanent": false
+    },
+    {
+      "source": "/k8-en",
+      "destination": "https://ko-fi.com/s/20f1454d20",
+      "permanent": false
+    },
+    {
+      "source": "/k8-kofi",
+      "destination": "https://ko-fi.com/s/20f1454d20",
+      "permanent": false
+    },
+    {
+      "source": "/k8-payhip",
+      "destination": "https://payhip.com/b/AXjvQ",
+      "permanent": false
+    },
+    {
+      "source": "/k8-gumroad",
+      "destination": "https://licorice620.gumroad.com/l/jmhqpk",
+      "permanent": false
+    },
+    {
+      "source": "/k8-itch",
+      "destination": "https://lcclicheng.itch.io/k8-short-video-comment-demand-mining-kit",
       "permanent": false
     },
     {
